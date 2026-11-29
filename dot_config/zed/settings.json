@@ -35,7 +35,7 @@
           "arguments": [
             "--pad-oper",
             "--keep-one-line-statements",
-            "--indent#spaces#4",
+            "-s4",
           ],
         },
       },
@@ -76,6 +76,7 @@
   "selection_highlight": true, // Highlight all occurrences of selected text
 
   // ## Title Bar ####
+  "window_decorations": "server",
   "title_bar": {
     "show_sign_in": false, // Hide "Sign In" button
   },
@@ -155,7 +156,7 @@
   // ########### TERMINAL ###########
   "terminal": {
     "minimum_contrast": 0.0,
-    "cursor_shape": "bar",
+    "cursor_shape": "block",
     "font_size": 14,
     "font_family": "0xProto Nerd Font",
     "font_features": {
