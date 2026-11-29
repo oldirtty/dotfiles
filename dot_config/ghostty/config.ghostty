@@ -1,0 +1,29 @@
+####
+config-file = ?"themes/Noctalia.conf"
+
+#### Font configuration ####
+font-family = Sergamon Nerd Font
+font-size = 12.5
+
+#### Window & Cursor configuration ####
+window-decoration = true
+background-opacity = 0.97
+window-padding-x = 4
+window-padding-y = 4
+mouse-hide-while-typing = false
+confirm-close-surface = false
+gtk-single-instance = true
+
+#### Shell Integration ####
+shell-integration-features = no-cursor,no-title
+
+#### Keybinds ####
+keybind = ctrl+comma=open_config
+keybind = ctrl+shift+backspace=text:\x15
+
+keybind = ctrl+equal=increase_font_size:1.5
+keybind = ctrl+minus=decrease_font_size:1.5
+keybind = ctrl+0=reset_font_size
+
+keybind = f11=toggle_fullscreen
+keybind = ctrl+shift+q=unbind
