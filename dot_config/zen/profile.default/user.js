@@ -113,7 +113,7 @@ user_pref("widget.wayland.fractional-scale.enabled", true);
 // 12. Zen-Exclusive Features
 user_pref("zen.workspaces.open-new-tab-if-last-unpinned-tab-is-closed", true);
 user_pref("zen.theme.border-radius", 0);
-user_pref("zen.theme.content-element-separation", 0);
+user_pref("zen.theme.content-element-separation", 4);
 user_pref("zen.theme.gradient", false);
 user_pref("zen.theme.acrylic-elements", false);
 user_pref("reader.parse-on-load.enabled", false);
