@@ -3,7 +3,6 @@
 [general]
 autostart = [
     "noctalia",
-    "sleep 5; filen-desktop",
     "easyeffects --hide-window",
     "spotifast",
 ]

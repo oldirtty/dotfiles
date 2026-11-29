@@ -49,7 +49,7 @@ curve = "md3_decel"
 enabled = true
 duration_ms = 420
 curve = "md3_standard"
-dim = 0.6
+dim = 0.8
 blur = true
 
 [animation.dialogs]

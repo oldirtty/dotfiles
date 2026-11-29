@@ -4,7 +4,6 @@
 #### Noctalia Panels ####
 "Mod+Escape" = "spawn noctalia msg settings-open"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+W" = "spawn noctalia msg panel-toggle wallpaper"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+X" = "spawn noctalia msg panel-toggle session"
 "Mod+Comma" = "spawn noctalia msg panel-toggle control-center"
