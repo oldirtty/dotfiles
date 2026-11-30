@@ -1,15 +1,28 @@
 schema_version = 1
 
 [browser]
+background_opacity = 1.0
+corner_radius_scale = 0.0
+
+single_click_location_edit = true
+remember_folder_views = true
 always_show_status_bar = true
 always_show_tab_bar = false
-background_opacity = 0.97
-chooser_show_preview = true
-grid_icon_size = 80
-miller_column_width = 180
 show_network = false
 show_sidebar = true
 show_size_caption = true
-sidebar_width = 180
+show_new_folder_button = false
+show_parent_button = false
+show_permanent_deletion = true
 thumbnail_cache_mib = 256
-view_mode = "grid"
+
+chooser_grid_icon_size = 64
+chooser_list_icon_size = 24
+chooser_show_hidden = true
+chooser_show_preview = true
+chooser_view_mode = "grid"
+
+[browser.keybinds]
+copy_target_path = [ "Ctrl+Shift+c" ]
+select_pattern = [ "Alt+s" ]
+split_view = [ "Ctrl+s" ]
