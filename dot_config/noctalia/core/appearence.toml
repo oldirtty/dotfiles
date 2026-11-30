@@ -13,8 +13,8 @@ border_width = 1.0
 border_width = 1.0
 
 [shell]
-corner_radius_scale = 0.25
-font_family = "UbuntuSans NF"
+corner_radius_scale = 0.0
+font_family = "CP437 12x24"
 button_borders = false
 card_borders = false
 input_borders = true
@@ -51,6 +51,7 @@ cross_axis_padding = 4
 ################ BAR ################
 #####################################
 [bar.default]
+icon_color = "outline_variant"
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
@@ -58,7 +59,7 @@ margin_ends = 0
 panel_overlap = 0
 padding = 0
 radius = 0
-widget_spacing = 10
+widget_spacing = 16
 capsule_radius = 2
 capsule_thickness = 0.75
 start = [
@@ -68,49 +69,42 @@ start = [
   "media",
 ]
 center = [
-  "clock",
 ]
 end = [
-  "tray",
-  "notifications",
   "privacy",
+  "cpu",
+  "ram",
+  "minimal_net",
   "volume",
-  "network",
-  "core",
   "battery",
-  "Divider",
-  "Padding",
-  "Distro",
+  "brightness",
+  "tray",
+  "clock",
   "Padding",
 ]
 [bar.default.dead_zone.actions]
-right = "none"
 scroll_down = "exec umbriel msg workspace-next"
 scroll_up = "exec umbriel msg workspace-previous"
 
 [widget.battery]
 show_label = true
-peek = true
-[widget.battery.actions]
-left = "panel-toggle oldirtty/core:panel"
-right = "brightness-set 0.02"
-scroll_down = "brightness-down"
-scroll_up = "brightness-up"
+custom_label = "bat  "
+show_glyph = false
 
 [widget.bluetooth]
 show_label = true
 peek = true
 
-[widget.clock]
-format = "{:%~a %e  %R}"
-tooltip_format = "{:%~A, %X%n%-e de %~B}"
+[widget.brightness]
+show_label = true
+custom_label = "br  "
+show_glyph = false
+[widget.brightness.actions]
+right = "brightness-set 0.02"
 
-[widget.Distro]
-type = "custom_button"
-custom_image_colorize = true
-[widget.Distro.actions]
-left = "panel-toggle control-center"
-right = "settings-open"
+[widget.clock]
+format = "{:%~a %e %R}"
+tooltip_format = "{:%~A, %X%n%-e de %~B}"
 
 [widget.media]
 hide_when_no_media = true
@@ -122,7 +116,8 @@ scroll_up = "media volume-up 5"
 
 [widget.network]
 show_label = true
-peek = true
+custom_label = "net  "
+show_glyph = false
 
 [widget.privacy]
 active_color = "on_primary"
@@ -130,22 +125,26 @@ capsule = true
 capsule_fill = "primary"
 hide_inactive = true
 
+[widget.ram]
+custom_label = "ram  "
+show_glyph = false
+visualization = "none"
+
+[widget.cpu]
+custom_label = "cpu  "
+show_glyph = false
+visualization = "none"
+
 [widget.tray]
 drawer = true
-capsule_padding = 4
 detached_panel = true
 match_adjacent_spacing = true
+glyph = "caret-down"
 
 [widget.volume]
 show_label = true
-peek = true
-
-[widget.workspaces]
-empty_color = "outline_variant"
-occupied_color = "on_surface_variant"
-show_labels = false
-[widget.workspaces.actions]
-right = "exec umbriel msg overview-toggle"
+custom_label = "vol  "
+show_glyph = false
 
 # Separators
 [widget.Separator]
@@ -165,7 +164,7 @@ capsule_padding = 0
 font_scale = 0.3
 
 [widget.Padding]
-length = 16
+length = 20
 type = "spacer"
 
 [widget."No Space"]
@@ -176,27 +175,23 @@ type = "spacer"
 length = 4
 type = "spacer"
 
-# Oficial plugins
-[widget.umbriel_companion]
-type = "noctalia/umbriel-companion:bar"
-scroll_cycles_layout = false
-
 # Community Plugins
 [widget.phone_connect]
 type = "icefish/phone-connect:bar"
-
-[widget.processes]
-type = "tordex/processes:widget"
 
 # Personal plugins
 [widget.core]
 type = "oldirtty/core:widget"
 
+[widget.minimal_net]
+type = "oldirtty/minimal:wifi"
+custom_label = "net  "
+
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
-custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+# custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
 # custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
-# custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
+custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
 font_mode = "Default"
 active_padding = 12
 inactive_padding = 12

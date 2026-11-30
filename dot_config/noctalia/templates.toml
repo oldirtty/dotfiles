@@ -45,6 +45,6 @@ output_path = '$XDG_CONFIG_HOME/zathura/noctaliarc'
 input_path = "../zed/template.zed.json"
 output_path = "$XDG_CONFIG_HOME/zed/themes/noctalia.json"
 
-[theme.templates.user.librewolf]
-input_path = "../librewolf/librewolf/template.librewolf.css"
-output_path = "$XDG_CONFIG_HOME/librewolf/librewolf/profile.default/chrome/Noctalia.css"
+[theme.templates.user.zen]
+input_path = "../zen/template.zen.css"
+output_path = "$XDG_CONFIG_HOME/zen/profile.default/chrome/Noctalia.css"

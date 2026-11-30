@@ -1,17 +1,12 @@
 [plugins]
 enabled = [
-  # Oficial plugins
-  "noctalia/umbriel-companion",
   # Community Plugins
   "cleboost/zed-provider",
-  "tordex/processes",
   "thaer99ob/default-apps",
   # Personal Plugins
   "oldirtty/color_picker",
-  "oldirtty/core",
   "oldirtty/dynamic-workspaces",
   "oldirtty/minimal",
-  "oldirtty/netsphere",
 ]
 
 [[plugins.source]]
