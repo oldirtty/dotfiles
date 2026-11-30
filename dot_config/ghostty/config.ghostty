@@ -2,12 +2,12 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = Sergamon Nerd Font
-font-size = 12.5
+font-family = CP437 12x24
+font-size = 12
 
 #### Window & Cursor configuration ####
 window-decoration = true
-background-opacity = 0.97
+background-opacity = 1.0
 window-padding-x = 4
 window-padding-y = 4
 mouse-hide-while-typing = false

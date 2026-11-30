@@ -2,11 +2,11 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = Sergamon Nerd Font
-font-size = 12.5
-
+font-family = CP437 12x24
+font-size = 12
+w
 #### Window Configuration ####
-background-opacity = 0.97
+background-opacity = 1.0
 window-padding-x = 4
 window-padding-y = 4
 smooth-scrolling = true
@@ -15,7 +15,3 @@ term = xterm-256color
 #### Keybinds ####
 # Delete to the beginning of the line (Ctrl+U)
 keybind = ctrl+shift+backspace=text:\x15
-# Copy last OSC 133 command output to Wayland clipboard
-keybind = ctrl+shift+y=pipe_command_output:wl-copy
-# Disable Ctrl+Shift+Q (matching Kitty's no_op)
-keybind = ctrl+shift+q=unbind

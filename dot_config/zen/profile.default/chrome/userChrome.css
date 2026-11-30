@@ -80,16 +80,21 @@
   }
   /* transparency for frosted glass effect, must enable custom color */
   --mod-sameerasw-zen_transparency_color: rgb(
-    from var(--noctalia-surface) r g b / 0.97
+    from var(--noctalia-surface) r g b / 0.95
   ) !important;
   --zen-themed-toolbar-bg-transparent: transparent !important;
+}
+
+/* Hide audio buttons */
+.tab-audio-button {
+  display: none !important;
 }
 
 #tabbrowser-tabpanels,
 #tabbrowser-tabbox {
   padding: 0 !important;
 }
-/** {
+* {
   border-radius: 2px !important;
   --border-radius-medium: 2px !important;
-}*/
+}

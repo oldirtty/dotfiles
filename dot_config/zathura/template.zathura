@@ -47,7 +47,7 @@ set search-hadjust true
 set adjust-open width
 
 " Typography
-set font "FiraCode Nerd Font 12"
+set font "CP437 12x24 Nerd Font 13"
 
 " -----------------------------------------------------------------------------
 " Zathura mappings
