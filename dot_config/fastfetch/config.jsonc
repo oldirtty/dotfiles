@@ -19,7 +19,7 @@
     "padding": {
       "top": 0,
       "right": 3,
-      "left": 2
+      "left": 0
     }
   },
   "display": {
@@ -34,53 +34,54 @@
     "separator": " "
   },
   "modules": [
-    { "type": "break"},
     {
       "type": "title",
-      "format": "{user-name-colored}{#white}@{#}{host-name-colored} {cwd}"
+      "format": "{user-name-colored}{#white}@{#}{host-name-colored}"
     },
-    // {
-    //   "type": "title",
-    //   "format": "{#light_black}------------------------"
-    // },
     {
       "type": "os",
       "keyIcon": "",
-      "key": "os   ",
-      "format": "{name:6} {version-id}"
+      "key": "os     ",
+      "format": "{name:6}"
     },
     {
       "type": "kernel",
-      "key": "kern ",
+      "key": "kernel ",
       "format": "{release}"
     },
     {
       "type": "packages",
-      "key": "pkgs ",
+      "key": "pkgs   ",
       "format": "{?pacman}{pacman} {#light_black}(pacman){#}{?}{?dpkg}{dpkg} {#light_black}(dpkg){#}{?}{?rpm}{rpm} {#light_black}(rpm){#}{?}{?guix-system}{guix-system} (system), {?}{?guix-home}{guix-home} (home), {?}{?guix-user}{guix-user} (user){?}{?xbps}{xbps} (xbps){?}"
     },
     {
       "type": "de",
       "keyIcon": "",
-      "key": "de   ",
+      "key": "de     ",
       "format": "{pretty-name} {#light_black}(v{version})"
     },
     {
       "type": "shell",
       "keyIcon": "",
-      "key": "sh   ",
+      "key": "shell  ",
       "format": "{pretty-name} {#light_black}(v{version})"
     },
     {
-      "type": "wm",
-      "key": "wm   ",
+      "type": "terminal",
+      "keyIcon": "",
+      "key": "term   ",
       "format": "{pretty-name} {?version}{#light_black}(v{version}){?}"
     },
-    // {
-    //   "type": "memory",
-    //   "key": "mem   ",
-    //   "format": "{used~,-4} / {total} {#light_black}({percentage}{#light_black})"
-    // },
+    {
+      "type": "wm",
+      "key": "wm     ",
+      "format": "{pretty-name} {?version}{#light_black}(v{version}){?}"
+    },
+    {
+      "type": "memory",
+      "key": "memory ",
+      "format": "{used~,-4} / {total} {#light_black}({percentage}{#light_black})"
+    },
     // {
     //   "type": "disk",
     //   "key": "disk{5} ",
@@ -90,16 +91,9 @@
     {
       "type": "disk",
       "keyIcon": "",
-      "key": "age  ",
+      "key": "age    ",
       "format": "{days-of-year} days",
       "folders": "/"
-    },
-    { "type": "break"},
-    {
-      "type": "colors",
-      "key": " ",
-      "symbol": "block"
-    },
-    { "type": "break"}
+    }
   ]
 }
