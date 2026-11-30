@@ -3,24 +3,24 @@
   "version": 2,
   "dark": {
     "primary":            "#a2b574",
-    "on_primary":         "#161311",
+    "on_primary":         "#15110F",
     "secondary":          "#dfb26c",
-    "on_secondary":       "#161311",
+    "on_secondary":       "#15110F",
     "tertiary":           "#e09260",
-    "on_tertiary":        "#161311",
+    "on_tertiary":        "#15110F",
     "error":              "#eba19e",
-    "on_error":           "#161311",
-    "surface":            "#161311",
+    "on_error":           "#15110F",
+    "surface":            "#15110F",
     "on_surface":         "#e6dfd3",
-    "surface_container":  "#26211e",
+    "surface_container":  "#2B231F",
     "on_surface_variant": "#c4b4a1",
-    "outline_variant":    "#453a35",
+    "outline_variant":    "#6A5548",
     "shadow":             "#0a0807",
     "hover":              "#a2b574",
     "on_hover":           "#161311",
     "terminal": {
       "normal": {
-        "black":   "#26211e",
+        "black":   "#2B231F",
         "red":     "#eba19e",
         "green":   "#bcd492",
         "yellow":  "#f5b085",
@@ -30,7 +30,7 @@
         "white":   "#c4b4a1"
       },
       "bright": {
-        "black":   "#453a35",
+        "black":   "#6A5548",
         "red":     "#eba19e",
         "green":   "#bcd492",
         "yellow":  "#f5b085",
@@ -40,33 +40,33 @@
         "white":   "#e6dfd3"
       },
       "foreground":   "#e6dfd3",
-      "background":   "#161311",
-      "selection_fg": "#161311",
+      "background":   "#15110F",
+      "selection_fg": "#15110F",
       "selection_bg": "#e6dfd3",
       "cursor":       "#a2b574",
-      "cursor_text":  "#161311"
+      "cursor_text":  "#15110F"
     }
   },
   "light": {
     "primary":            "#4b5e37",
-    "on_primary":         "#e5d8be",
+    "on_primary":         "#F0E3CA",
     "secondary":          "#8c6f39",
-    "on_secondary":       "#e5d8be",
+    "on_secondary":       "#F0E3CA",
     "tertiary":           "#a86439",
-    "on_tertiary":        "#e5d8be",
+    "on_tertiary":        "#F0E3CA",
     "error":              "#a6464b",
-    "on_error":           "#e5d8be",
-    "surface":            "#e5d8be",
+    "on_error":           "#F0E3CA",
+    "surface":            "#F0E3CA",
     "on_surface":         "#2d2622",
-    "surface_container":  "#d1c5b2",
+    "surface_container":  "#D8C8AE",
     "on_surface_variant": "#54473f",
-    "outline_variant":    "#9e8e7a",
+    "outline_variant":    "#8B765F",
     "shadow":             "#0a0807",
     "hover":              "#4b5e37",
     "on_hover":           "#e5d8be",
     "terminal": {
       "normal": {
-        "black":   "#d1c5b2",
+        "black":   "#D8C8AE",
         "red":     "#a6464b",
         "green":   "#4b5e37",
         "yellow":  "#a86439",
@@ -76,7 +76,7 @@
         "white":   "#54473f"
       },
       "bright": {
-        "black":   "#9e8e7a",
+        "black":   "#8B765F",
         "red":     "#a6464b",
         "green":   "#4b5e37",
         "yellow":  "#a86439",
@@ -86,11 +86,11 @@
         "white":   "#2d2622"
       },
       "foreground":   "#2d2622",
-      "background":   "#e5d8be",
-      "selection_fg": "#e5d8be",
+      "background":   "#F0E3CA",
+      "selection_fg": "#F0E3CA",
       "selection_bg": "#2d2622",
       "cursor":       "#4b5e37",
-      "cursor_text":  "#e5d8be"
+      "cursor_text":  "#F0E3CA"
     }
   }
 }
