@@ -62,7 +62,7 @@
 "Mod+Q" = "window-close"
 "Mod+C" = "window-center"
 "Mod+Alt+C" = "column-center"
-"Mod+Shift+t" = "column-toggle-tabbed"
+"Mod+W" = "column-toggle-tabbed"
 "Mod+G" = "window-toggle-floating"
 "Mod+P" = "window-toggle-pinned"
 

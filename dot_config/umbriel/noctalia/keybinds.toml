@@ -6,7 +6,7 @@
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+X" = "spawn noctalia msg panel-toggle session"
-"Mod+Comma" = "spawn noctalia msg panel-toggle control-center"
+"Mod+Z" = "spawn noctalia msg panel-toggle control-center"
 "Mod+N" = "spawn noctalia msg panel-toggle control-center notifications"
 "Mod+Alt+R" = "spawn ~/.bin/reload-noctalia.sh"
 
