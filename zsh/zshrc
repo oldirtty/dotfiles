@@ -1,0 +1,11 @@
+ZDOTDIR="$HOME/.config/zsh"
+
+source "$ZDOTDIR/env.zsh"
+source "$ZDOTDIR/options.zsh"
+source "$ZDOTDIR/aliases.zsh"
+source "$ZDOTDIR/keybinds.zsh"
+source "$ZDOTDIR/completions.zsh"
+source "$ZDOTDIR/plugins.zsh"
+
+eval "$(zoxide init zsh)"
+eval "$(oh-my-posh init zsh)"

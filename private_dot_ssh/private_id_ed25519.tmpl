@@ -1,5 +1,0 @@
-{{- if eq .chezmoi.hostname "osiris" -}}
-{{ (rbwFields "GitHub Osiris").private_key.value }}
-{{- else if eq .chezmoi.hostname "thinkpad" -}}
-{{ (rbwFields "GitHub Thinkpad").private_key.value }}
-{{- end -}}

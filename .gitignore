@@ -1,2 +1,3 @@
-**/OpenSubtitlesDownload.py
-/*.html
+.dotter/local.toml
+.dotter/cache.toml
+.dotter/cache/

@@ -1,0 +1,75 @@
+[settings]
+default_target_type = "symbolic"
+
+#### Meta-package Base ####
+[base]
+depends = [
+  "bin", "git", "zsh", "atuin", "fastfetch", "ghostty", "helix",
+  "luciole", "monstar", "mpv", "noctalia", "oh-my-posh", "tmux",
+  "umbriel", "zathura", "zed", "zen"
+]
+
+#### Common Packages ####
+[bin.files]
+"bin" = "~/.local/bin"
+"scripts" = "~/.bin"
+
+[git.files]
+"gitconfig" = "~/.gitconfig"
+
+[atuin.files]
+"atuin" = "~/.config/atuin"
+
+[fastfetch.files]
+"fastfetch" = "~/.config/fastfetch"
+
+[ghostty.files]
+"ghostty" = "~/.config/ghostty"
+
+[helix.files]
+"helix" = "~/.config/helix"
+
+[luciole.files]
+"luciole" = "~/.config/luciole"
+
+[monstar.files]
+"monstar" = "~/.config/monstar"
+
+[mpv.files]
+"mpv" = "~/.config/mpv"
+
+[noctalia.files]
+"noctalia" = "~/.config/noctalia"
+
+[oh-my-posh.files]
+"oh-my-posh" = "~/.config/oh-my-posh"
+
+[tmux.files]
+"tmux" = "~/.config/tmux"
+
+[umbriel.files]
+"umbriel" = "~/.config/umbriel"
+
+[zathura.files]
+"zathura" = "~/.config/zathura"
+
+[zed.files]
+"zed" = "~/.config/zed"
+
+[zen.files]
+"zen" = "~/.config/zen"
+
+[zsh.files]
+"zsh/zshrc" = "~/.zshrc"
+"zsh/cfg" = "~/.config/zsh"
+
+#### Host-Specific Packages ####
+[osiris]
+depends = ["umbriel"]
+[osiris.files]
+"umbriel/hosts/osiris.toml" = "~/.config/umbriel/local.toml"
+
+[thinkpad]
+depends = ["umbriel"]
+[thinkpad.files]
+"umbriel/hosts/thinkpad.toml" = "~/.config/umbriel/local.toml"

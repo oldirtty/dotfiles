@@ -1,7 +1,0 @@
-[include]
-files = [
-  "templates.toml",
-  "core/plugins.toml",
-  "core/general.toml",
-  "core/appearence.toml",
-]

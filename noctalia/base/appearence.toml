@@ -1,0 +1,200 @@
+#####################################
+############# GENERAL ###############
+#####################################
+
+[control_center]
+sidebar = "full"
+sidebar_section = "none"
+
+[notification]
+border_width = 1.0
+
+[osd]
+border_width = 1.0
+
+[shell]
+corner_radius_scale = 0.0
+font_family = "CP437 12x24"
+button_borders = false
+card_borders = false
+input_borders = true
+popup_borders = true
+popup_shadows = false
+show_close_buttons = false
+
+[shell.panel]
+border_width = 1.0
+shadow = false
+floating_offset = 4
+transparency_mode = "solid"
+
+#####################################
+############### DOCK ################
+#####################################
+[dock]
+enabled = true
+reserve_space = false
+shadow = true
+position = "bottom"
+border_width = 1.0
+radius = 8
+margin_edge = 12
+item_spacing = 0
+show_dots = true
+inactive_opacity = 1
+active_scale = 1
+inactive_scale = 1
+main_axis_padding = 8
+cross_axis_padding = 4
+
+#####################################
+################ BAR ################
+#####################################
+[bar.default]
+auto_hide_reserve_space = true
+show_on_workspace_switch = false
+shadow = false
+margin_ends = 0
+panel_overlap = 0
+padding = 0
+radius = 0
+widget_spacing = 12
+capsule_radius = 2
+capsule_thickness = 0.75
+start = [
+  "dynamic_workspaces",
+  "No Space",
+  "Divider",
+  "media",
+]
+center = [
+]
+end = [
+  "privacy",
+  "cpu",
+  "ram",
+  "minimal_net",
+  "volume",
+  "battery",
+  "brightness",
+  "Space",
+  "tray",
+  "Space",
+  "clock",
+  "Padding",
+]
+[bar.default.dead_zone.actions]
+scroll_down = "exec umbriel msg workspace-next"
+scroll_up = "exec umbriel msg workspace-previous"
+
+[widget.battery]
+show_label = true
+custom_label = "bat "
+show_glyph = false
+
+[widget.bluetooth]
+show_label = true
+peek = true
+
+[widget.brightness]
+show_label = true
+custom_label = "br "
+show_glyph = false
+[widget.brightness.actions]
+right = "brightness-set 0.02"
+
+[widget.clock]
+format = "{:%~a %e %R}"
+tooltip_format = "{:%~A, %X%n%-e de %~B}"
+
+[widget.media]
+hide_when_no_media = true
+min_length = 0
+scroll_repeat = "steps"
+[widget.media.actions]
+scroll_down = "media volume-down 5"
+scroll_up = "media volume-up 5"
+
+[widget.network]
+show_label = true
+custom_label = "net "
+show_glyph = false
+
+[widget.privacy]
+active_color = "on_primary"
+capsule = true
+capsule_fill = "primary"
+hide_inactive = true
+
+[widget.ram]
+custom_label = "ram "
+show_glyph = false
+visualization = "none"
+
+[widget.cpu]
+custom_label = "cpu "
+show_glyph = false
+visualization = "none"
+
+[widget.tray]
+drawer = true
+detached_panel = true
+match_adjacent_spacing = true
+glyph = "caret-down"
+
+[widget.volume]
+show_label = true
+custom_label = "vol "
+show_glyph = false
+
+# Separators
+[widget.Separator]
+type = "text"
+text = "𝇁"
+color = "outline_variant"
+interactive = false
+
+[widget.Divider]
+type = "text"
+text = "|"
+interactive = false
+color = "#00000000"
+capsule = true
+capsule_fill = "outline_variant"
+capsule_padding = 0
+font_scale = 0.3
+
+[widget.Padding]
+length = 20
+type = "spacer"
+
+[widget."No Space"]
+length = 0
+type = "spacer"
+
+[widget.Space]
+length = 8
+type = "spacer"
+
+# Community Plugins
+[widget.phone_connect]
+type = "icefish/phone-connect:bar"
+
+# Personal plugins
+[widget.base]
+type = "oldirtty/base:widget"
+
+[widget.minimal_net]
+type = "oldirtty/minimal:wifi"
+custom_label = "net  "
+
+[widget.dynamic_workspaces]
+type = "oldirtty/dynamic-workspaces:workspaces"
+# custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+# custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
+custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
+font_mode = "Default"
+active_padding = 12
+inactive_padding = 12
+gap = 0
+min_workspaces = 9

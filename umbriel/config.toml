@@ -1,0 +1,18 @@
+# config.toml
+
+[include]
+files = [
+    "base/general.toml",
+    "base/layout.toml",
+    "base/input.toml",
+    "base/keybinds.toml",
+    "base/rules.toml",
+    "base/animations.toml",
+    "noctalia/keybinds.toml",
+    "local.toml",
+]
+
+[include.optional]
+files = [
+    "noctalia/colors.toml",
+]
