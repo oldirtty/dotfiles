@@ -2,8 +2,8 @@
 
 [appearance]
 prefer_no_csd = true
-border_width = 2              # 0-100
-outer_border_width = 0        # 0-100
+border_width = 1              # 0-100
+outer_border_width = 1        # 0-100
 corner_radius = 0
 
 [colors.overview]
@@ -29,7 +29,7 @@ saturation = 1.1 # 0.0-2.0
 mode = "off"
 height = 28
 button_position = "right"
-buttons = ["minimize", "maximize", "close"]
+buttons = []
 button_corner_radius = 80
 title_align = "center"
 
@@ -55,10 +55,10 @@ gap = 4
 extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 
 [layout.struts]
-left = 4
-right = 4
-top = 4
-bottom = 4
+left = 12
+right = 12
+top = 12
+bottom = 12
 
 [layout.master]
 position = "left"
