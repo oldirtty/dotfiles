@@ -14,6 +14,10 @@ input_path = "../ghostty/template.ghostty"
 output_path = "$XDG_CONFIG_HOME/ghostty/themes/Noctalia.conf"
 post_hook = "pkill -USR2 ghostty"
 
+[theme.templates.user.luciole]
+input_path = "../luciole/template.luciole.toml"
+output_path = "$XDG_CONFIG_HOME/luciole/colors.toml"
+
 [theme.templates.user.monstar]
 input_path = "../monstar/template.monstar"
 output_path = "$XDG_CONFIG_HOME/monstar/themes/Noctalia.conf"
