@@ -5,16 +5,23 @@
 [control_center]
 sidebar = "full"
 sidebar_section = "none"
+show_session_button = true
 
 [notification]
 border_width = 1.0
+offset_x = 4
+offset_y = 4
 
 [osd]
+orientation = "vertical"
+position_vertical = "center_right"
 border_width = 1.0
+offset_x = 64
+offset_y = 4
 
 [shell]
 corner_radius_scale = 0.0
-font_family = "CP437 12x24"
+font_family = "Adwaita Sans"
 button_borders = false
 card_borders = false
 input_borders = true
@@ -34,11 +41,11 @@ transparency_mode = "solid"
 [dock]
 enabled = true
 reserve_space = false
-shadow = true
+shadow = false
 position = "bottom"
 border_width = 1.0
-radius = 8
-margin_edge = 12
+radius = 10
+margin_edge = 4
 item_spacing = 0
 show_dots = true
 inactive_opacity = 1
@@ -51,6 +58,7 @@ cross_axis_padding = 4
 ################ BAR ################
 #####################################
 [bar.default]
+font_family = "JetBrainsMono NF"
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
@@ -61,6 +69,7 @@ radius = 0
 widget_spacing = 12
 capsule_radius = 2
 capsule_thickness = 0.75
+icon_color = "outline_variant"
 start = [
   "dynamic_workspaces",
   "No Space",
@@ -104,7 +113,7 @@ show_glyph = false
 right = "brightness-set 0.02"
 
 [widget.clock]
-format = "{:%~a %e %R}"
+format = "{:%~a %0e %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
 
 [widget.media]
@@ -194,7 +203,7 @@ type = "oldirtty/dynamic-workspaces:workspaces"
 # custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
 custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
 font_mode = "Default"
-active_padding = 12
-inactive_padding = 12
+active_padding = 10
+inactive_padding = 10
 gap = 0
 min_workspaces = 9
