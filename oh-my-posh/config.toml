@@ -71,4 +71,4 @@ newline = true
   style = "plain"
   foreground = "green"
   foreground_templates = ["{{ if gt .Code 0 }}red{{ end }}"]
-  template = "<b>{{ if .Root }}#{{ else }}❯{{ end }}</b>"
+  template = "<b>{{ if .Root }}#{{ else }}${{ end }}</b>"
