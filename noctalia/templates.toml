@@ -5,10 +5,6 @@ input_path = "templates/accent.hex"
 output_path = "~/.cache/noctalia/accent.hex"
 post_hook = "pkill -USR1 -x zsh"
 
-[theme.templates.user.fzf]
-input_path = "$XDG_CONFIG_HOME/zsh/template.fzf.opts"
-output_path = "~/.cache/noctalia/fzf.opts"
-
 [theme.templates.user.ghostty]
 input_path = "$XDG_CONFIG_HOME/ghostty/template.ghostty"
 output_path = "$XDG_CONFIG_HOME/ghostty/themes/Noctalia.conf"
