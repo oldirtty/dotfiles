@@ -1,11 +1,11 @@
 # aliases.zsh
 alias cd='z'
-alias ls='eza --group-directories-first --color=auto --icons never'
+alias ls='eza --group-directories-first --color=auto --icons=never'
 alias lsa='ls -A'
 alias ll='ls -l'
 alias la='ls -lA'
 alias eza='eza --icons --group-directories-first'
-alias tree='eza --tree --icons --git-ignore'
+alias tree='eza --tree --icons=never --git-ignore'
 alias open='xdg-open'
 
 alias vidir='VISUAL="hx" vidir'

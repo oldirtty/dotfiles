@@ -10,3 +10,8 @@ filters = ["host", "directory", "global"]
 
 [daemon]
 enabled = false
+
+[logs]
+enabled = true
+dir = "~/.cache/atuin/logs"
+level = "info"
