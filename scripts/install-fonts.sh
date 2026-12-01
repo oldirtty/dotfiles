@@ -1,39 +1,28 @@
 #!/usr/bin/env bash
+# scripts/install-fonts.sh
 set -euo pipefail
 
-FONT_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/fonts"
+FONT_DIR="$HOME/.local/share/fonts"
+ADWAITA_VERSION="51.0"
+NERD_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download"
+ADWAITA_URL="https://download.gnome.org/sources/adwaita-fonts/${ADWAITA_VERSION%%.*}/adwaita-fonts-$ADWAITA_VERSION.tar.xz"
+
 mkdir -p "$FONT_DIR"
 
-FLAG_FILE="$FONT_DIR/.nerd-fonts-installed"
+# install_font <name> <url> [tar args]
+install_font() {
+  local name="$1" url="$2"; shift 2
+  local dest="$FONT_DIR/$name" tmp
+  [ -d "$dest" ] && return
+  echo "Installing font: $name"
+  tmp=$(mktemp -d)
+  curl -fsSL "$url" | tar -xJ -C "$tmp" "$@"
+  chmod 755 "$tmp"
+  mv "$tmp" "$dest"
+}
 
-if [ ! -f "$FLAG_FILE" ]; then
-  echo "Installing all Nerd Fonts..."
-  tmp_dir=$(mktemp -d)
-  pushd "$tmp_dir" > /dev/null
-
-  curl -fsSL https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/install.sh -o install.sh
-  chmod u+x install.sh
-  ./install.sh install all
-
-  popd > /dev/null
-  rm -rf "$tmp_dir"
-  touch "$FLAG_FILE"
-else
-  echo "Nerd Fonts already installed. Skipping..."
-fi
-
-SS_DIR="$FONT_DIR/SunghyunSans"
-if [ ! -d "$SS_DIR" ]; then
-  echo "Installing font: Sunghyun Sans"
-  tmp=$(mktemp)
-  tmp_extract=$(mktemp -d)
-  curl -fsSL https://github.com/anaclumos/sunghyun-sans/releases/latest/download/SunghyunSans-OTF.zip -o "$tmp"
-  unzip -q "$tmp" -d "$tmp_extract"
-  mkdir -p "$SS_DIR"
-  find "$tmp_extract" -name '*.otf' -exec cp {} "$SS_DIR"/ \;
-  rm -rf "$tmp" "$tmp_extract"
-else
-  echo "Sunghyun Sans already installed. Skipping..."
-fi
+install_font JetBrainsMonoNF "$NERD_URL/JetBrainsMono.tar.xz"
+install_font TerminessNF "$NERD_URL/Terminus.tar.xz"
+install_font AdwaitaSans "$ADWAITA_URL" --strip-components=2 --wildcards '*/sans/*.ttf'
 
 fc-cache -f

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# scripts/install-mpv-shaders.sh
 set -euo pipefail
 
 SHADERS_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/mpv/shaders"

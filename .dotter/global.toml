@@ -1,3 +1,5 @@
+# global.toml
+
 [settings]
 default_target_type = "symbolic"
 
@@ -11,8 +13,9 @@ depends = [
 
 #### Common Packages ####
 [bin.files]
-"bin" = "~/.local/bin"
-"scripts" = "~/.bin"
+"scripts/bak" = "~/.local/bin/bak"
+"scripts/reload-noctalia.sh" = "~/.bin/reload-noctalia.sh"
+"scripts/reload-portals.sh" = "~/.bin/reload-portals.sh"
 
 [git.files]
 "gitconfig" = "~/.gitconfig"

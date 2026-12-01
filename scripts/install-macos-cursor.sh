@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# scripts/install-macos-cursor.sh
 set -euo pipefail
 
 ICON_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/icons"

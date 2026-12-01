@@ -1,1 +1,3 @@
+# thinkpad.toml
+
 packages = ["base", "thinkpad"]
