@@ -2,9 +2,9 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = CP437 12x24
+font-family = Terminess Nerd Font
 font-size = 12
-w
+
 #### Window Configuration ####
 background-opacity = 1.0
 window-padding-x = 4
