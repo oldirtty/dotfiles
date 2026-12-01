@@ -14,7 +14,7 @@
       "6": "cyan",
       "7": "white",
       "8": "bright_black",
-      "9": "bright_white"
+      "9": "@137"
     },
     "padding": {
       "top": 0,
@@ -28,6 +28,8 @@
       "type": "string"
     },
     "color": {
+      "keys": "@137",
+      "title": "@137",
       "separator": "white"
     },
     "percent": { "type": 3 },

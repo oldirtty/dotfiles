@@ -7,13 +7,14 @@ default_target_type = "symbolic"
 [base]
 depends = [
   "bin", "git", "zsh", "atuin", "fastfetch", "ghostty", "helix",
-  "luciole", "monstar", "mpv", "noctalia", "oh-my-posh", "tmux",
+  "luciole", "monstar", "mpv", "noctalia", "starship", "tmux",
   "umbriel", "zathura", "zed", "zen"
 ]
 
 #### Common Packages ####
 [bin.files]
 "scripts/bak" = "~/.local/bin/bak"
+"scripts/sync-accent" = "~/.local/bin/sync-accent"
 "scripts/reload-noctalia.sh" = "~/.bin/reload-noctalia.sh"
 "scripts/reload-portals.sh" = "~/.bin/reload-portals.sh"
 
@@ -21,10 +22,10 @@ depends = [
 "gitconfig" = "~/.gitconfig"
 
 [atuin.files]
-"atuin" = "~/.config/atuin"
+"atuin.toml" = "~/.config/atuin/config,toml"
 
 [fastfetch.files]
-"fastfetch" = "~/.config/fastfetch"
+"fastfetch.jsonc" = "~/.config/fastfetch/config.jsonc"
 
 [ghostty.files]
 "ghostty" = "~/.config/ghostty"
@@ -44,8 +45,8 @@ depends = [
 [noctalia.files]
 "noctalia" = "~/.config/noctalia"
 
-[oh-my-posh.files]
-"oh-my-posh" = "~/.config/oh-my-posh"
+[starship.files]
+"starship.toml" = "~/.config/starship.toml"
 
 [tmux.files]
 "tmux" = "~/.config/tmux"

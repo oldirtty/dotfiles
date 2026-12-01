@@ -17,6 +17,7 @@ _gen_completion lazygit completion zsh
 _gen_completion luciole completions zsh
 _gen_completion noctalia completions zsh
 _gen_completion rbw gen-completions zsh
+_gen_completion starship completions zsh
 
 regen-completions() {
   rm -f $_comp_dir/_*

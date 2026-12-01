@@ -10,10 +10,9 @@ alias open='xdg-open'
 
 alias vidir='VISUAL="hx" vidir'
 alias lzg="lazygit"
-alias omp="oh-my-posh"
-alias fastfetch='fastfetch --color-title "$NOCTALIA_ACCENT" --color-keys "$NOCTALIA_ACCENT" --logo-color-9 "$NOCTALIA_ACCENT"'
-alias sysfetch='fastfetch -c neofetch.jsonc --logo-type none --color-keys "$NOCTALIA_ACCENT"'
-alias ff='fastfetch'
+alias neofetch="fastfetch -c neofetch.jsonc"
+alias sysfetch="fastfetch -c neofetch.jsonc --logo-type none"
+alias ff="fastfetch"
 
 # Global aliases
 alias -g ...='../..'

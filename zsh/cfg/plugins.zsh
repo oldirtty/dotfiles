@@ -31,14 +31,13 @@ zinit ice as"command" from"gh-r" \
   src"init.zsh"
 zinit light atuinsh/atuin
 
-# oh-my-posh via zinit (GitHub Releases)
+# starship via zinit (GitHub Releases)
 zinit ice as"command" from"gh-r" \
-  bpick"posh-linux-amd64" \
-  mv"posh-linux-amd64 -> oh-my-posh" \
-  atclone"./oh-my-posh init zsh --config ~/.config/oh-my-posh/config.toml > init.zsh" \
+  bpick"starship-x86_64-unknown-linux-gnu.tar.gz" \
+  atclone"./starship init zsh > init.zsh; ./starship completions zsh > _starship" \
   atpull"%atclone" \
   src"init.zsh"
-zinit light JanDeDobbeleer/oh-my-posh
+zinit light starship/starship
 
 # Load autosuggestions synchronously so Turbo Mode never leaks its plugin directory as PWD
 zi lucid for \
