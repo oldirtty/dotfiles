@@ -47,7 +47,7 @@ set search-hadjust true
 set adjust-open width
 
 " Typography
-set font "CP437 12x24 Nerd Font 13"
+set font "Terminess Nerd Font Nerd Font 13"
 
 " -----------------------------------------------------------------------------
 " Zathura mappings

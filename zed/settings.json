@@ -148,7 +148,7 @@
   },
 
   // ########### FONTS ###########
-  "ui_font_family": "CP437 12x24",
+  "ui_font_family": "Adwaita Sans",
   "ui_font_size": 16.0,
   "buffer_font_family": "JetBrainsMonoNL Nerd Font",
   "buffer_font_size": 15.0,
@@ -158,7 +158,7 @@
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
     "font_size": 15,
-    "font_family": "CP437 12x24",
+    "font_family": "Terminess Nerd Font",
     "font_features": {
       "calt": false
     },
