@@ -1,0 +1,58 @@
+# zathurarc
+include noctaliarc
+
+# Font
+set font "Edlo Nerd Font 11"
+
+# GUI: s = statusbar (page number), v = vertical scrollbar
+set guioptions "sv"
+set statusbar-h-padding 4
+set statusbar-v-padding 1
+
+# Behavior
+set recolor true
+set recolor-reverse-video true
+set recolor-keephue true
+set selection-clipboard false
+set incremental-search true
+set search-hadjust true
+set adjust-open width
+
+# Mappings (normal mode)
+unmap +
+unmap -
+unmap =
+map <C--> zoom out
+map <C-=> zoom in
+map <C-0> zoom default
+
+map u scroll half-up
+map d scroll half-down
+map k scroll half-up
+map j scroll half-down
+map D toggle_page_mode
+map r reload
+map R rotate
+map i recolor
+map p print
+map z zoom in
+map Z zoom out
+map f toggle_fullscreen
+
+# Mappings (fullscreen mode)
+unmap [fullscreen] +
+unmap [fullscreen] -
+unmap [fullscreen] =
+map [fullscreen] <C--> zoom out
+map [fullscreen] <C-=> zoom in
+map [fullscreen] <C-0> zoom default
+
+map [fullscreen] u scroll half-up
+map [fullscreen] d scroll half-down
+map [fullscreen] f toggle_fullscreen
+
+# Bookmarks
+unmap b
+map b feedkeys ":blist<Return>"
+map <C-b> feedkeys ":bdelete "
+map B feedkeys ":bmark "
