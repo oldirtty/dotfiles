@@ -2,9 +2,9 @@
 
 [appearance]
 prefer_no_csd = true
-border_width = 3              # 0-100
+border_width = 1              # 0-100
 outer_border_width = 1        # 0-100
-corner_radius = 0
+corner_radius = 4
 
 [colors.overview]
 workspace_background = "#00000000"
@@ -29,8 +29,8 @@ saturation = 1.1 # 0.0-2.0
 mode = "off"
 height = 28
 button_position = "right"
-buttons = []
-# buttons = ["minimize", "maximize", "close"]
+# buttons = []
+buttons = ["minimize", "maximize", "close"]
 button_corner_radius = 80
 title_align = "center"
 

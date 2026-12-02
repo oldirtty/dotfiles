@@ -27,12 +27,11 @@ settings_show_advanced = true
 telemetry_enabled = true
 
 [shell.launcher]
-provider_prefix = " "
-search_position = "top"
 show_session_button = false
 show_settings_button = false
 category_icons_only = true
-width = 640
+provider_prefix = " "
+width = 680
 
 [shell.launcher.providers.panels]
 prefix = "p"
@@ -49,7 +48,7 @@ control_center_placement = "floating"
 open_near_click_control_center = true
 wallpaper_placement = "floating"
 wallpaper_position = "center"
-# Session Panel
+#>>>> Session Panel
 session_placement = "floating"
 session_position = "center"
 open_near_click_session = true

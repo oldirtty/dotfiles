@@ -1,6 +1,4 @@
-#####################################
-############# GENERAL ###############
-#####################################
+    #>>>> GENERAL <<<<#
 
 [control_center]
 sidebar = "full"
@@ -20,8 +18,8 @@ offset_x = 64
 offset_y = 4
 
 [shell]
-corner_radius_scale = 0.0
-font_family = "Adwaita Sans"
+corner_radius_scale = 0.25
+font_family = "SF Pro Text"
 button_borders = false
 card_borders = false
 input_borders = true
@@ -35,9 +33,8 @@ shadow = false
 floating_offset = 4
 transparency_mode = "solid"
 
-#####################################
-############### DOCK ################
-#####################################
+    #>>>> DOCK <<<<#
+
 [dock]
 enabled = true
 reserve_space = false
@@ -54,11 +51,10 @@ inactive_scale = 1
 main_axis_padding = 8
 cross_axis_padding = 4
 
-#####################################
-################ BAR ################
-#####################################
+    #>>>> BAR <<<<#
+
 [bar.default]
-font_family = "JetBrainsMono NF"
+font_family = "Edlo Nerd Font"
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
@@ -206,4 +202,4 @@ font_mode = "Default"
 active_padding = 10
 inactive_padding = 10
 gap = 0
-min_workspaces = 9
+min_workspaces = 5

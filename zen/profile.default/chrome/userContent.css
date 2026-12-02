@@ -83,16 +83,18 @@
 
   /* Corner radius */
   * {
-    --border-radius-xsmall: 2px !important;
-    --border-radius-small: 2px !important;
-    --border-radius-medium: 2px !important;
-    --border-radius-large: 2px !important;
-    --page-nav-button-border-radius: 2px !important;
+    --noctalia-radius: 4;
+    --border-radius-xsmall: var(--noctalia-radius) !important;
+    --border-radius-small: var(--noctalia-radius) !important;
+    --border-radius-medium: var(--noctalia-radius) !important;
+    --border-radius-large: var(--noctalia-radius) !important;
+    --page-nav-button-border-radius: var(--noctalia-radius) !important;
     --border-radius-circle: 999px !important;
+
+    button:not(.toggle-button), .zenThemeMarketplaceItem {
+      border-radius: var(--noctalia-radius) !important;
+      --toggle-border-radius: 999px !important;
+    }
   }
 
-  button:not(.toggle-button), .zenThemeMarketplaceItem {
-    border-radius: 2px !important;
-    --toggle-border-radius: 999px !important;
-  }
 }
