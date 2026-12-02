@@ -4,8 +4,7 @@ export EDITOR=hx
 export VISUAL="$EDITOR"
 
 export ATUIN_HOME="${XDG_DATA_HOME:-$HOME/.local/share}/atuin"
-export GNOME_KEYRING_CONTROL="$XDG_RUNTIME_DIR/keyring"
-export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/keyring/ssh"
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
 export TIMEFMT=$'\nreal\t%E\nuser\t%U\nsys\t%S'
 
 # Paths

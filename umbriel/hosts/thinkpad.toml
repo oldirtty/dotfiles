@@ -9,7 +9,7 @@ autostart = [
 layout = "br"
 variant = "thinkpad"
 model = "abnt2"
-options = ""        # XKB options, comma-separated
+options = "compose:menu" # XKB options, comma-separated
 
 [events]
 lid_close = "umbriel msg output-disable:eDP-1"
