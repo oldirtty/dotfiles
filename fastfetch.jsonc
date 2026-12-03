@@ -52,6 +52,11 @@
       "key": "kernel ",
       "format": "{release}"
     },
+        {
+      "type": "host",
+      "key": "host   ",
+      "format": "{family}"
+    },
     {
       "type": "packages",
       "key": "pkgs   ",
