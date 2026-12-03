@@ -27,6 +27,7 @@ background_unfocused = "{{colors.surface_container.default.hex}}FF"
 text = "{{colors.on_surface.default.hex}}01"
 text_unfocused = "{{colors.on_surface_variant.default.hex}}01"
 close = "{{colors.terminal_bright_red.default.hex}}FF"
+close_glyph_hover = "{{colors.on_surface.default.hex}}FF"
 maximize = "{{colors.terminal_bright_green.default.hex}}FF"
 minimize = "{{colors.terminal_bright_yellow.default.hex}}FF"
 

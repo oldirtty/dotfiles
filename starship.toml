@@ -1,7 +1,12 @@
 "$schema" = "https://starship.rs/config-schema.json"
 
 add_newline = false
-format = "$username$hostname$directory$git_branch$git_state$git_status $character"
+format = """\
+$username$hostname\
+$directory\
+$git_branch$git_state$git_status\
+$character\
+"""
 right_format = "$cmd_duration"
 
 [username]
@@ -13,7 +18,7 @@ show_always = false
 [hostname]
 ssh_only = true
 style = "bold 137"
-format = "[@](bold white)[$hostname]($style) "
+format = "[@](bold white)[$hostname]($style):"
 
 [directory]
 truncation_length = 0
@@ -25,13 +30,13 @@ substitutions =[{from = ".dotfiles", to = "dotfiles"}]
 
 [git_branch]
 symbol = ' '
-format = ' on [$symbol$branch(:$remote_branch)]($style)'
+format = '[\($symbol$branch(:$remote_branch)\)]($style)'
 
 [git_state]
-format = '\( [$state( $progress_current/$progress_total)]($style)\)'
+format = '\([$state( $progress_current/$progress_total)]($style)\)'
 
 [git_status]
-format ='([ \($all_status$ahead_behind\)]($style))'
+format ='([\[$all_status$ahead_behind\]]($style))'
 style = "cyan"
 
 [character]

@@ -17,7 +17,7 @@
       "9": "@137"
     },
     "padding": {
-      "top": 0,
+      "top": 1,
       "right": 3,
       "left": 0
     }
@@ -36,9 +36,10 @@
     "separator": " "
   },
   "modules": [
+    { "type": "break" },
     {
       "type": "title",
-      "format": "{user-name-colored}{#white}@{#}{host-name-colored}"
+      "format": "{user-name-colored}{#bold_white}@{#}{host-name-colored}"
     },
     {
       "type": "os",
@@ -54,41 +55,41 @@
     {
       "type": "packages",
       "key": "pkgs   ",
-      "format": "{?pacman}{pacman} {#light_black}(pacman){#}{?}{?dpkg}{dpkg} {#light_black}(dpkg){#}{?}{?rpm}{rpm} {#light_black}(rpm){#}{?}{?guix-system}{guix-system} (system), {?}{?guix-home}{guix-home} (home), {?}{?guix-user}{guix-user} (user){?}{?xbps}{xbps} (xbps){?}"
+      "format": "{?pacman}{pacman} (pacman){?}{?dpkg}{dpkg} (dpkg){?}{?rpm}{rpm} (rpm){?}{?guix-system}{guix-system} (system), {?}{?guix-home}{guix-home} (home), {?}{?guix-user}{guix-user} (user){?}{?xbps}{xbps} (xbps){?}"
     },
     {
       "type": "de",
       "keyIcon": "",
       "key": "de     ",
-      "format": "{pretty-name} {#light_black}(v{version})"
+      "format": "{pretty-name}"
     },
     {
       "type": "shell",
       "keyIcon": "",
       "key": "shell  ",
-      "format": "{pretty-name} {#light_black}(v{version})"
+      "format": "{pretty-name}"
     },
     {
       "type": "terminal",
       "keyIcon": "",
       "key": "term   ",
-      "format": "{pretty-name} {?version}{#light_black}(v{version}){?}"
+      "format": "{pretty-name}"
     },
     {
       "type": "wm",
       "key": "wm     ",
-      "format": "{pretty-name} {?version}{#light_black}(v{version}){?}"
+      "format": "{pretty-name}"
     },
     {
       "type": "memory",
       "key": "memory ",
-      "format": "{used~,-4} / {total} {#light_black}({percentage}{#light_black})"
+      "format": "{used~,-4} / {total}"
     },
     // {
     //   "type": "disk",
-    //   "key": "disk{5} ",
+    //   "key": "disk{5}  ",
     //   "hideFS": "vfat",
-    //   "format": "{size-used~,-4} / {size-total} {#light_black}({filesystem})"
+    //   "format": "{size-used~,-4} / {size-total}"
     // },
     {
       "type": "disk",

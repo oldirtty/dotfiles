@@ -18,6 +18,7 @@
   --zen-branding-dark: var(--noctalia-surface) !important;
   --zen-branding-paper: var(--noctalia-on-surface) !important;
   --zen-toolbar-element-bg: var(--noctalia-container-highest) !important;
+  --zen-little-window-open-background: var(--noctalia-container-high) !important;
 
   --toolbar-color: var(--noctalia-on-surface) !important;
   --toolbar-field-color: var(--noctalia-on-surface) !important;

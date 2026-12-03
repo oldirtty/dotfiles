@@ -54,7 +54,8 @@ cross_axis_padding = 4
     #>>>> BAR <<<<#
 
 [bar.default]
-font_family = "Edlo Nerd Font"
+font_family = "Tamzen"
+font_scale = 1.2
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
@@ -65,20 +66,19 @@ radius = 0
 widget_spacing = 12
 capsule_radius = 2
 capsule_thickness = 0.75
-icon_color = "outline_variant"
+icon_color = "on_surface_variant"
 start = [
   "dynamic_workspaces",
-  "No Space",
-  "Divider",
-  "media",
 ]
 center = [
+  "media",
 ]
 end = [
   "privacy",
   "cpu",
   "ram",
-  "minimal_net",
+  "bt",
+  "net",
   "volume",
   "battery",
   "brightness",
@@ -86,6 +86,9 @@ end = [
   "tray",
   "Space",
   "clock",
+  # "Divider",
+  # "No Space",
+  # "control-center"
   "Padding",
 ]
 [bar.default.dead_zone.actions]
@@ -109,8 +112,17 @@ show_glyph = false
 right = "brightness-set 0.02"
 
 [widget.clock]
-format = "{:%~a %0e %R}"
+format = "{:%R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
+
+[widget.control-center]
+capsule = true
+capsule_opacity = 0.0
+capsule_padding = 18
+custom_image_colorize = true
+icon_color = "on_surface"
+[widget.control-center.actions]
+right = "settings-open"
 
 [widget.media]
 hide_when_no_media = true
@@ -145,7 +157,8 @@ visualization = "none"
 drawer = true
 detached_panel = true
 match_adjacent_spacing = true
-glyph = "caret-down"
+glyph = "caret-down-filled"
+icon_color = "on_surface"
 
 [widget.volume]
 show_label = true
@@ -189,17 +202,22 @@ type = "icefish/phone-connect:bar"
 [widget.base]
 type = "oldirtty/base:widget"
 
-[widget.minimal_net]
-type = "oldirtty/minimal:wifi"
-custom_label = "net  "
+[widget.net]
+type = "oldirtty/minimal:net"
+custom_label = "net "
+
+[widget.bt]
+type = "oldirtty/minimal:bluetooth"
+custom_label = "bt "
 
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
-# custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
 # custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
-custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
-font_mode = "Default"
-active_padding = 10
-inactive_padding = 10
-gap = 0
-min_workspaces = 5
+# custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
+pill_size_mode = "Fixed_Length"
+inactive_length = 1.1
+active_length = 1.1
+focused_foreground = "primary"
+background_opacity = 0
+min_workspaces = 9

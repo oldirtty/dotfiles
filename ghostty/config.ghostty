@@ -1,8 +1,7 @@
-####
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = Edlo Nerd Font
+font-family = Tamzen
 font-size = 10
 
 #### Window & Cursor configuration ####
@@ -10,6 +9,7 @@ window-decoration = true
 background-opacity = 1.0
 window-padding-x = 4
 window-padding-y = 4
+adjust-cell-height = -5%
 mouse-hide-while-typing = false
 confirm-close-surface = false
 gtk-single-instance = true

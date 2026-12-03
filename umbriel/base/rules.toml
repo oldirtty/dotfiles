@@ -98,6 +98,7 @@ match.app_id = ["firefox$", "zen$"]
 match.title = "^Picture-in-Picture$"
 default_floating = true
 default_maximize = true
+default_position = { x = 16, y = 16, anchor = "top_right" }
 
 # Floating web extension popups
 [[window_rule]]
@@ -105,6 +106,14 @@ match.title = "^Extension.*Zen Browser$"
 default_floating = true
 default_floating_size_px = { width = 400, height = 600}
 default_position = { x = 16, y = 16, anchor = "top_right" }
+
+# Floating Little Zen
+[[window_rule]]
+match.app_id = "^zen$"
+match.title = "(Little Zen)$"
+default_floating = true
+default_floating_size = { width = 0.6, height = 0.7 }
+
 
 # Floating audio files
 [[window_rule]]
