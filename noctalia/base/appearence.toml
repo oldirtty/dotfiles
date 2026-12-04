@@ -59,7 +59,7 @@ show_on_workspace_switch = false
 shadow = false
 margin_ends = 0
 panel_overlap = 0
-padding = 0
+padding = 12
 radius = 0
 widget_spacing = 12
 capsule_radius = 2
@@ -80,11 +80,9 @@ end = [
   "volume",
   "battery",
   "brightness",
-  "Space",
   "tray",
-  "Space",
   "clock",
-  "Padding",
+  "Padding"
 ]
 [bar.default.dead_zone.actions]
 scroll_down = "exec umbriel msg workspace-next"
@@ -92,7 +90,7 @@ scroll_up = "exec umbriel msg workspace-previous"
 
 [widget.battery]
 show_label = true
-custom_label = "bat "
+custom_label = "bat:"
 show_glyph = false
 
 [widget.bluetooth]
@@ -101,7 +99,7 @@ peek = true
 
 [widget.brightness]
 show_label = true
-custom_label = "br "
+custom_label = "br:"
 show_glyph = false
 [widget.brightness.actions]
 right = "brightness-set 0.02"
@@ -129,7 +127,7 @@ scroll_up = "media volume-up 5"
 
 [widget.network]
 show_label = true
-custom_label = "net "
+custom_label = "net:"
 show_glyph = false
 
 [widget.privacy]
@@ -139,12 +137,12 @@ capsule_fill = "primary"
 hide_inactive = true
 
 [widget.ram]
-custom_label = "ram "
+custom_label = "ram:"
 show_glyph = false
 visualization = "none"
 
 [widget.cpu]
-custom_label = "cpu "
+custom_label = "cpu:"
 show_glyph = false
 visualization = "none"
 
@@ -157,7 +155,7 @@ icon_color = "on_surface"
 
 [widget.volume]
 show_label = true
-custom_label = "vol "
+custom_label = "vol:"
 show_glyph = false
 
 # Separators
@@ -178,7 +176,7 @@ capsule_padding = 0
 font_scale = 0.3
 
 [widget.Padding]
-length = 20
+length = 8
 type = "spacer"
 
 [widget."No Space"]
@@ -199,16 +197,16 @@ type = "oldirtty/base:widget"
 
 [widget.net]
 type = "oldirtty/minimal:net"
-custom_label = "net "
+custom_label = "net:"
 
 [widget.bt]
 type = "oldirtty/minimal:bluetooth"
-custom_label = "bt "
+custom_label = "bt:"
 
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
-custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
-# custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
+# custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
 # custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
 pill_size_mode = "Fixed_Length"
 inactive_length = 1.1
