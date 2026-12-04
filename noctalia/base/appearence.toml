@@ -19,7 +19,7 @@ offset_y = 4
 
 [shell]
 corner_radius_scale = 0.25
-font_family = "SF Pro Text"
+font_family = "Ioskeley Mono NL"
 button_borders = false
 card_borders = false
 input_borders = true
@@ -54,8 +54,6 @@ cross_axis_padding = 4
     #>>>> BAR <<<<#
 
 [bar.default]
-font_family = "Tamzen"
-font_scale = 1.2
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
@@ -86,9 +84,6 @@ end = [
   "tray",
   "Space",
   "clock",
-  # "Divider",
-  # "No Space",
-  # "control-center"
   "Padding",
 ]
 [bar.default.dead_zone.actions]

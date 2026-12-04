@@ -4,14 +4,15 @@ set -euo pipefail
 
 FONT_DIR="$HOME/.local/share/fonts"
 SF_PRO_URL="https://github.com/sahibjotsaggu/San-Francisco-Pro-Fonts/archive/HEAD.tar.gz"
-EDLO_URL="https://raw.githubusercontent.com/ehamiter/Edlo/master"
-TAMZEN_URL="https://raw.githubusercontent.com/sunaku/tamzen-font/master/otb"
+NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz"
+IOSKELEY_URL="https://github.com/ahatem/IoskeleyMono/releases/download/v2.2.0/IoskeleyMono.zip"
+IOSKELEY_NL_URL="https://github.com/ahatem/IoskeleyMono/releases/download/v2.2.0/IoskeleyMono-NL.zip"
 
 mkdir -p "$FONT_DIR"
 
-# install_archive <name> <url>
+# install_archive <name> <url> [format: z|J|zip]
 install_archive() {
-  local name="$1" url="$2"
+  local name="$1" url="$2" comp="${3:-z}"
   local dest="$FONT_DIR/$name" tmp_extract tmp_dest
   [ -d "$dest" ] && return
 
@@ -19,7 +20,12 @@ install_archive() {
   tmp_extract=$(mktemp -d)
   tmp_dest=$(mktemp -d)
 
-  curl -fsSL "$url" | tar -xz -C "$tmp_extract"
+  if [ "$comp" = zip ]; then
+    curl -fsSL "$url" -o "$tmp_extract/archive.zip"
+    unzip -q "$tmp_extract/archive.zip" -d "$tmp_extract"
+  else
+    curl -fsSL "$url" | tar -x"$comp" -C "$tmp_extract"
+  fi
   find "$tmp_extract" -type f \( -iname '*.ttf' -o -iname '*.otf' \) -exec cp {} "$tmp_dest"/ \;
   rm -rf "$tmp_extract"
 
@@ -33,25 +39,9 @@ install_archive() {
   mv "$tmp_dest" "$dest"
 }
 
-# install_raw_files <name> <base_url> <file1> [file2...]
-install_raw_files() {
-  local name="$1" base_url="$2"; shift 2
-  local dest="$FONT_DIR/$name" tmp_dest
-  [ -d "$dest" ] && return
-
-  echo "Installing font: $name"
-  tmp_dest=$(mktemp -d)
-
-  for file in "$@"; do
-    curl -fsSL "$base_url/$file" -o "$tmp_dest/$file"
-  done
-
-  chmod 755 "$tmp_dest"
-  mv "$tmp_dest" "$dest"
-}
-
 install_archive SanFranciscoPro "$SF_PRO_URL"
-install_raw_files EdloNF "$EDLO_URL" edlo-nerd-font.ttf
-install_raw_files Tamzen "$TAMZEN_URL" Tamzen10x20b.otb Tamzen10x20r.otb
+install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
+install_archive IoskeleyMono "$IOSKELEY_URL" zip
+install_archive IoskeleyMonoNL "$IOSKELEY_NL_URL" zip
 
 fc-cache -f
