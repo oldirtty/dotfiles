@@ -1,0 +1,3 @@
+# netsphere.toml
+
+packages = ["base", "netsphere"]

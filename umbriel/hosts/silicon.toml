@@ -1,4 +1,4 @@
-# machines/thinkpad.toml
+# hosts/silicon.toml
 
 [general]
 autostart = [
@@ -7,7 +7,7 @@ autostart = [
 
 [input.keyboard]
 layout = "br"
-variant = "thinkpad"
+variant = "silicon"
 model = "abnt2"
 options = "compose:menu" # XKB options, comma-separated
 

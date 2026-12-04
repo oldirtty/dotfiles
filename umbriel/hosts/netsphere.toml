@@ -1,4 +1,4 @@
-# machines/osiris.toml
+# hosts/netsphere.toml
 
 [general]
 autostart = [

@@ -71,12 +71,12 @@ depends = [
 "zsh/cfg" = "~/.config/zsh"
 
 #### Host-Specific Packages ####
-[osiris]
+[netsphere]
 depends = ["umbriel"]
-[osiris.files]
-"umbriel/hosts/osiris.toml" = "~/.config/umbriel/local.toml"
+[netsphere.files]
+"umbriel/hosts/netsphere.toml" = "~/.config/umbriel/local.toml"
 
-[thinkpad]
+[silicon]
 depends = ["umbriel"]
-[thinkpad.files]
-"umbriel/hosts/thinkpad.toml" = "~/.config/umbriel/local.toml"
+[silicon.files]
+"umbriel/hosts/silicon.toml" = "~/.config/umbriel/local.toml"
