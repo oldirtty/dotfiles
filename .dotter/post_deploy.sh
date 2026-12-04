@@ -13,9 +13,6 @@ run_once() {
   touch "$STATE/$id"
 }
 
-# system setup
-"$HOME/.dotfiles/scripts/install-keyd.sh"
-
 # home setup
 run_once "$HOME/.dotfiles/scripts/install-fonts.sh"
 run_once "$HOME/.dotfiles/scripts/install-macos-cursor.sh"
