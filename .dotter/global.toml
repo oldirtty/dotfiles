@@ -55,7 +55,10 @@ depends = [
 "tmux" = "~/.config/tmux"
 
 [umbriel.files]
-"umbriel" = "~/.config/umbriel"
+"umbriel/base" = "~/.config/umbriel/base"
+"umbriel/noctalia" = "~/.config/umbriel/noctalia"
+"umbriel/config.toml" = "~/.config/umbriel/config.toml"
+"umbriel/template.umbriel.toml" = "~/.config/umbriel/template.umbriel.toml"
 
 [zathura.files]
 "zathura" = "~/.config/zathura"
