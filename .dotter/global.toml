@@ -6,7 +6,7 @@ default_target_type = "symbolic"
 #### Meta-package Base ####
 [base]
 depends = [
-  "bin", "git", "zsh", "atuin", "fastfetch", "ghostty", "helix",
+  "bin", "git", "zsh", "atuin", "fastfetch", "fontconfig", "ghostty", "helix",
   "luciole", "monstar", "mpv", "noctalia", "starship", "tmux",
   "umbriel", "zathura", "zed", "zen"
 ]
@@ -22,10 +22,13 @@ depends = [
 "gitconfig" = "~/.gitconfig"
 
 [atuin.files]
-"atuin.toml" = "~/.config/atuin/config,toml"
+"atuin.toml" = "~/.config/atuin/config.toml"
 
 [fastfetch.files]
 "fastfetch.jsonc" = "~/.config/fastfetch/config.jsonc"
+
+[fontconfig.files]
+"fontconfig" = "~/.config/fontconfig"
 
 [ghostty.files]
 "ghostty" = "~/.config/ghostty"
