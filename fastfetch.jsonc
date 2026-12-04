@@ -83,13 +83,13 @@
     {
       "type": "memory",
       "key": "memory ",
-      "format": "{used~,-4} / {total}"
+      "format": "{used~,-4} / {total}"
     },
     // {
     //   "type": "disk",
     //   "key": "disk{5}  ",
     //   "hideFS": "vfat",
-    //   "format": "{size-used~,-4} / {size-total}"
+    //   "format": "{size-used~,-4} / {size-total}"
     // },
     {
       "type": "disk",
