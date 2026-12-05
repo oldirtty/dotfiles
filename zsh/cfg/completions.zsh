@@ -10,14 +10,17 @@ _gen_completion() {
   "$cmd" "$@" > $file 2>/dev/null || rm -f $file
 }
 
-_gen_completion atuin gen-completions --shell=zsh
+# tools
 _gen_completion dotter gen-completions --shell=zsh
+_gen_completion atuin gen-completions --shell=zsh
 _gen_completion gowall completion zsh
 _gen_completion lazygit completion zsh
-_gen_completion luciole completions zsh
-_gen_completion noctalia completions zsh
 _gen_completion rbw gen-completions zsh
 _gen_completion starship completions zsh
+# noctalia stack
+_gen_completion noctalia completions zsh
+_gen_completion luciole completions zsh
+_gen_completion umbriel completions zsh
 
 regen-completions() {
   rm -f $_comp_dir/_*
