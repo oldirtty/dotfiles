@@ -33,3 +33,8 @@ layout.mode = "dwindle"
 [[window_rule]]
 match.app_id = "(s|S)potifast$"
 default_output = "Samsung Electric Company LF24T35 HX5W300850"
+
+#### Scratchpad ####
+[keybinds]
+"Mod+Grave" = "scratchpad-toggle"
+"Mod+Shift+Grave" = "window-toggle-scratchpad"

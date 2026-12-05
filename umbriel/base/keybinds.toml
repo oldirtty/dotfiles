@@ -13,15 +13,12 @@
 #### General ####
 "Mod+Tab" = "overview-toggle"
 "Mod+Slash" = "cheatsheet-toggle"
-"Mod+KP_Divide" = "cheatsheet-toggle"
 "Mod+Alt+Q" = "session-quit"
 "Escape" = "submap reset"
 #TODO: "Mod+E" = expand to edges
 
 #### Scratchpad ####
-"Mod+Grave" = "scratchpad-toggle"
 "Mod+Shift+Tab" = "scratchpad-focus-next"
-"Mod+Shift+Grave" = "window-toggle-scratchpad"
 
 #################################
 ########## Workspaces ###########
