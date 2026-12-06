@@ -17,7 +17,7 @@
       "9": "@137"
     },
     "padding": {
-      "top": 1,
+      "top": 0,
       "right": 3,
       "left": 0
     }
@@ -45,7 +45,7 @@
       "type": "os",
       "keyIcon": "",
       "key": "os     ",
-      "format": "{name:6}"
+      "format": "{pretty-name}"
     },
     {
       "type": "kernel",
