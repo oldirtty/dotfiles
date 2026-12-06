@@ -82,7 +82,7 @@
   }
 
   /* Corner radius */
-  * {
+  /** {
     --noctalia-radius: 4;
     --border-radius-xsmall: var(--noctalia-radius) !important;
     --border-radius-small: var(--noctalia-radius) !important;
@@ -95,6 +95,6 @@
       border-radius: var(--noctalia-radius) !important;
       --toggle-border-radius: 999px !important;
     }
-  }
+  }*/
 
 }

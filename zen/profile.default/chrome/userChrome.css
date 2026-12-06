@@ -95,7 +95,7 @@
 #tabbrowser-tabbox {
   padding: 0 !important;
 }
-* {
+/** {
   border-radius: 4px !important;
   --border-radius-medium: 4px !important;
-}
+}*/
