@@ -28,7 +28,7 @@ depends = [
 "fastfetch.jsonc" = "~/.config/fastfetch/config.jsonc"
 
 [fontconfig.files]
-"fontconfig" = "~/.config/fontconfig"
+"fontconfig" = "~/.config/fontconfig/conf.d"
 
 [ghostty.files]
 "ghostty" = "~/.config/ghostty"

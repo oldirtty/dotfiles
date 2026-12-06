@@ -150,15 +150,19 @@
   // >>>> FONTS <<<<
   "ui_font_family": "SF Pro Text",
   "ui_font_size": 14.0,
-  "buffer_font_family": "Zed Plex Mono",
+  "buffer_font_family": "Fira Code",
   "buffer_font_size": 15.0,
+  "buffer_font_features": {
+    "zero": true,
+    "ss05": true, // alt @
+  },
 
   // >>>> TERMINAL <<<<
   "terminal": {
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
     "font_size": 15,
-    "font_family": "Monaspace Neon",
+    "font_family": "Protosevka",
     "font_weight": 300,
     "font_features": {
       "calt": false
