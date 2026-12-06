@@ -27,8 +27,9 @@ saturation = 1.1 # 0.0-2.0
 
 [appearance.title_bar]
 mode = "off"
-height = 28
-button_position = "right"
+height = 30
+button_position = "left"
+button_size = -1
 # buttons = ["close"]
 buttons = ["minimize", "maximize", "close"]
 button_background	= true
@@ -38,10 +39,10 @@ title_align = "center"
 [appearance.tab_bar]
 style = "titles"
 position = "top"
-height = 24
+height = 30
 font = "SF Pro Text 10"
 padding = 8
-tab_gap = 0
+tab_gap = 6
 gap = -1
 corner_radius = -1
 title_format = "{title}"

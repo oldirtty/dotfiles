@@ -11,7 +11,7 @@
 "Mod+B" = "spawn exec $BROWSER"
 
 #### General ####
-"Mod+Tab" = "overview-toggle"
+"Mod+Tab" = "overview-toggle spread"
 "Mod+Slash" = "cheatsheet-toggle"
 "Mod+Alt+Q" = "session-quit"
 "Escape" = "submap reset"
