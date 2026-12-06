@@ -4,8 +4,8 @@ add_newline = false
 format = """\
 $username$hostname\
 $directory\
-$git_branch$git_state$git_status\
-$character\
+$git_branch$git_state$git_status
+$character
 """
 right_format = "$cmd_duration"
 
@@ -24,26 +24,12 @@ format = "[@](bold white)[$hostname]($style):"
 truncation_length = 0
 truncate_to_repo = true
 style = "bold blue"
-format = "[$path]($style)"
+format = "[$path]($style) "
 read_only = ""
 substitutions =[{from = ".dotfiles", to = "dotfiles"}]
 
-[git_branch]
-symbol = ' '
-format = '[\($symbol$branch(:$remote_branch)\)]($style)'
-
-[git_state]
-format = '\([$state( $progress_current/$progress_total)]($style)\)'
-
 [git_status]
-format ='([\[$all_status$ahead_behind\]]($style))'
 style = "cyan"
-
-[character]
-format = "$symbol "
-success_symbol = '[\$](bright-white)'
-error_symbol = '[\$](red)'
-vimcmd_symbol = '[\$](bright-white)'
 
 [cmd_duration]
 min_time = 500

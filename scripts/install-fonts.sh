@@ -5,8 +5,7 @@ set -euo pipefail
 FONT_DIR="$HOME/.local/share/fonts"
 SF_PRO_URL="https://github.com/sahibjotsaggu/San-Francisco-Pro-Fonts/archive/HEAD.tar.gz"
 NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz"
-IOSKELEY_URL="https://github.com/ahatem/IoskeleyMono/releases/download/v2.2.0/IoskeleyMono.zip"
-IOSKELEY_NL_URL="https://github.com/ahatem/IoskeleyMono/releases/download/v2.2.0/IoskeleyMono-NL.zip"
+MONASPACE_URL="https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-static-v1.400.zip"
 
 mkdir -p "$FONT_DIR"
 
@@ -41,7 +40,6 @@ install_archive() {
 
 install_archive SanFranciscoPro "$SF_PRO_URL"
 install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
-install_archive IoskeleyMono "$IOSKELEY_URL" zip
-install_archive IoskeleyMonoNL "$IOSKELEY_NL_URL" zip
+install_archive Monaspace "$MONASPACE_URL" zip
 
 fc-cache -f

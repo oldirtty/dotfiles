@@ -18,8 +18,8 @@ offset_x = 64
 offset_y = 4
 
 [shell]
-corner_radius_scale = 0.25
-font_family = "Ioskeley Mono NL"
+corner_radius_scale = 0.5
+font_family = "SF Pro Text"
 button_borders = false
 card_borders = false
 input_borders = true
@@ -40,78 +40,64 @@ enabled = true
 reserve_space = false
 shadow = false
 position = "bottom"
-border_width = 1.0
+opacity = 1.0
 radius = 10
-margin_edge = 4
-item_spacing = 0
+margin_edge = 6
+item_spacing = 4
 show_dots = true
 inactive_opacity = 1
 active_scale = 1
 inactive_scale = 1
-main_axis_padding = 8
+main_axis_padding = 12
 cross_axis_padding = 4
 
     #>>>> BAR <<<<#
 
 [bar.default]
+scale = 1.10
+font_scale = 0.90
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
 margin_ends = 0
 panel_overlap = 0
-padding = 12
+padding = 16
 radius = 0
-widget_spacing = 12
-capsule_radius = 2
+widget_spacing = 8
+capsule_radius = 4
 capsule_thickness = 0.75
-icon_color = "on_surface_variant"
 start = [
   "dynamic_workspaces",
 ]
 center = [
+  "clock",
   "media",
 ]
 end = [
-  "privacy",
-  "cpu",
-  "ram",
-  "bt",
-  "net",
-  "volume",
-  "battery",
-  "brightness",
   "tray",
-  "clock",
-  "Padding"
+  "privacy",
+  "volume",
+  "bluetooth",
+  "network",
+  "battery",
 ]
 [bar.default.dead_zone.actions]
 scroll_down = "exec umbriel msg workspace-next"
 scroll_up = "exec umbriel msg workspace-previous"
 
 [widget.battery]
-show_label = true
-custom_label = "bat:"
-show_glyph = false
-
-[widget.bluetooth]
-show_label = true
-peek = true
+show_label = false
 
 [widget.brightness]
 show_label = true
-custom_label = "br:"
-show_glyph = false
 [widget.brightness.actions]
 right = "brightness-set 0.02"
 
 [widget.clock]
-format = "{:%R}"
+anchor = true
+format = "{:%-e de %b %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
-
 [widget.control-center]
-capsule = true
-capsule_opacity = 0.0
-capsule_padding = 18
 custom_image_colorize = true
 icon_color = "on_surface"
 [widget.control-center.actions]
@@ -119,16 +105,18 @@ right = "settings-open"
 
 [widget.media]
 hide_when_no_media = true
+circular_album_art = true
+rotate_album_art = true
+album_art_only = true
 min_length = 0
+title_scroll = "always"
 scroll_repeat = "steps"
 [widget.media.actions]
 scroll_down = "media volume-down 5"
 scroll_up = "media volume-up 5"
 
 [widget.network]
-show_label = true
-custom_label = "net:"
-show_glyph = false
+show_label = false
 
 [widget.privacy]
 active_color = "on_primary"
@@ -136,27 +124,14 @@ capsule = true
 capsule_fill = "primary"
 hide_inactive = true
 
-[widget.ram]
-custom_label = "ram:"
-show_glyph = false
-visualization = "none"
-
-[widget.cpu]
-custom_label = "cpu:"
-show_glyph = false
-visualization = "none"
-
 [widget.tray]
 drawer = true
 detached_panel = true
 match_adjacent_spacing = true
-glyph = "caret-down-filled"
-icon_color = "on_surface"
 
 [widget.volume]
 show_label = true
-custom_label = "vol:"
-show_glyph = false
+peek = true
 
 # Separators
 [widget.Separator]
@@ -176,7 +151,7 @@ capsule_padding = 0
 font_scale = 0.3
 
 [widget.Padding]
-length = 8
+length = 16
 type = "spacer"
 
 [widget."No Space"]
@@ -206,11 +181,16 @@ custom_label = "bt:"
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
 # custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
-custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
+# custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
 # custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
 pill_size_mode = "Fixed_Length"
-inactive_length = 1.1
-active_length = 1.1
-focused_foreground = "primary"
-background_opacity = 0
-min_workspaces = 9
+focused_background = "on_surface"
+occupied_background = "outline_variant"
+empty_background = "outline_variant"
+active_length = 3.0
+inactive_height = 0.7
+inactive_length = 0.7
+block_height = 0.35
+show_label = false
+radius = 48
+gap = 6
