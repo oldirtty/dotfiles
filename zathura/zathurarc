@@ -2,7 +2,7 @@
 include noctaliarc
 
 # Font
-set font "Edlo Nerd Font 11"
+set font "Fira Code 11"
 
 # GUI: s = statusbar (page number), v = vertical scrollbar
 set guioptions "sv"
