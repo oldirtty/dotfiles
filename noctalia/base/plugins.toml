@@ -1,5 +1,6 @@
 [plugins]
 enabled = [
+  "noctalia/lyrics",
   # Community Plugins
   "cleboost/zed-provider",
   "thaer99ob/default-apps",
