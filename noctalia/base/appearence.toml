@@ -81,7 +81,6 @@ end = [
   "bluetooth",
   "network",
   "battery",
-  # "space",?
   "tray",
   "control-center",
 ]
@@ -96,7 +95,6 @@ show_label = true
 right = "brightness-set 0.02"
 
 [widget.clock]
-font_weight = 700
 format = "{:%~A %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
 
@@ -168,8 +166,6 @@ show_glyph = false
 auto_size = true
 active_color = "on_surface"
 color = "outline_variant"
-hide_when_loading = true
-hide_when_no_lyrics = true
 scroll_repeat = "steps"
 [widget.lyrics.actions]
 scroll_down = "media volume-down 5"
