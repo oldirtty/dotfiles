@@ -7,4 +7,6 @@ source "$ZDOTDIR/keybinds.zsh"
 source "$ZDOTDIR/completions.zsh"
 source "$ZDOTDIR/plugins.zsh"
 
+[[ -f "$ZDOTDIR/local.zsh" ]] && source "$ZDOTDIR/local.zsh"
+
 eval "$(zoxide init zsh)"
