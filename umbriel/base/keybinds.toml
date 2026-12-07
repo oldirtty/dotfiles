@@ -20,6 +20,11 @@
 #### Scratchpad ####
 "Mod+Shift+Tab" = "scratchpad-focus-next"
 
+#### Zoom ####
+"Mod+Ctrl+WheelUp" = "zoom-in"
+"Mod+Ctrl+WheelDown" = "zoom-out"
+"Mod+0" = "zoom-reset"
+
 #################################
 ########## Workspaces ###########
 #################################
