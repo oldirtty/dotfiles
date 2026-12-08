@@ -8,6 +8,12 @@ alias eza='eza --icons --group-directories-first'
 alias tree='eza --tree --icons=never --git-ignore'
 alias open='xdg-open'
 
+# Override confirmation prompt
+alias cp='cp -i'
+alias mv='mv -i'
+alias rm='rm -i'
+alias ln='ln -i'
+
 alias vidir='VISUAL="hx" vidir'
 alias lzg="lazygit"
 alias neofetch="fastfetch -c neofetch.jsonc"
