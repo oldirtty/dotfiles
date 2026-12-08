@@ -3,5 +3,5 @@ files = [
   "templates.toml",
   "base/plugins.toml",
   "base/general.toml",
-  "base/appearence.toml",
+  "base/style.toml",
 ]
