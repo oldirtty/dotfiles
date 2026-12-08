@@ -8,8 +8,8 @@ font-thicken = false
 
 #### Window Configuration ####
 background-opacity = 1.0
-window-padding-x = 12
-window-padding-y = 12
+window-padding-x = 4
+window-padding-y = 4
 smooth-scrolling = true
 term = xterm-256color
 
