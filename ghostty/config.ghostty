@@ -1,12 +1,12 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = Protosevka
+font-family = Tamzen
 font-style = Regular
 font-style-bold = Bold
 font-style-italic = Regular Italic
 font-style-bold-italic = Bold Italic
-font-size = 11
+font-size = 15
 
 #### Window & Cursor configuration ####
 window-decoration = true

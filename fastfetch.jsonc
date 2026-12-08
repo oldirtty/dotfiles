@@ -45,7 +45,7 @@
       "type": "os",
       "keyIcon": "",
       "key": "os     ",
-      "format": "{pretty-name}"
+      "format": "{$DISTRO}"
     },
     {
       "type": "kernel",

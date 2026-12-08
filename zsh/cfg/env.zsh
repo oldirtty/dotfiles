@@ -12,6 +12,7 @@ export TIMEFMT=$'\nreal\t%E\nuser\t%U\nsys\t%S'
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.cargo:$PATH"
 export PATH="/usr/lib64/ccache:$PATH"
+export PATH="/usr/lib/ccache/bin:$PATH"
 
 # Sync terminal palette index 137 with Noctalia accent color
 if [[ -o interactive && -r ~/.cache/noctalia/accent.hex ]]; then

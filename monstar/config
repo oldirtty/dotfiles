@@ -3,7 +3,8 @@ config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
 font-family = Monstar Custom
-font-size = 11
+font-size = 15
+font-thicken = false
 
 #### Window Configuration ####
 background-opacity = 1.0

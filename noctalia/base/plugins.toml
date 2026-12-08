@@ -1,11 +1,9 @@
 [plugins]
 enabled = [
-  "noctalia/lyrics",
   # Community Plugins
   "cleboost/zed-provider",
   "thaer99ob/default-apps",
   # Personal Plugins
-  "oldirtty/color_picker",
   "oldirtty/dynamic-workspaces",
   "oldirtty/minimal",
 ]
@@ -28,8 +26,3 @@ name = "oldirtty"
 [plugin_settings."icefish/phone-connect"]
 battery_display = "percent"
 details_placement = "floating"
-
-# [plugin_settings."oldirtty/core"]
-# brightness_preset = 0.02
-# hide_settings_button = true
-# panel_placement = "floating"

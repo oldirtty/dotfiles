@@ -5,11 +5,10 @@ set -euo pipefail
 FONT_DIR="$HOME/.local/share/fonts"
 NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz"
 ARIMO_URL="https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Arimo.tar.xz"
-FIRACODE_URL="https://github.com/tonsky/FiraCode/releases/download/6.2/Fira_Code_v6.2.zip"
 MONASPACE_URL="https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-static-v1.400.zip"
 PROTOSEVKA_URL="https://github.com/oldirtty/Protosevka/releases/download/v1.0.0/Protosevka.zip"
-SF_PRO_URL="https://github.com/sahibjotsaggu/San-Francisco-Pro-Fonts/archive/HEAD.tar.gz"
 SERGAMON_URL="https://github.com/sgmonda/sergamon/releases/download/v2.2.3"
+TAMZEN_URL="https://github.com/sunaku/tamzen-font/raw/refs/heads/master/ttf"
 
 mkdir -p "$FONT_DIR"
 
@@ -61,10 +60,9 @@ install_archive() {
 
 install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
 install_archive Arimo "$ARIMO_URL" J
-install_archive FiraCode "$FIRACODE_URL" zip
 install_archive Monaspace "$MONASPACE_URL" zip
 install_archive Protosevka "$PROTOSEVKA_URL" zip
-install_archive SanFranciscoPro "$SF_PRO_URL"
 install_raw_files Sergamon "$SERGAMON_URL" Sergamon.ttf
+install_raw_files Tamzen "$TAMZEN_URL" Tamzen10x20r.ttf Tamzen10x20b.ttf
 
 fc-cache -f

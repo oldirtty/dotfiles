@@ -74,6 +74,7 @@
   // Selection and Highlight
   "rounded_selection": true,
   "selection_highlight": true, // Highlight all occurrences of selected text
+  "current_line_highlight": "line",
 
   // Title Bar
   "window_decorations": "server",
@@ -148,13 +149,12 @@
   },
 
   // >>>> FONTS <<<<
-  "ui_font_family": "SF Pro Rounded",
-  "ui_font_size": 16.0,
-  "buffer_font_family": "Fira Code",
+  "ui_font_family": "Monaspace Xenon",
+  "ui_font_size": 15.0,
+  "buffer_font_family": "Protosevka",
   "buffer_font_size": 15.0,
-  "buffer_font_features": {
-    "zero": true,
-    "ss05": true, // alt @
+  "buffer_line_height": {
+    "custom": 1.75
   },
 
   // >>>> TERMINAL <<<<
@@ -167,6 +167,7 @@
     "font_features": {
       "calt": false
     },
+    "font_fallbacks": ["Symbols Nerd Font"]
   },
 
   // >>>> PROJECT PANEL <<<<
