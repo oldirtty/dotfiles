@@ -161,9 +161,9 @@
   "terminal": {
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
-    "font_size": 15,
-    "font_family": "Protosevka",
-    "font_weight": 300,
+    "font_size": 16,
+    "font_family": "PxPlus ToshibaSat 9x16",
+    "font_weight": 400,
     "font_features": {
       "calt": false
     },

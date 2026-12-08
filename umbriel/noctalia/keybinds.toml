@@ -2,7 +2,7 @@
 
 [keybinds]
 #### Noctalia Panels ####
-"Mod+A" = "spawn noctalia msg panel-toggle control-center"
+"Mod+C" = "spawn noctalia msg panel-toggle control-center"
 "Mod+N" = "spawn noctalia msg panel-toggle control-center notifications"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+X" = "spawn noctalia msg panel-toggle session"
@@ -23,28 +23,28 @@
 "submap[screencapture],Escape" = "submap reset"
 
 #### Color Picker ####
-"Mod+Shift+C" = "spawn noctalia msg color-pick"
+"Mod+Shift+P" = "spawn noctalia msg color-pick"
 
 #### Audio ####
-"XF86AudioRaiseVolume" = {action = "spawn noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = {action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
 "XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioMicMute"     = {action = "spawn noctalia msg mic-mute", allow_when_locked = true }
-"Ctrl+XF86AudioRaiseVolume" = {action = "spawn noctalia msg volume-up 5", allow_when_locked = true }
-"Ctrl+XF86AudioLowerVolume" = {action = "spawn noctalia msg volume-down 5", allow_when_locked = true }
+"XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true }
+"Ctrl+XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up 5", allow_when_locked = true }
+"Ctrl+XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down 5", allow_when_locked = true }
 
 #### Media ####
-"XF86AudioNext" = {action = "spawn noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = {action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
 "XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioPause" = {action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
 
 #### Brightness ####
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up current 5", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down current 5", allow_when_locked = true }
 
 #### Night Light ####
-"Super+Shift+N" =  { action = "spawn noctalia msg nightlight-toggle", repeat = false }
+"Super+Shift+N" = { action = "spawn noctalia msg nightlight-toggle", repeat = false }
 
 #### Window Switcher ####
 "Alt+Tab" = "spawn noctalia msg window-switcher"

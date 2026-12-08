@@ -7,31 +7,13 @@ NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/downlo
 ARIMO_URL="https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Arimo.tar.xz"
 MONASPACE_URL="https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-static-v1.400.zip"
 PROTOSEVKA_URL="https://github.com/oldirtty/Protosevka/releases/download/v1.0.0/Protosevka.zip"
-SERGAMON_URL="https://github.com/sgmonda/sergamon/releases/download/v2.2.3"
-TAMZEN_URL="https://github.com/sunaku/tamzen-font/raw/refs/heads/master/ttf"
+OLDSCHOOL_URL="https://int10h.org/oldschool-pc-fonts/download/oldschool_pc_font_pack_v2.2_linux.zip"
 
 mkdir -p "$FONT_DIR"
 
-# install_raw_files <name> <base_url> <file1> [file2...]
-install_raw_files() {
-  local name="$1" base_url="$2"; shift 2
-  local dest="$FONT_DIR/$name" tmp_dest
-  [ -d "$dest" ] && return
-
-  echo "Installing font: $name"
-  tmp_dest=$(mktemp -d)
-
-  for file in "$@"; do
-    curl -fsSL "$base_url/$file" -o "$tmp_dest/$file"
-  done
-
-  chmod 755 "$tmp_dest"
-  mv "$tmp_dest" "$dest"
-}
-
-# install_archive <name> <url> [format: z|J|zip]
+# install_archive <name> <url> [format: z|J|zip] [file name glob, default: all]
 install_archive() {
-  local name="$1" url="$2" comp="${3:-z}"
+  local name="$1" url="$2" comp="${3:-z}" pattern="${4:-*}"
   local dest="$FONT_DIR/$name" tmp_extract tmp_dest
   [ -d "$dest" ] && return
 
@@ -45,7 +27,7 @@ install_archive() {
   else
     curl -fsSL "$url" | tar -x"$comp" -C "$tmp_extract"
   fi
-  find "$tmp_extract" -type f \( -iname '*.ttf' -o -iname '*.otf' \) -exec cp {} "$tmp_dest"/ \;
+  find "$tmp_extract" -type f \( -iname '*.ttf' -o -iname '*.otf' \) -iname "$pattern" -exec cp {} "$tmp_dest"/ \;
   rm -rf "$tmp_extract"
 
   if [ -z "$(ls -A "$tmp_dest")" ]; then
@@ -61,8 +43,7 @@ install_archive() {
 install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
 install_archive Arimo "$ARIMO_URL" J
 install_archive Monaspace "$MONASPACE_URL" zip
+install_archive OldschoolPC "$OLDSCHOOL_URL" zip 'PxPlus_*'
 install_archive Protosevka "$PROTOSEVKA_URL" zip
-install_raw_files Sergamon "$SERGAMON_URL" Sergamon.ttf
-install_raw_files Tamzen "$TAMZEN_URL" Tamzen10x20r.ttf Tamzen10x20b.ttf
 
 fc-cache -f

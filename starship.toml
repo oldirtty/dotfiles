@@ -7,7 +7,7 @@ $directory\
 $git_branch$git_state$git_status\
 $character \
 """
-right_format = "$cmd_duration"
+right_format = "$status$jobs$cmd_duration"
 
 [username]
 style_user = "bold 137"
@@ -25,14 +25,35 @@ truncation_length = 0
 truncate_to_repo = true
 style = "bold blue"
 format = "[$path]($style) "
-read_only = ""
-substitutions =[{from = ".dotfiles", to = "dotfiles"}]
+read_only = " ro"
+substitutions = [{ from = ".dotfiles", to = "dotfiles" }]
+
+[git_branch]
+symbol = ""
+style = "bold purple"
+format = "[$branch]($style) "
 
 [git_status]
 style = "cyan"
+format = '([$all_status$ahead_behind]($style) )'
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+
+# Exit code of the last command, only when non-zero (segfault 139, timeout 124)
+[status]
+disabled = false
+style = "bold red"
+format = "[exit $status]($style) "
+
+[jobs]
+symbol = ""
+style = "bold 244"
+format = "[bg:$number]($style) "
 
 [cmd_duration]
-min_time = 500
+min_time = 200
 show_milliseconds = true
 style = "bright-black"
 format = "[took $duration]($style)"
