@@ -37,19 +37,21 @@ transparency_mode = "solid"
 
 [dock]
 enabled = true
+position = "bottom"
+auto_hide = true
 reserve_space = false
 shadow = false
-position = "bottom"
-opacity = 1.0
-radius = 0
-margin_edge = 6
-item_spacing = 4
 show_dots = true
-inactive_opacity = 1
+radius = 0
+icon_size = 42
+margin_edge = 4
+item_spacing = 0
 active_scale = 1
 inactive_scale = 1
+inactive_opacity = 1
 main_axis_padding = 12
-cross_axis_padding = 4
+cross_axis_padding = 2
+background_opacity = 1.0
 
     #>>>> BAR <<<<#
 
@@ -89,6 +91,11 @@ end = [
 right = "none"
 scroll_down = "exec umbriel msg workspace-next"
 scroll_up = "exec umbriel msg workspace-previous"
+
+[widget.battery]
+show_label = true
+show_glyph = false
+custom_label = "bat:"
 
 [widget.brightness]
 show_label = true

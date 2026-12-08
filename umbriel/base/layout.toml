@@ -42,7 +42,7 @@ position = "top"
 height = 30
 font = "Monaspace Xenon 11"
 padding = 8
-tab_gap = 6
+tab_gap = 0
 gap = -1
 corner_radius = -1
 title_format = "{title}"
@@ -53,15 +53,15 @@ max_tabs = 0
 overflow = "scroll"
 
 [layout]
-mode = "scrolling" # scrolling | dwindle | master | floating
-gap = 6
+mode = "master" # scrolling | dwindle | master | floating
+gap = 4
 extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 
 [layout.struts]
-left = 6
-right = 6
+left = 8
+right = 8
 top = 0
-bottom = 6
+bottom = 8
 
 [layout.master]
 position = "left"
