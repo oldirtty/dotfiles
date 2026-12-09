@@ -44,50 +44,50 @@
     {
       "type": "os",
       "keyIcon": "",
-      "key": "os     ",
+      "key": "os   ",
       "format": "{$DISTRO}"
     },
     {
       "type": "kernel",
-      "key": "kernel ",
+      "key": "kern ",
       "format": "{release}"
     },
         {
       "type": "host",
-      "key": "host   ",
+      "key": "host ",
       "format": "{family}"
     },
     {
       "type": "packages",
-      "key": "pkgs   ",
-      "format": "{?pacman}{pacman} (pacman){?}{?dpkg}{dpkg} (dpkg){?}{?rpm}{rpm} (rpm){?}{?guix-system}{guix-system} (system), {?}{?guix-home}{guix-home} (home), {?}{?guix-user}{guix-user} (user){?}{?xbps}{xbps} (xbps){?}"
+      "key": "pkgs ",
+      "disabled": ["flatpak"],
     },
     {
       "type": "de",
       "keyIcon": "",
-      "key": "de     ",
+      "key": "de   ",
       "format": "{pretty-name}"
     },
     {
       "type": "shell",
       "keyIcon": "",
-      "key": "shell  ",
+      "key": "sh   ",
       "format": "{pretty-name}"
     },
     {
       "type": "terminal",
       "keyIcon": "",
-      "key": "term   ",
+      "key": "term ",
       "format": "{pretty-name}"
     },
     {
       "type": "wm",
-      "key": "wm     ",
+      "key": "wm   ",
       "format": "{pretty-name}"
     },
     {
       "type": "memory",
-      "key": "memory ",
+      "key": "mem  ",
       "format": "{used~,-4} / {total}"
     },
     // {
@@ -99,7 +99,7 @@
     {
       "type": "disk",
       "keyIcon": "",
-      "key": "age    ",
+      "key": "age  ",
       "format": "{days-of-year} days",
       "folders": "/"
     }
