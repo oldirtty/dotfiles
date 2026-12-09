@@ -70,21 +70,25 @@ icon_color = "on_surface_variant"
 start = [
   "space",
   "dynamic_workspaces",
+  "space",
   "layout",
 ]
 center = [
 ]
 end = [
   "media",
+  "tray",
   "cpu",
   "ram",
+  "bt",
+  "network",
+  "battery",
   "brightness",
   "privacy",
   "volume",
-  "bt",
-  "network",
-  "tray",
-  "battery",
+  "pad",
+  "sep",
+  "pad",
   "clock",
   "pad",
 ]
@@ -187,7 +191,6 @@ type = "icefish/phone-connect:bar"
 # Personal plugins
 [widget.layout]
 type = "oldirtty/minimal:layout"
-case = "lowercase"
 custom_label = "[]= "
 icon_color = "outline_variant"
 
