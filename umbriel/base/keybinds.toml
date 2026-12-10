@@ -7,6 +7,7 @@
 
 ##### Launch App s####
 "Mod+T" = "spawn exec $TERMINAL"
+"Mod+Alt+T" = "spawn-floating exec $TERMINAL"
 "Mod+F" = "spawn exec $FILE_MANAGER"
 "Mod+B" = "spawn exec $BROWSER"
 

@@ -40,7 +40,7 @@ title_align = "center"
 style = "titles"
 position = "top"
 height = 30
-font = "Monaspace Xenon 11"
+font = "EdloMono Nerd Font 11"
 padding = 8
 tab_gap = 0
 gap = -1
@@ -66,6 +66,7 @@ bottom = 8
 [layout.master]
 position = "left"
 default_width_fraction = 0.75
+new_on_top = false
 
 [layout.scrolling]
 center_underfull_strip = true

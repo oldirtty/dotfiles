@@ -4,10 +4,9 @@ set -euo pipefail
 
 FONT_DIR="$HOME/.local/share/fonts"
 NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz"
-ARIMO_URL="https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Arimo.tar.xz"
-MONASPACE_URL="https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-static-v1.400.zip"
-PROTOSEVKA_URL="https://github.com/oldirtty/Protosevka/releases/download/v1.0.0/Protosevka.zip"
-OLDSCHOOL_URL="https://int10h.org/oldschool-pc-fonts/download/oldschool_pc_font_pack_v2.2_linux.zip"
+ARIMO_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Arimo.tar.xz"
+PROTOSEVKA_URL="https://github.com/oldirtty/Protosevka/releases/latest/download/Protosevka.zip"
+EDLOMONO_URL="https://github.com/oldirtty/EdloMono/releases/latest/download/EdloMonoNerdFont-v1.0.0.zip"
 
 mkdir -p "$FONT_DIR"
 
@@ -42,8 +41,7 @@ install_archive() {
 
 install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
 install_archive Arimo "$ARIMO_URL" J
-install_archive Monaspace "$MONASPACE_URL" zip
-install_archive OldschoolPC "$OLDSCHOOL_URL" zip 'PxPlus_*'
 install_archive Protosevka "$PROTOSEVKA_URL" zip
+install_archive EdloMonoNerdFont "$EDLOMONO_URL" zip
 
 fc-cache -f

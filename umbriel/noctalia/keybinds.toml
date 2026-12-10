@@ -8,7 +8,7 @@
 "Mod+X" = "spawn noctalia msg panel-toggle session"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Escape" = "spawn noctalia msg settings-open"
-"Mod+Alt+R" = "spawn ~/.bin/reload-noctalia.sh"
+"Mod+Shift+Alt+R" = "spawn ~/.bin/reload-noctalia.sh"
 
 #### Screenshots ####
 "Mod+Shift+S" = "spawn noctalia msg screenshot-region  --annotate"

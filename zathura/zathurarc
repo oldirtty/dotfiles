@@ -2,7 +2,7 @@
 include noctaliarc
 
 # Font
-set font "Monaspace Xenon 11"
+set font "EdloMono Nerd Font 11"
 
 # GUI: s = statusbar (page number), v = vertical scrollbar
 set guioptions "sv"

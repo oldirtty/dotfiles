@@ -19,7 +19,7 @@ offset_y = 4
 
 [shell]
 corner_radius_scale = 0.0
-font_family = "Monaspace Xenon"
+font_family = "EdloMono Nerd Font"
 button_borders = false
 card_borders = false
 input_borders = true
