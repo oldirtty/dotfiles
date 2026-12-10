@@ -17,27 +17,21 @@ zi snippet OMZP::command-not-found
 zi snippet OMZL::key-bindings.zsh
 
 zi light Aloxaf/fzf-tab
-if command -v fzf &> /dev/null; then
+
+# CLI tools installed via system package manager
+# (loaded after OMZL::key-bindings.zsh so ^R and ^F bindings are not overwritten)
+if (( $+commands[fzf] )); then
   source <(fzf --zsh)
   bindkey '^F' fzf-file-widget
 fi
 
-# Atuin via zinit (GitHub Releases)
-zinit ice as"command" from"gh-r" \
-  bpick"atuin-x86_64-unknown-linux-gnu.tar.gz" \
-  mv"atuin*/atuin -> atuin" \
-  atclone"./atuin init zsh --disable-up-arrow > init.zsh" \
-  atpull"%atclone" \
-  src"init.zsh"
-zinit light atuinsh/atuin
+if (( $+commands[atuin] )); then
+  eval "$(atuin init zsh --disable-up-arrow)"
+fi
 
-# starship via zinit (GitHub Releases)
-zinit ice as"command" from"gh-r" \
-  bpick"starship-x86_64-unknown-linux-gnu.tar.gz" \
-  atclone"./starship init zsh > init.zsh; ./starship completions zsh > _starship" \
-  atpull"%atclone" \
-  src"init.zsh"
-zinit light starship/starship
+if (( $+commands[starship] )); then
+  eval "$(starship init zsh)"
+fi
 
 # Load autosuggestions synchronously so Turbo Mode never leaks its plugin directory as PWD
 zi lucid for \

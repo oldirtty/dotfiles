@@ -1,6 +1,7 @@
 # completions.zsh
 _comp_dir=~/.cache/zsh/completions
 [[ -d $_comp_dir ]] || mkdir -p $_comp_dir
+fpath=($_comp_dir $fpath)
 
 _gen_completion() {
   local cmd=$1 file=$_comp_dir/_$1
