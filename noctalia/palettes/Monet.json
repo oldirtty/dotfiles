@@ -1,5 +1,4 @@
 {
-  "name": "Monet",
   "version": 2,
   "dark": {
     "primary":            "#D97757",
@@ -50,7 +49,7 @@
   "light": {
     "primary":            "#C15F3C",
     "on_primary":         "#F0EEE6",
-    "secondary":          "#C99B85",
+    "secondary":          "#A96850",
     "on_secondary":       "#F0EEE6",
     "tertiary":           "#5E6F4A",
     "on_tertiary":        "#F0EEE6",
