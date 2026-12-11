@@ -6,7 +6,8 @@ FONT_DIR="$HOME/.local/share/fonts"
 NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz"
 ARIMO_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Arimo.tar.xz"
 PROTOSEVKA_URL="https://github.com/oldirtty/Protosevka/releases/latest/download/Protosevka.zip"
-EDLOMONO_URL="https://github.com/oldirtty/EdloMono/releases/latest/download/EdloMonoNerdFont-v1.0.0.zip"
+EDLOMONO_URL="https://github.com/oldirtty/EdloMono/releases/latest/download/EdloMono.zip"
+OLDSCHOOL_PC_URL="https://int10h.org/oldschool-pc-fonts/download/oldschool_pc_font_pack_v2.2_linux.zip"
 
 mkdir -p "$FONT_DIR"
 
@@ -42,6 +43,7 @@ install_archive() {
 install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
 install_archive Arimo "$ARIMO_URL" J
 install_archive Protosevka "$PROTOSEVKA_URL" zip
-install_archive EdloMonoNerdFont "$EDLOMONO_URL" zip
+install_archive EdloMono "$EDLOMONO_URL" zip
+install_archive OldschoolPC "$OLDSCHOOL_PC_URL" zip "Px*.ttf"
 
 fc-cache -f

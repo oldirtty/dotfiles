@@ -15,5 +15,6 @@ run_once() {
 
 # home setup
 run_once "$HOME/.dotfiles/scripts/install-fonts.sh"
-run_once "$HOME/.dotfiles/scripts/install-macos-cursor.sh"
+run_once "$HOME/.dotfiles/scripts/install-icons.sh"
+run_once "$HOME/.dotfiles/scripts/install-cursor.sh"
 run_once "$HOME/.dotfiles/scripts/install-mpv-shaders.sh"
