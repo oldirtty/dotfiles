@@ -152,7 +152,7 @@
   // >>>> FONTS <<<<
   "ui_font_family": "EdloMono Nerd Font",
   "ui_font_size": 15.0,
-  "buffer_font_family": "Protosevka",
+  "buffer_font_family": "Protosevka Nerd Font",
   "buffer_font_size": 15.0,
   "buffer_line_height": {
     "custom": 1.75
