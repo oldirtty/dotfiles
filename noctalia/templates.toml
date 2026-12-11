@@ -1,10 +1,5 @@
 # templates.toml
 
-[theme.templates.user.accent]
-input_path = "$XDG_CONFIG_HOME/zsh/accent.hex"
-output_path = "~/.cache/noctalia/accent.hex"
-post_hook = "~/.bin/sync-accent.sh"
-
 [theme.templates.user.ghostty]
 input_path = "$XDG_CONFIG_HOME/ghostty/template.ghostty"
 output_path = "$XDG_CONFIG_HOME/ghostty/themes/Noctalia.conf"
