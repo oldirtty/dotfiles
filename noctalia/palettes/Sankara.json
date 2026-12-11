@@ -1,5 +1,4 @@
 {
-  "name": "Sankara",
   "version": 2,
   "dark": {
     "primary":            "#FF8A3A",
@@ -15,7 +14,6 @@
     "surface_container":  "#343727",
     "on_surface_variant": "#C4B27A",
     "outline_variant":    "#7A7B58",
-    "shadow":             "#14170D",
     "hover":              "#C8B65A",
     "on_hover":           "#1E1A07",
     "terminal": {
@@ -61,7 +59,6 @@
     "surface_container":  "#D0B77F",
     "on_surface_variant": "#66460E",
     "outline_variant":    "#8F7A4A",
-    "shadow":             "#14170D",
     "hover":              "#A8963F",
     "on_hover":           "#241C06",
     "terminal": {

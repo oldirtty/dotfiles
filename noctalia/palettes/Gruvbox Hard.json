@@ -1,21 +1,19 @@
 {
-  "name": "Gruvbox Hard",
   "version": 2,
   "dark": {
     "primary":            "#b8bb26",
-    "on_primary":         "#282828",
+    "on_primary":         "#1d2021",
     "secondary":          "#FE8019",
-    "on_secondary":       "#282828",
+    "on_secondary":       "#1d2021",
     "tertiary":           "#83a598",
-    "on_tertiary":        "#282828",
+    "on_tertiary":        "#1d2021",
     "error":              "#fb4934",
-    "on_error":           "#282828",
-    "surface":            "#282828",
+    "on_error":           "#1d2021",
+    "surface":            "#1d2021",
     "on_surface":         "#ebdbb2",
     "surface_container":  "#3c3836",
     "on_surface_variant": "#a89984",
     "outline_variant":    "#76706c",
-    "shadow":             "#32302F",
     "hover":              "#83a598",
     "on_hover":           "#282828",
     "terminal": {
@@ -40,11 +38,11 @@
         "white":   "#ebdbb2"
       },
       "foreground":   "#ebdbb2",
-      "background":   "#282828",
-      "selection_fg": "#282828",
+      "background":   "#1d2021",
+      "selection_fg": "#1d2021",
       "selection_bg": "#ebdbb2",
       "cursor":       "#b8bb26",
-      "cursor_text":  "#282828"
+      "cursor_text":  "#1d2021"
     }
   },
   "light": {
@@ -61,9 +59,8 @@
     "surface_container":  "#EBDBB2",
     "on_surface_variant": "#7C6F64",
     "outline_variant":    "#A89984",
-    "shadow":             "#32302F",
     "hover":              "#7daea3",
-    "on_hover":           "#282828",
+    "on_hover":           "#1d2021",
     "terminal": {
       "normal": {
         "black":   "#EBDBB2",
