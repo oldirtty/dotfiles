@@ -40,6 +40,8 @@
 "Mod+7" = "workspace-switch --index 8"
 "Mod+8" = "workspace-switch --index 9"
 "Mod+9" = "workspace-switch --index 10"
+"Mod+Home" = "workspace-switch --index 1"
+"Mod+End" = "workspace-switch --index 64"
 
 #### Move ####
 "Mod+Shift+1" = "window-move-to-workspace --index 2"
@@ -51,6 +53,8 @@
 "Mod+Shift+7" = "window-move-to-workspace --index 8"
 "Mod+Shift+8" = "window-move-to-workspace --index 9"
 "Mod+Shift+9" = "window-move-to-workspace --index 10"
+"Mod+Shift+Home" = "window-move-to-workspace --index 1"
+"Mod+Shift+End" = "window-move-to-workspace --index 64"
 
 #### Change Layout ####
 "Mod+Alt+D" = "workspace-set-layout dwindle"

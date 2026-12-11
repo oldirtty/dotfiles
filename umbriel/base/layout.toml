@@ -4,7 +4,7 @@
 prefer_no_csd = true
 border_width = 2              # 0-100
 outer_border_width = 1        # 0-100
-corner_radius = 0
+corner_radius = 4
 
 [colors.overview]
 workspace_background = "#00000000"
@@ -17,7 +17,7 @@ offset_y = 0
 
 [appearance.blur]
 enabled = false
-optimized = false # false to no xray
+optimized = true # false to no xray
 passes = 1       # 0-8
 radius = 2       # 0-100
 noise = 0.02     # 0.0-1.0
@@ -33,14 +33,14 @@ button_size = -1
 # buttons = ["close"]
 buttons = ["minimize", "maximize", "close"]
 button_background	= true
-button_corner_radius = 80
+button_corner_radius = 1
 title_align = "center"
 
 [appearance.tab_bar]
 style = "titles"
 position = "top"
 height = 30
-font = "EdloMono Nerd Font 11"
+font = "EdloMono Nerd 11"
 padding = 8
 tab_gap = 0
 gap = -1
@@ -60,7 +60,7 @@ extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 [layout.struts]
 left = 8
 right = 8
-top = 0
+top = 8
 bottom = 8
 
 [layout.master]
