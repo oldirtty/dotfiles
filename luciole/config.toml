@@ -1,8 +1,8 @@
 schema_version = 1
 
 [browser]
-background_opacity = 1.0
-corner_radius_scale = 0.0
+background_opacity = 0.97
+corner_radius_scale = 0.4
 
 date_format = "relative"
 single_click_location_edit = true
