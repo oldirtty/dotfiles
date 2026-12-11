@@ -1,11 +1,12 @@
 [plugins]
 enabled = [
+  # Official Plugins
+  "noctalia/umbriel-companion",
   # Community Plugins
   "cleboost/zed-provider",
   "thaer99ob/default-apps",
   # Personal Plugins
   "oldirtty/dynamic-workspaces",
-  "oldirtty/minimal",
 ]
 
 [[plugins.source]]
@@ -26,3 +27,6 @@ name = "oldirtty"
 [plugin_settings."icefish/phone-connect"]
 battery_display = "percent"
 details_placement = "floating"
+
+[plugin_settings."noctalia/umbriel-companion"]
+panel_placement = "floating"
