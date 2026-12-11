@@ -18,8 +18,8 @@ offset_x = 64
 offset_y = 4
 
 [shell]
-corner_radius_scale = 0.0
-font_family = "EdloMono Nerd Font"
+corner_radius_scale = 0.2
+font_family = "EdloMono Nerd"
 button_borders = false
 card_borders = false
 input_borders = true
@@ -134,6 +134,7 @@ match_adjacent_spacing = true
 glyph = "chevron-left"
 glyph_position = "after"
 peek = true
+colorize_icons = true
 
 [widget.volume]
 show_label = true
@@ -161,13 +162,16 @@ scale = 0.2
 length = 0
 type = "spacer"
 
+# Official Plugins
+[widget.umbriel_companion]
+type = "noctalia/umbriel-companion:bar"
+scroll_cycles_layout = false
+
 # Community Plugins
 [widget.phone_connect]
 type = "icefish/phone-connect:bar"
 
 # Personal plugins
-[widget.umbriel_companion]
-type = "noctalia/umbriel-companion:bar"
 
 [widget.bt]
 type = "oldirtty/minimal:bluetooth"

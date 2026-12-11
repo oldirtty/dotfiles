@@ -1,12 +1,12 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = EdloMono Nerd Font
+font-family = PxPlus ToshibaSat 8x16
 font-size = 12
 
 #### Window & Cursor configuration ####
 window-decoration = server
-background-opacity = 1.0
+background-opacity = 0.97
 window-padding-x = 4
 window-padding-y = 4
 mouse-hide-while-typing = false

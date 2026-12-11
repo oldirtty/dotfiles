@@ -33,11 +33,7 @@
       "formatter": {
         "external": {
           "command": "astyle",
-          "arguments": [
-            "--pad-oper",
-            "--keep-one-line-statements",
-            "-s4",
-          ],
+          "arguments": ["--pad-oper", "--keep-one-line-statements", "-s4"],
         },
       },
       "hard_tabs": false, // Use spaces instead of tabs
@@ -51,6 +47,10 @@
   },
 
   // >>>> UI AND BEHAVIOR <<<<
+  // Project directory bar
+  "project_panel": {
+    "dock": "left",
+  },
 
   // Tab Bar
   "tab_bar": {
@@ -142,6 +142,13 @@
   "show_whitespaces": "boundary", // Show whitespace at boundaries
   "remove_trailing_whitespace_on_save": true,
 
+  // >>>> FILE EXCLUSIONS <<<<
+  "file_scan_exclusions": [
+    "**/.git", // Git folders
+    "**/node_modules", // Node dependencies
+    "**/__pycache__", // Python cache
+  ],
+
   // >>>> THEMES <<<<
   "theme": {
     "mode": "system",
@@ -150,36 +157,28 @@
   },
 
   // >>>> FONTS <<<<
-  "ui_font_family": "EdloMono Nerd Font",
+  "ui_font_family": "EdloMono",
   "ui_font_size": 15.0,
+<<<<<<< HEAD
   "buffer_font_family": "Protosevka Nerd Font",
+=======
+  "buffer_font_family": "EdloMono Nerd",
+>>>>>>> 26d144f (adopt bitmap fonts)
   "buffer_font_size": 15.0,
   "buffer_line_height": {
-    "custom": 1.75
+    "custom": 1.75,
   },
 
   // >>>> TERMINAL <<<<
   "terminal": {
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
+    "font_family": "PxPlus ToshibaSat 8x16",
     "font_size": 16,
-    "font_family": "EdloMono Nerd Font",
-    "font_weight": 400,
+    // "font_weight": 400,
     "font_features": {
-      "calt": false
+      "calt": false,
     },
-    "font_fallbacks": ["Symbols Nerd Font"]
+    "font_fallbacks": ["Symbols Nerd Font"],
   },
-
-  // >>>> PROJECT PANEL <<<<
-  "project_panel": {
-    "dock": "left",
-  },
-
-  // >>>> FILE EXCLUSIONS <<<<
-  "file_scan_exclusions": [
-    "**/.git", // Git folders
-    "**/node_modules", // Node dependencies
-    "**/__pycache__", // Python cache
-  ],
 }
