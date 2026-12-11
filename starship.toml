@@ -13,12 +13,12 @@ right_format = "$status$jobs$cmd_duration"
 style_user = "bold 137"
 style_root = "bold red"
 format = "[$user]($style)"
-show_always = false
+show_always = true
 
 [hostname]
-ssh_only = true
+ssh_only = false
 style = "bold 137"
-format = "[@](bold white)[$hostname]($style):"
+format = "[@$hostname]($style) "
 
 [directory]
 truncation_length = 0
@@ -38,8 +38,8 @@ style = "cyan"
 format = '([$all_status$ahead_behind]($style) )'
 
 [character]
-success_symbol = "[❯](bold green)"
-error_symbol = "[❯](bold red)"
+success_symbol = "[\\$](bold brightWhite)"
+error_symbol = "[\\$](bold red)"
 
 # Exit code of the last command, only when non-zero (segfault 139, timeout 124)
 [status]

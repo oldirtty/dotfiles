@@ -39,7 +39,7 @@
     { "type": "break" },
     {
       "type": "title",
-      "format": "{user-name-colored}{#bold_white}@{#}{host-name-colored}"
+      "format": "{user-name-colored}{#bold_@137}@{host-name-colored}"
     },
     {
       "type": "os",
