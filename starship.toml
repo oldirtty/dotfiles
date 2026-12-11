@@ -13,29 +13,29 @@ right_format = "$status$jobs$cmd_duration"
 style_user = "bold 137"
 style_root = "bold red"
 format = "[$user]($style)"
-show_always = true
+show_always = false
 
 [hostname]
-ssh_only = false
+ssh_only = true
 style = "bold 137"
-format = "[@$hostname]($style) "
+format = "[@$hostname]($style):"
 
 [directory]
 truncation_length = 0
 truncate_to_repo = true
 style = "bold blue"
-format = "[$path]($style) "
+format = "[$path]($style)"
 read_only = " ro"
 substitutions = [{ from = ".dotfiles", to = "dotfiles" }]
 
 [git_branch]
-symbol = ""
+symbol = ''
 style = "bold purple"
-format = "[$branch]($style) "
+format = "[\\($symbol$branch(:$remote_branch)\\)]($style)"
 
 [git_status]
 style = "cyan"
-format = '([$all_status$ahead_behind]($style) )'
+format = '([\[$all_status$ahead_behind\]]($style))'
 
 [character]
 success_symbol = "[\\$](bold brightWhite)"
