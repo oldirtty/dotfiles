@@ -3,11 +3,11 @@
 set -euo pipefail
 
 FONT_DIR="$HOME/.local/share/fonts"
+LOCAL_FONT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)/fonts"
 NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz"
 ARIMO_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Arimo.tar.xz"
-PROTOSEVKA_URL="https://github.com/oldirtty/Protosevka/releases/latest/download/Protosevka.zip"
+LILEX_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Lilex.tar.xz"
 EDLOMONO_URL="https://github.com/oldirtty/EdloMono/releases/latest/download/EdloMono.zip"
-OLDSCHOOL_PC_URL="https://int10h.org/oldschool-pc-fonts/download/oldschool_pc_font_pack_v2.2_linux.zip"
 
 mkdir -p "$FONT_DIR"
 
@@ -42,8 +42,12 @@ install_archive() {
 
 install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
 install_archive Arimo "$ARIMO_URL" J
-install_archive Protosevka "$PROTOSEVKA_URL" zip
 install_archive EdloMono "$EDLOMONO_URL" zip
-install_archive OldschoolPC "$OLDSCHOOL_PC_URL" zip "Px*.ttf"
+install_archive Lilex "$LILEX_URL" J
+
+if [ -d "$LOCAL_FONT_DIR" ]; then
+  find "$FONT_DIR" -maxdepth 1 -type f \( -iname '*.ttf' -o -iname '*.otf' \) -delete
+  find "$LOCAL_FONT_DIR" -maxdepth 1 -type f \( -iname '*.ttf' -o -iname '*.otf' \) -exec cp {} "$FONT_DIR"/ \;
+fi
 
 fc-cache -f

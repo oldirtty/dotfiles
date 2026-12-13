@@ -3,8 +3,8 @@
 [appearance]
 prefer_no_csd = true
 border_width = 2              # 0-100
-outer_border_width = 1        # 0-100
-corner_radius = 4
+outer_border_width = 0        # 0-100
+corner_radius = 0
 
 [colors.overview]
 workspace_background = "#00000000"
@@ -28,19 +28,19 @@ saturation = 1.1 # 0.0-2.0
 [appearance.title_bar]
 mode = "off"
 height = 30
-button_position = "left"
+font = "Tamzen Nerd Font 15"
+button_position = "right"
 button_size = -1
 # buttons = ["close"]
-buttons = ["minimize", "maximize", "close"]
-button_background	= true
+buttons = ["minimize", "close"]
+button_background	= false
 button_corner_radius = 1
 title_align = "center"
 
 [appearance.tab_bar]
-style = "titles"
+font = "Tamzen Nerd Font 15"
 position = "top"
 height = 30
-font = "EdloMono Nerd 11"
 padding = 8
 tab_gap = 0
 gap = -1

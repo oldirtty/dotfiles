@@ -157,28 +157,19 @@
   },
 
   // >>>> FONTS <<<<
-  "ui_font_family": "EdloMono",
+  "ui_font_family": "Lilex Nerd Font",
   "ui_font_size": 15.0,
-<<<<<<< HEAD
-  "buffer_font_family": "Protosevka Nerd Font",
-=======
-  "buffer_font_family": "EdloMono Nerd",
->>>>>>> 26d144f (adopt bitmap fonts)
-  "buffer_font_size": 15.0,
-  "buffer_line_height": {
-    "custom": 1.75,
+  "buffer_font_family": "Lilex Nerd Font",
+  "buffer_font_size": 15,
+  "buffer_font_features": {
   },
 
   // >>>> TERMINAL <<<<
   "terminal": {
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
-    "font_family": "PxPlus ToshibaSat 8x16",
-    "font_size": 16,
-    // "font_weight": 400,
-    "font_features": {
-      "calt": false,
-    },
+    "font_family": "Tamzen Nerd Font",
+    "font_size": 20,
     "font_fallbacks": ["Symbols Nerd Font"],
   },
 }
