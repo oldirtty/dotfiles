@@ -19,40 +19,12 @@ match.is_focused = false
 border_width = 1
 outer_border_width = 1
 
+# All floating windows size
 [[window_rule]]
-match.is_floating = true
-default_floating_size_px = { width = 960, height = 640 }
-# default_position = { x = 0, y = 0, anchor = "center" }
+match.app_id = ".*"
+default_floating_size = { width = 0.75, height = 0.75 }
+default_position = { x = 0, y = 0, anchor = "center" }
 
-################################
-########## APP CONFIG ##########
-################################
-
-[[window_rule]]
-match.is_alone = true
-default_scrolling_extent = 1.0
-
-# Forced transparency
-
-# Noctalia Settings
-[[window_rule]]
-match.app_id = "dev.noctalia.Noctalia"
-default_floating = true
-default_floating_size = { width = 0.6, height = 0.7 }
-
-# Browsers
-[[window_rule]]
-match.is_alone = false
-match.app_id = "(zen$|^helium|^firefox$)"
-default_scrolling_extent = 0.75
-
-# Terminal emulators
-[[window_rule]]
-match.is_alone = false
-match.app_id = "(ghostty$|^kitty$|^foot$|^rio$|monstar$)"
-default_scrolling_extent = 0.25
-
-# Always use VRR for game content, even when the output policy disables it
 [[window_rule]]
 match.content_type = "game"
 vrr = "always"
@@ -73,7 +45,7 @@ opacity = 1.0
 ####### FLOATING WINDOWS #######
 ################################
 
-# Floating apps
+#  Floating windows at spawn
 [[window_rule]]
 match.app_id = [
   "^org\\.gnome\\.(FileRoller|Calculator|Loupe|Nautilus|font-viewer)$",
@@ -82,14 +54,19 @@ match.app_id = [
   "blueman-manager$",
   "xdg-desktop-portal$",
   "com.saivert.pwvucontrol$",
+  "dev.noctalia.Noctalia",
 ]
 default_floating = true
+
+[[window_rule]]
+match.app_id = "dev.noctalia.Noctalia"
+default_floating_size = { width = 0.65, height = 0.75 }
 
 # Noctalia share picker
 [[window_rule]]
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"
 default_floating = true
-default_floating_size_px = { width = 800, height = 600}
+default_floating_size_px = { width = 800, height = 600 }
 default_position = { x = 32, y = 32, anchor = "bottom_right" }
 
 # Floating PIP
@@ -104,7 +81,7 @@ default_position = { x = 16, y = 16, anchor = "top_right" }
 [[window_rule]]
 match.title = "^Extension.*Zen Browser$"
 default_floating = true
-default_floating_size_px = { width = 400, height = 600}
+default_floating_size_px = { width = 400, height = 600 }
 default_position = { x = 16, y = 16, anchor = "top_right" }
 
 # Floating Little Zen
@@ -132,23 +109,40 @@ default_floating = true
 
 # File managers
 [[window_rule]]
-match.app_id = [
-  "^(t|T)hunar$",
-  "luciole$",
-  "pcmanfm-qt",
-]
+match.app_id = ["^(t|T)hunar$", "luciole$", "pcmanfm-qt"]
 default_floating = true
 default_floating_size_px = { width = 800, height = 480 }
 
 [[window_rule]]
-match.app_id = [
-  "^(t|T)hunar$",
-  "luciole$",
-  "pcmanfm-qt",
-]
+match.app_id = ["^(t|T)hunar$", "luciole$", "pcmanfm-qt"]
 match.is_dialog = true
 default_floating = true
 default_floating_size_px = { width = 1080, height = 720 }
+
+# Terminal emulators
+[[window_rule]]
+match.app_id = "(ghostty$|^kitty$|^foot$|^rio$|monstar$)"
+default_floating_size_px = { width = 800, height = 480 }
+
+################################
+####### SCROLLING LAYOUT #######
+################################
+[[window_rule]]
+match.is_alone = true
+default_scrolling_extent = 1.0
+
+# Browsers
+[[window_rule]]
+match.is_alone = false
+match.app_id = "(zen$|^helium|^firefox$)"
+default_scrolling_extent = 0.75
+
+# Terminal emulators
+[[window_rule]]
+match.is_alone = false
+match.app_id = "(ghostty$|^kitty$|^foot$|^rio$|monstar$)"
+default_scrolling_extent = 0.25
+
 
 ################################
 ########### TITLE BAR ##########
