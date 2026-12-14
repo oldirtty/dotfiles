@@ -57,8 +57,8 @@ background_opacity = 1.0
     #>>>> BAR <<<<#
 
 [bar.default]
-font_family = "Sergamon Nerd Font"
-font_scale = 1.16
+font_family = "Cibo"
+font_scale = 1.32
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
@@ -167,7 +167,7 @@ custom_label = "vol "
 # Separators
 [widget.sep]
 type = "text"
-text = "𝇁"
+text = "|"
 color = "outline_variant"
 interactive = false
 
@@ -230,7 +230,7 @@ type = "oldirtty/dynamic-workspaces:workspaces"
 # custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
 custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
 focused_foreground = "primary"
-occupied_foreground = "on_surface_variant"
+empty_foreground = "surface_container_highest"
 active_padding = 8
 inactive_padding = 8
 gap = 0

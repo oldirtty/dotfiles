@@ -28,7 +28,7 @@ saturation = 1.1 # 0.0-2.0
 [appearance.title_bar]
 mode = "off"
 height = 30
-font = "Tamzen Nerd Font 15"
+font = "Cibo 15"
 button_position = "right"
 button_size = -1
 # buttons = ["close"]
@@ -38,7 +38,7 @@ button_corner_radius = 1
 title_align = "center"
 
 [appearance.tab_bar]
-font = "Tamzen Nerd Font 15"
+font = "Cibo 15"
 position = "top"
 height = 30
 padding = 8

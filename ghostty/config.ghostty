@@ -1,7 +1,7 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = Tamzen Nerd Font
+font-family = Cibo
 font-size = 15
 freetype-load-flags = no-hinting,no-autohint
 font-synthetic-style = false
