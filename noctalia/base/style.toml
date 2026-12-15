@@ -7,14 +7,14 @@ sidebar_section = "none"
 show_session_button = true
 
 [notification]
-border_width = 1.0
+border_width = 0.0
 offset_x = 4
 offset_y = 4
 
 [osd]
 orientation = "vertical"
 position_vertical = "center_right"
-border_width = 1.0
+border_width = 0.0
 offset_x = 64
 offset_y = 4
 
@@ -29,7 +29,7 @@ popup_shadows = false
 show_close_buttons = false
 
 [shell.panel]
-border_width = 1.0
+border_width = 0.0
 shadow = false
 floating_offset = 4
 transparency_mode = "solid"
@@ -58,7 +58,8 @@ background_opacity = 1.0
 
 [bar.default]
 font_family = "Cibo"
-font_scale = 1.32
+font_scale = 1.25
+font_weight = 700
 auto_hide_reserve_space = true
 show_on_workspace_switch = false
 shadow = false
@@ -229,6 +230,7 @@ type = "oldirtty/dynamic-workspaces:workspaces"
 # custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
 # custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
 custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
+font_scale = 0.8
 focused_foreground = "primary"
 empty_foreground = "surface_container_highest"
 active_padding = 8

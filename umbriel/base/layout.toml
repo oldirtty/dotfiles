@@ -35,6 +35,7 @@ button_size = -1
 buttons = ["minimize", "close"]
 button_background	= false
 button_corner_radius = 1
+button_glyph= "hover"
 title_align = "center"
 
 [appearance.tab_bar]

@@ -3,7 +3,6 @@ enabled = [
   # Official Plugins
   "noctalia/umbriel-companion",
   # Community Plugins
-  "cleboost/zed-provider",
   "thaer99ob/default-apps",
   # Personal Plugins
   "oldirtty/dynamic-workspaces",
