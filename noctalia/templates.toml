@@ -1,5 +1,12 @@
 # templates.toml
 
+[theme.templates.user.cressida]
+input_path = "templates/cressida.toml"
+output_path = [
+  "$XDG_CONFIG_HOME/cressida/themes/noctalia.toml",
+  "~/.var/app/dev.lysec.Cressida/config/cressida/themes/noctalia.toml",
+]
+
 [theme.templates.user.ghostty]
 input_path = "$XDG_CONFIG_HOME/ghostty/template.ghostty"
 output_path = "$XDG_CONFIG_HOME/ghostty/themes/Noctalia.conf"
@@ -36,9 +43,9 @@ output_path = "$XDG_CONFIG_HOME/umbriel/noctalia/colors.toml"
 input_path = '../zathura/template.zathura'
 output_path = '$XDG_CONFIG_HOME/zathura/noctaliarc'
 
-[theme.templates.user.zed]
-input_path = "$XDG_CONFIG_HOME/zed/template.zed.json"
-output_path = "$XDG_CONFIG_HOME/zed/themes/noctalia.json"
+[theme.templates.user.gram]
+input_path = "$XDG_CONFIG_HOME/gram/template.gram.json"
+output_path = "$XDG_CONFIG_HOME/gram/themes/noctalia.json"
 
 [theme.templates.user.zen]
 input_path = "$XDG_CONFIG_HOME/zen/template.zen.css"

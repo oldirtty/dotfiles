@@ -15,6 +15,7 @@ _gen_completion() {
 _gen_completion dotter gen-completions --shell=zsh
 _gen_completion atuin gen-completions --shell=zsh
 _gen_completion gowall completion zsh
+_gen_completion gram --completions zsh
 _gen_completion lazygit completion zsh
 _gen_completion rbw gen-completions zsh
 _gen_completion starship completions zsh

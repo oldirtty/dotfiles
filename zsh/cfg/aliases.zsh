@@ -14,6 +14,7 @@ alias mv='mv -i'
 alias rm='rm -i'
 alias ln='ln -i'
 
+alias e='gram'
 alias vidir='VISUAL="hx" vidir'
 alias lzg="lazygit"
 alias neofetch="fastfetch -c neofetch.jsonc"

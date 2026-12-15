@@ -8,7 +8,7 @@ default_target_type = "symbolic"
 depends = [
   "bin", "git", "zsh", "atuin", "fastfetch", "ghostty", "helix",
   "luciole", "monstar", "mpv", "noctalia", "starship", "tmux",
-  "umbriel", "zathura", "zed", "zen"
+  "umbriel", "zathura", "gram", "zen"
 ]
 
 #### Common Packages ####
@@ -28,6 +28,9 @@ depends = [
 
 [ghostty.files]
 "ghostty" = "~/.config/ghostty"
+
+[gram.files]
+"gram" = "~/.config/gram"
 
 [helix.files]
 "helix" = "~/.config/helix"
@@ -59,9 +62,6 @@ depends = [
 
 [zathura.files]
 "zathura" = "~/.config/zathura"
-
-[zed.files]
-"zed" = "~/.config/zed"
 
 [zen.files]
 "zen" = "~/.config/zen"

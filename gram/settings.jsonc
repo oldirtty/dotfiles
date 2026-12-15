@@ -1,10 +1,10 @@
-// Zed settings
+// Gram settings
 //
-// For information on how to configure Zed, see the Zed
-// documentation: https://zed.dev/docs/configuring-zed
+// For information on how to configure Gram, see the Gram
+// documentation: https://gram-editor.com/docs/configuring-gram.html
 //
-// To see all of Zed's default settings without changing your
-// custom settings, run `zed: open default settings` from the
+// To see all of Gram's default settings without changing your
+// custom settings, run `gram: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 
 {
@@ -54,7 +54,7 @@
 
   // Tab Bar
   "tab_bar": {
-    "show_tab_bar_buttons": true, // Show buttons in the tab bar
+    "show_tab_bar_buttons": "on_pane_focus", // Show buttons in the tab bar
   },
 
   // File opening behavior
@@ -169,7 +169,7 @@
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
     "font_family": "Cibo",
-    "font_size": 20,
+    "font_size": 19,
     "font_fallbacks": ["Symbols Nerd Font"],
   },
 }
