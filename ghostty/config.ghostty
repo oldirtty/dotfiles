@@ -2,9 +2,12 @@ config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
 font-family = Cibo
-font-size = 15
+font-style = Bold
+font-size = 12
 freetype-load-flags = no-hinting,no-autohint
 font-synthetic-style = false
+
+adjust-cell-width = -16.5%
 
 #### Window & Cursor configuration ####
 window-decoration = server

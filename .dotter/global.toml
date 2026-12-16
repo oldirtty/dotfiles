@@ -41,6 +41,7 @@ depends = [
 [monstar.files]
 "monstar" = "~/.config/monstar"
 "monstar/config.monstar" = "~/.config/monstar/config"
+"monstar/monstar.conf" = "~/.config/fontconfig/conf.d/50-monstar.conf"
 
 [mpv.files]
 "mpv" = "~/.config/mpv"
