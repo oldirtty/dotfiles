@@ -7,6 +7,7 @@ LOCAL_FONT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)/fonts"
 NERD_SYMBOLS_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz"
 ARIMO_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Arimo.tar.xz"
 LILEX_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Lilex.tar.xz"
+BIGBLUE_URL="https://github.com/ryanoasis/nerd-fonts/releases/latest/download/BigBlueTerminal.tar.xz"
 EDLOMONO_URL="https://github.com/oldirtty/EdloMono/releases/latest/download/EdloMono.zip"
 
 mkdir -p "$FONT_DIR"
@@ -42,8 +43,9 @@ install_archive() {
 
 install_archive NerdFontsSymbolsOnly "$NERD_SYMBOLS_URL" J
 install_archive Arimo "$ARIMO_URL" J
-install_archive EdloMono "$EDLOMONO_URL" zip
 install_archive Lilex "$LILEX_URL" J
+install_archive BigBlueTerminal "$BIGBLUE_URL" J
+install_archive EdloMono "$EDLOMONO_URL" zip
 
 if [ -d "$LOCAL_FONT_DIR" ]; then
   find "$FONT_DIR" -maxdepth 1 -type f \( -iname '*.ttf' -o -iname '*.otf' \) -delete

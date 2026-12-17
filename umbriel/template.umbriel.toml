@@ -10,7 +10,6 @@ warning = "{{colors.terminal_normal_yellow.default.hex}}FF"
 error = "{{colors.error.default.hex}}FF"
 insert_hint = "{{colors.primary.default.hex}}80"
 backdrop = "{{colors.surface_variant.default.hex}}FF"
-shadow = "#0000004D" # 30%
 
 [colors.border]
 focused = "{{colors.primary.default.hex}}FF"

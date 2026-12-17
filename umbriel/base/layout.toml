@@ -2,12 +2,9 @@
 
 [appearance]
 prefer_no_csd = true
-border_width = 2              # 0-100
-outer_border_width = 0        # 0-100
+border_width = 2  # 0-100
+outer_border_width = 3  # 0-100
 corner_radius = 0
-
-[colors.overview]
-workspace_background = "#00000000"
 
 [appearance.shadow]
 enabled = false
@@ -17,29 +14,29 @@ offset_y = 0
 
 [appearance.blur]
 enabled = false
-optimized = true # false to no xray
-passes = 1       # 0-8
-radius = 2       # 0-100
-noise = 0.02     # 0.0-1.0
-brightness = 1.0 # 0.0-2.0
-contrast = 1.0   # 0.0-2.0
-saturation = 1.1 # 0.0-2.0
+optimized = true  # false to no xray
+passes = 1  # 0-8
+radius = 2  # 0-100
+noise = 0.02  # 0.0-1.0
+brightness = 1.0  # 0.0-2.0
+contrast = 1.0  # 0.0-2.0
+saturation = 1.1  # 0.0-2.0
 
 [appearance.title_bar]
 mode = "off"
 height = 30
-font = "Cibo 15"
+font = "Cibo 8x16 15"
 button_position = "right"
 button_size = -1
 # buttons = ["close"]
 buttons = ["minimize", "close"]
-button_background	= false
+button_background = false
 button_corner_radius = 1
-button_glyph= "hover"
+button_glyph = "hover"
 title_align = "center"
 
 [appearance.tab_bar]
-font = "Cibo 15"
+font = "Cibo 8x16 15"
 position = "top"
 height = 30
 padding = 8
@@ -53,16 +50,22 @@ hide_when_single = false
 max_tabs = 0
 overflow = "scroll"
 
+[colors]
+shadow = "#00000066"  # 80%
+
+[colors.overview]
+workspace_background = "#00000000"
+
 [layout]
-mode = "master" # scrolling | dwindle | master | floating
-gap = 4
+mode = "master"  # scrolling | dwindle | master | floating
+gap = 0
 extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 
 [layout.struts]
-left = 8
-right = 8
-top = 8
-bottom = 8
+left = 0
+right = 0
+top = 0
+bottom = 0
 
 [layout.master]
 position = "left"
@@ -79,7 +82,7 @@ drop_zones = true
 [overview]
 zoom = 0.5
 background_blur = true
-workspace_wallpaper = false
+workspace_wallpaper = true
 shortcuts = true
 shortcut_keys = "1234567890"
 

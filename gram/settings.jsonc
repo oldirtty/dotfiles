@@ -9,8 +9,53 @@
 
 {
   // >>>> LANGUAGE SERVERS <<<<
+  "node": {
+    "allow_npm_install": true,
+    "allow_prettier_download": true,
+    "allow_binary_download": true,
+  },
   "buffer_font_weight": 400.0,
   "lsp": {
+    "package-version-server": {
+      "binary": {
+        "enable_auto_updates": false,
+        "ignore_system_version": false,
+        "allow_binary_download": false,
+      },
+      "enable_lsp_tasks": true,
+    },
+    "json-language-server": {
+      "binary": {
+        "enable_auto_updates": true,
+        "ignore_system_version": true,
+        "allow_binary_download": true,
+      },
+      "enable_lsp_tasks": true,
+    },
+    "bash-language-server": {
+      "binary": {
+        "ignore_system_version": true,
+        "enable_auto_updates": true,
+        "allow_binary_download": true,
+      },
+      "enable_lsp_tasks": true,
+    },
+    "tombi": {
+      "binary": {
+        "enable_auto_updates": true,
+        "ignore_system_version": true,
+        "allow_binary_download": true,
+      },
+      "enable_lsp_tasks": true,
+    },
+    "lua-language-server": {
+      "binary": {
+        "enable_auto_updates": true,
+        "ignore_system_version": true,
+        "allow_binary_download": true,
+      },
+      "enable_lsp_tasks": true,
+    },
     "clangd": {
       "binary": {
         "arguments": [
@@ -161,15 +206,15 @@
   "ui_font_size": 15.0,
   "buffer_font_family": "Lilex Nerd Font",
   "buffer_font_size": 15,
-  "buffer_font_features": {
-  },
+  "buffer_font_features": {},
 
   // >>>> TERMINAL <<<<
   "terminal": {
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
-    "font_family": "Cibo",
-    "font_size": 19,
+    "font_family": "Cibo 8x16",
+    "font_size": 16,
+    "font_weight": 700,
     "font_fallbacks": ["Symbols Nerd Font"],
   },
 }

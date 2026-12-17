@@ -2,7 +2,7 @@
 include noctaliarc
 
 # Font
-set font "Cibo 15"
+set font "Cibo 8x16 15"
 
 # GUI: s = statusbar (page number), v = vertical scrollbar
 set guioptions "sv"
