@@ -9,6 +9,7 @@
 
 {
   // >>>> LANGUAGE SERVERS <<<<
+  "zoomed_padding": true,
   "node": {
     "allow_npm_install": true,
     "allow_prettier_download": true,
@@ -94,6 +95,8 @@
   // >>>> UI AND BEHAVIOR <<<<
   // Project directory bar
   "project_panel": {
+    "folder_icons": true,
+    "file_icons": true,
     "dock": "left",
   },
 
@@ -101,9 +104,6 @@
   "tab_bar": {
     "show_tab_bar_buttons": "on_pane_focus", // Show buttons in the tab bar
   },
-
-  // File opening behavior
-  "cli_default_open_behavior": "existing_window",
 
   // Git Panel
   "git_panel": {
@@ -124,9 +124,7 @@
 
   // Title Bar
   "window_decorations": "server",
-  "title_bar": {
-    "show_sign_in": false, // Hide "Sign In" button
-  },
+  "title_bar": {},
 
   // Global Indentation
   "hard_tabs": false, // tab as indentation
@@ -150,12 +148,6 @@
   },
 
   // >>>> TELEMETRY AND PRIVACY <<<<
-  "telemetry": {
-    "diagnostics": true,
-    "metrics": true,
-    "anthropic_retention": false,
-  },
-  "disable_ai": true,
 
   // >>>> KEYBOARD AND EDITOR BEHAVIOR <<<<
 
@@ -202,17 +194,19 @@
   },
 
   // >>>> FONTS <<<<
-  "ui_font_family": "Lilex Nerd Font",
-  "ui_font_size": 15.0,
-  "buffer_font_family": "Lilex Nerd Font",
+  "ui_font_family": "GoMono Nerd Font",
+  "ui_font_size": 13.0,
+  "buffer_font_family": "FiraCode Nerd Font",
   "buffer_font_size": 15,
-  "buffer_font_features": {},
+  "buffer_font_features": {
+    "zero": true,
+  },
 
   // >>>> TERMINAL <<<<
   "terminal": {
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
-    "font_family": "Cibo 8x16",
+    "font_family": "CP437 12x24",
     "font_size": 16,
     "font_weight": 700,
     "font_fallbacks": ["Symbols Nerd Font"],

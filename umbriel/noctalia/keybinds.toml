@@ -2,12 +2,11 @@
 
 [keybinds]
 #### Noctalia Panels ####
-"Mod+C" = "spawn noctalia msg panel-toggle control-center"
+"Mod+Escape" = "spawn noctalia msg panel-toggle control-center"
 "Mod+N" = "spawn noctalia msg panel-toggle control-center notifications"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+X" = "spawn noctalia msg panel-toggle session"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Escape" = "spawn noctalia msg settings-open"
 "Mod+Shift+Alt+R" = "spawn ~/.bin/reload-noctalia.sh"
 
 #### Screenshots ####
@@ -23,7 +22,7 @@
 "submap[screencapture],Escape" = "submap reset"
 
 #### Color Picker ####
-"Mod+Shift+P" = "spawn noctalia msg color-pick"
+"Mod+Shift+C" = "spawn noctalia msg color-pick"
 
 #### Audio ####
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }

@@ -29,16 +29,19 @@ blur_ignore_alpha = 0.5
 [[window_rule]]
 match.is_focused = false
 match.is_floating = false
-border_width = 1
-outer_border_width = 4
+# border_width = 1
+# outer_border_width = 2
 
 # All floating windows size
+[[window_rule]]
+match.is_floating = true
+shadow = true
+
 [[window_rule]]
 match.app_id = ".*"
 match.is_dialog = false
 default_floating_size = { width = 0.75, height = 0.75 }
 default_position = { x = 0, y = 0, anchor = "center" }
-shadow = true
 
 [[window_rule]]
 match.content_type = "game"

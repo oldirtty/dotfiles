@@ -3,7 +3,7 @@
 [appearance]
 prefer_no_csd = true
 border_width = 2  # 0-100
-outer_border_width = 3  # 0-100
+outer_border_width = 2  # 0-100
 corner_radius = 0
 
 [appearance.shadow]
@@ -36,9 +36,9 @@ button_glyph = "hover"
 title_align = "center"
 
 [appearance.tab_bar]
-font = "Cibo 8x16 15"
+font = "GoMono Nerd Font Bold 11"
 position = "top"
-height = 30
+height = 24
 padding = 8
 tab_gap = 0
 gap = -1
@@ -58,7 +58,7 @@ workspace_background = "#00000000"
 
 [layout]
 mode = "master"  # scrolling | dwindle | master | floating
-gap = 0
+gap = 2
 extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 
 [layout.struts]
