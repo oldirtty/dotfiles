@@ -69,7 +69,7 @@ widget_spacing = 16
 capsule_radius = 0
 capsule_thickness = 1.0
 start = [
-  "space",
+  "pad",
   "dynamic_workspaces",
   "space",
   "layout",
@@ -96,24 +96,24 @@ right = "none"
 [widget.battery]
 show_label = true
 show_glyph = false
-custom_label = "bat "
+custom_label = "bat:"
 
 [widget.brightness]
 show_label = true
 show_glyph = false
-custom_label = "br "
+custom_label = "br:"
 
 [widget.brightness.actions]
 right = "brightness-set 0.02"
 
 [widget.clock]
-format = "{:%R}"
+format = "{:%a %-e %b %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
 
 [widget.cpu]
 visualization = "none"
 show_glyph = false
-custom_label = "cpu "
+custom_label = "cpu:"
 
 [widget.media]
 hide_when_no_media = true
@@ -128,7 +128,7 @@ scroll_up = "media volume-up 5"
 [widget.network]
 show_label = true
 show_glyph = false
-custom_label = "net "
+custom_label = "net:"
 
 [widget.privacy]
 active_color = "on_primary"
@@ -139,7 +139,7 @@ hide_inactive = true
 [widget.ram]
 visualization = "none"
 show_glyph = false
-custom_label = "ram "
+custom_label = "ram:"
 
 [widget.tray]
 drawer = false
@@ -153,7 +153,7 @@ colorize_icons = true
 [widget.volume]
 show_label = true
 show_glyph = false
-custom_label = "vol "
+custom_label = "vol:"
 
 # Separators
 [widget.sep]
@@ -178,7 +178,7 @@ length = 8
 type = "spacer"
 
 [widget.pad]
-length = 10
+length = 2
 type = "spacer"
 
 [widget.empty]
@@ -210,11 +210,11 @@ custom_label = "[]="
 
 [widget.bt]
 type = "oldirtty/minimal:bluetooth"
-custom_label = "bt "
+custom_label = "bt:"
 
 [widget.net]
 type = "oldirtty/minimal:net"
-custom_label = "net "
+custom_label = "net:"
 
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
