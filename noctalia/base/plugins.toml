@@ -6,6 +6,7 @@ enabled = [
   "thaer99ob/default-apps",
   # Personal Plugins
   "oldirtty/dynamic-workspaces",
+  "oldirtty/core",
 ]
 
 [[plugins.source]]
@@ -29,3 +30,7 @@ details_placement = "floating"
 
 [plugin_settings."noctalia/umbriel-companion"]
 panel_placement = "floating"
+
+[plugin_settings."oldirtty/core"]
+panel_placement = "floating"
+hide_session_button = true

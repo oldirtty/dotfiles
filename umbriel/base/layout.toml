@@ -36,15 +36,16 @@ button_glyph = "hover"
 title_align = "center"
 
 [appearance.tab_bar]
-font = "GoMono Nerd Font Bold 11"
+attach = "framed"
+font = "BerklynMono Bold 11"
 position = "top"
 height = 24
 padding = 8
 tab_gap = 0
 gap = -1
 corner_radius = -1
-title_format = "{title}"
-title_align = "center"
+title_format = "{app_id}"
+title_align = "left"
 visible = true
 hide_when_single = false
 max_tabs = 0
@@ -58,14 +59,14 @@ workspace_background = "#00000000"
 
 [layout]
 mode = "master"  # scrolling | dwindle | master | floating
-gap = 2
+gap = 4
 extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 
 [layout.struts]
-left = 0
-right = 0
-top = 0
-bottom = 0
+left = 4
+right = 4
+top = 4
+bottom = 4
 
 [layout.master]
 position = "left"

@@ -19,6 +19,7 @@ offset_x = 64
 offset_y = 4
 
 [shell]
+app_icon_color = "on_surface"
 corner_radius_scale = 0.0
 button_borders = false
 card_borders = false
@@ -62,58 +63,40 @@ show_on_workspace_switch = false
 shadow = false
 margin_ends = 0
 panel_overlap = 0
-padding = 0
-thickness = 24
+padding = 12
+thickness = 28
 radius = 0
-widget_spacing = 16
+widget_spacing = 12
 capsule_radius = 0
-capsule_thickness = 1.0
+capsule_thickness = 0.75
 start = [
-  "pad",
-  "dynamic_workspaces",
-  "space",
   "layout",
+  "space",
+  "dynamic_workspaces",
 ]
-center = []
+center = [
+  "clock",
+]
 end = [
   "media",
-  "tray",
-  "cpu",
-  "ram",
-  "battery",
-  "brightness",
   "privacy",
+  "extraspace",
+  "tray",
+  "core",
   "volume",
-  "bt",
-  "network",
-  "clock",
-  "pad",
+  "battery",
+  "session",
 ]
 
 [bar.default.dead_zone.actions]
 right = "none"
 
 [widget.battery]
-show_label = true
-show_glyph = false
-custom_label = "bat:"
-
-[widget.brightness]
-show_label = true
-show_glyph = false
-custom_label = "br:"
-
-[widget.brightness.actions]
-right = "brightness-set 0.02"
+peek = true
 
 [widget.clock]
-format = "{:%a %-e %b %R}"
+format = "{:%a %-e %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
-
-[widget.cpu]
-visualization = "none"
-show_glyph = false
-custom_label = "cpu:"
 
 [widget.media]
 hide_when_no_media = true
@@ -125,21 +108,11 @@ scroll_repeat = "steps"
 scroll_down = "media volume-down 5"
 scroll_up = "media volume-up 5"
 
-[widget.network]
-show_label = true
-show_glyph = false
-custom_label = "net:"
-
 [widget.privacy]
 active_color = "on_primary"
 capsule = true
 capsule_fill = "primary"
 hide_inactive = true
-
-[widget.ram]
-visualization = "none"
-show_glyph = false
-custom_label = "ram:"
 
 [widget.tray]
 drawer = false
@@ -151,9 +124,7 @@ peek = true
 colorize_icons = true
 
 [widget.volume]
-show_label = true
-show_glyph = false
-custom_label = "vol:"
+peek = true
 
 # Separators
 [widget.sep]
@@ -173,12 +144,12 @@ capsule_padding = 0
 font_scale = 0.1
 scale = 0.1
 
-[widget.space]
-length = 8
+[widget.extraspace]
+length = 36
 type = "spacer"
 
-[widget.pad]
-length = 2
+[widget.space]
+length = 8
 type = "spacer"
 
 [widget.empty]
@@ -202,19 +173,13 @@ scroll_up = "media volume-up 5"
 [widget.phone_connect]
 type = "icefish/phone-connect:bar"
 
-# Personal plugins
 [widget.layout]
-type = "oldirtty/minimal:layout"
-icon_color = "outline_variant"
-custom_label = "[]="
+type = "noctalia/umbriel-companion:bar"
+scroll_cycles_layout = false
 
-[widget.bt]
-type = "oldirtty/minimal:bluetooth"
-custom_label = "bt:"
-
-[widget.net]
-type = "oldirtty/minimal:net"
-custom_label = "net:"
+# Personal plugins
+[widget.core]
+type = "oldirtty/core:widget"
 
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"

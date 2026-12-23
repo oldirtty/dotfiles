@@ -26,7 +26,7 @@ depends = ["bin", "git", "zsh", "atuin", "fastfetch", "fonts", "ghostty", "helix
 "fonts/config" = "~/.config/fontconfig/conf.d"
 
 [ghostty.files]
-"ghostty" = "~/.config/ghostty"
+"ghostty" = "~/.config/ghostty/config.ghostty"
 
 [gram.files]
 "gram" = "~/.config/gram"
@@ -35,11 +35,10 @@ depends = ["bin", "git", "zsh", "atuin", "fastfetch", "fonts", "ghostty", "helix
 "helix" = "~/.config/helix"
 
 [luciole.files]
-"luciole" = "~/.config/luciole"
+"luciole.toml" = "~/.config/luciole/config.toml"
 
 [monstar.files]
-"monstar" = "~/.config/monstar"
-"monstar/config.monstar" = "~/.config/monstar/config"
+"monstar" = "~/.config/monstar/config"
 
 [mpv.files]
 "mpv" = "~/.config/mpv"
@@ -57,10 +56,9 @@ depends = ["bin", "git", "zsh", "atuin", "fastfetch", "fonts", "ghostty", "helix
 "umbriel/base" = "~/.config/umbriel/base"
 "umbriel/noctalia" = "~/.config/umbriel/noctalia"
 "umbriel/config.toml" = "~/.config/umbriel/config.toml"
-"umbriel/template.umbriel.toml" = "~/.config/umbriel/template.umbriel.toml"
 
 [zathura.files]
-"zathura" = "~/.config/zathura"
+"zathurarc" = "~/.config/zathura/zathurarc"
 
 [zen.files]
 "zen" = "~/.config/zen"

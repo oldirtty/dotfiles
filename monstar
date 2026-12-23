@@ -2,8 +2,8 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = CP437 12x24
-font-size = 14
+font-family = DotMatrix Mono SemiExpanded
+font-size = 12
 font-thicken = false
 
 #### Window Configuration ####

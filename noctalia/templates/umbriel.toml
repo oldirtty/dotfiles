@@ -17,7 +17,7 @@ unfocused = "{{colors.outline_variant.default.hex}}FF"
 outer = "{{colors.surface.default.hex}}FF"
 
 [colors.overview]
-background_tint = "{{colors.surface.default.hex}}CC"
+background_tint = "{{colors.surface.default.hex}}FF"
 badge = "{{colors.primary.default.hex}}80"
 
 [colors.title_bar]
@@ -32,12 +32,12 @@ close_glyph_hover = "{{colors.on_surface.default.hex}}FF"
 minimize_glyph_hover = "{{colors.on_surface.default.hex}}FF"
 
 [colors.tab_bar]
-background = "{{colors.surface_variant.default.hex}}FF"
-text = "{{colors.on_surface.default.hex}}FF"
+background = "{{colors.surface.default.hex}}FF"
+text = "{{colors.outline_variant.default.hex}}FF"
 active = "{{colors.primary.default.hex}}FF"
 active_text = "{{colors.on_primary.default.hex}}FF"
-active_unfocused = "{{colors.primary_container.default.hex}}FF"
-active_unfocused_text = "{{colors.on_primary_container.default.hex}}FF"
+active_unfocused = "{{colors.outline_variant.default.hex}}FF"
+active_unfocused_text = "{{colors.on_surface.default.hex}}FF"
 urgent = "{{colors.error.default.hex}}FF"
 urgent_text = "{{colors.on_error.default.hex}}FF"
 

@@ -1,12 +1,12 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = CP437 12x24
-font-size = 14
+font-family = DotMatrix Mono SemiExpanded
+font-size = 12
 freetype-load-flags = no-hinting,no-autohint
 font-synthetic-style = false
-
-adjust-cell-width = -16.5%
+# adjust-cell-width = -16.5%
+adjust-cell-width = -8.5%
 
 #### Window & Cursor configuration ####
 window-decoration = server

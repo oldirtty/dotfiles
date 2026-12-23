@@ -28,7 +28,8 @@ settings_show_advanced = true
 telemetry_enabled = true
 
 [shell.launcher]
-show_session_button = false
+layout = "startmenu"
+show_session_button = true
 show_settings_button = false
 category_icons_only = true
 provider_prefix = " "
@@ -46,10 +47,10 @@ prefix = "w"
 
 [shell.panel]
 control_center_placement = "floating"
-open_near_click_control_center = true
+control_center_position = "top_right"
 wallpaper_placement = "floating"
 wallpaper_position = "center"
-#>>>> Session Panel
+# >>>> Session Panel
 session_placement = "floating"
 session_position = "center"
 open_near_click_session = true

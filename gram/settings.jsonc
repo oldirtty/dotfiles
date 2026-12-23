@@ -196,19 +196,18 @@
   // >>>> FONTS <<<<
   "ui_font_family": "GoMono Nerd Font",
   "ui_font_size": 13.0,
-  "buffer_font_family": "FiraCode Nerd Font",
-  "buffer_font_size": 15,
+  "buffer_font_family": "BerklynMono",
+  "buffer_font_size": 15.0,
   "buffer_font_features": {
-    "zero": true,
+    // "zero": true,
   },
 
   // >>>> TERMINAL <<<<
   "terminal": {
     "minimum_contrast": 0.0,
     "cursor_shape": "block",
-    "font_family": "CP437 12x24",
-    "font_size": 16,
-    "font_weight": 700,
+    "font_family": "DotMatrix Mono SemiExpanded",
+    "font_size": 15,
     "font_fallbacks": ["Symbols Nerd Font"],
   },
 }
