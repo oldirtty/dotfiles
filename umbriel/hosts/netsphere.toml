@@ -2,20 +2,20 @@
 
 [general]
 autostart = [
-    "noctalia",
-    "easyeffects --hide-window",
-    "spotifast",
+  "noctalia",
+  "easyeffects --hide-window",
+  "spotifast",
 ]
 
 [input.keyboard]
-layout  = "us"
-variant = "altgr-intl"   # XKB variant
-options = "compose:menu" # XKB options, comma-separated
+layout = "us"
+variant = "altgr-intl"  # XKB variant
+options = "compose:menu"  # XKB options, comma-separated
 
 [output."LG Electronics LG ULTRAGEAR 511AZGFGA247"]
 focus_at_startup = true
 mode = "2560x1440@165"
-position = [0, 335]
+position = [0, 135]
 scale = 1.0
 vrr = "fullscreen"
 hdr = "fullscreen"

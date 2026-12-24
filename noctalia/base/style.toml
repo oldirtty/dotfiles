@@ -19,7 +19,6 @@ offset_x = 64
 offset_y = 4
 
 [shell]
-app_icon_color = "on_surface"
 corner_radius_scale = 0.0
 button_borders = false
 card_borders = false
@@ -63,36 +62,47 @@ show_on_workspace_switch = false
 shadow = false
 margin_ends = 0
 panel_overlap = 0
-padding = 12
-thickness = 28
+padding = 0
+thickness = 24
 radius = 0
-widget_spacing = 12
+widget_spacing = 16
 capsule_radius = 0
-capsule_thickness = 0.75
+capsule_thickness = 1.0
 start = [
-  "layout",
   "space",
   "dynamic_workspaces",
+  "space",
+  "layout",
 ]
-center = [
-  "clock",
-]
+center = []
 end = [
   "media",
-  "privacy",
-  "extraspace",
   "tray",
-  "core",
-  "volume",
   "battery",
-  "session",
+  "brightness",
+  "privacy",
+  "volume",
+  "bt",
+  "network",
+  "clock",
+  "pad",
 ]
 
 [bar.default.dead_zone.actions]
-right = "none"
+# right = "none"
 
 [widget.battery]
-peek = true
+show_label = true
+show_glyph = false
+custom_label = "bat:"
+
+[widget.brightness]
+show_label = true
+show_glyph = false
+custom_label = "br:"
+
+[widget.brightness.actions]
+right = "brightness-set 0.02"
 
 [widget.clock]
 format = "{:%a %-e %R}"
@@ -107,6 +117,11 @@ scroll_repeat = "steps"
 [widget.media.actions]
 scroll_down = "media volume-down 5"
 scroll_up = "media volume-up 5"
+
+[widget.network]
+show_label = true
+show_glyph = false
+custom_label = "net:"
 
 [widget.privacy]
 active_color = "on_primary"
@@ -124,7 +139,9 @@ peek = true
 colorize_icons = true
 
 [widget.volume]
-peek = true
+show_label = true
+show_glyph = false
+custom_label = "vol:"
 
 # Separators
 [widget.sep]
@@ -144,12 +161,12 @@ capsule_padding = 0
 font_scale = 0.1
 scale = 0.1
 
-[widget.extraspace]
-length = 36
-type = "spacer"
-
 [widget.space]
 length = 8
+type = "spacer"
+
+[widget.pad]
+length = 12
 type = "spacer"
 
 [widget.empty]
@@ -173,13 +190,19 @@ scroll_up = "media volume-up 5"
 [widget.phone_connect]
 type = "icefish/phone-connect:bar"
 
-[widget.layout]
-type = "noctalia/umbriel-companion:bar"
-scroll_cycles_layout = false
-
 # Personal plugins
-[widget.core]
-type = "oldirtty/core:widget"
+[widget.layout]
+type = "oldirtty/minimal:layout"
+icon_color = "outline_variant"
+custom_label = "[]="
+
+[widget.bt]
+type = "oldirtty/minimal:bluetooth"
+custom_label = "bt:"
+
+[widget.net]
+type = "oldirtty/minimal:net"
+custom_label = "net:"
 
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
