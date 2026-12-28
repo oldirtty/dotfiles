@@ -1,6 +1,6 @@
 "$schema" = "https://starship.rs/config-schema.json"
 
-add_newline = true
+add_newline = false
 format = """\
 $username$hostname\
 $directory\
@@ -31,7 +31,7 @@ substitutions = [{ from = ".dotfiles", to = "dotfiles" }]
 [git_branch]
 symbol = ""
 style = "bold purple"
-format = "[\\($symbol$branch(:$remote_branch)\\)]($style)"
+format = " [\\($symbol$branch(:$remote_branch)\\)]($style)"
 
 [git_status]
 style = "cyan"

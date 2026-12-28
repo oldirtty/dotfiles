@@ -11,7 +11,6 @@ alias open='xdg-open'
 # Override confirmation prompt
 alias cp='cp -i'
 alias mv='mv -i'
-alias rm='rm -i'
 alias ln='ln -i'
 
 alias e='gram'
