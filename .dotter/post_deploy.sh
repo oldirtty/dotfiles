@@ -16,4 +16,5 @@ run_once() {
 # home setup
 run_once "$HOME/.dotfiles/scripts/install-icons.sh"
 run_once "$HOME/.dotfiles/scripts/install-cursor.sh"
+run_once "$HOME/.dotfiles/scripts/install-gtk-settings.sh"
 run_once "$HOME/.dotfiles/scripts/install-mpv-shaders.sh"
