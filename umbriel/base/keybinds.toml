@@ -77,6 +77,7 @@
 #### Resize ####
 "Mod+M" = "window-toggle-maximize"
 "Mod+Shift+M" = "window-toggle-maximize-to-edges"
+"Mod+Ctrl+M" = "window-toggle-windowed-fullscreen"
 "Mod+F11" = "window-toggle-fullscreen"
 "Mod+Equal" = "window-cycle-primary-extent"
 "Mod+Minus" = "window-cycle-primary-extent-back"

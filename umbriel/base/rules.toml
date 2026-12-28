@@ -27,8 +27,13 @@ blur_popups = true
 blur_ignore_alpha = 0.5
 
 [[window_rule]]
+match.is_focused = true
+border_width = 3
+outer_border_width = 0
+
+[[window_rule]]
 match.is_floating = true
-shadow = true
+outer_border_width = 1
 
 [[window_rule]]
 match.content_type = "game"
@@ -53,11 +58,12 @@ opacity = 1.0
 # Default window size when floating
 [[window_rule]]
 match.app_id = [
-  "^zen$",
-  "^(s|S)potifast$",
-  "^helium$",
-  "qBittorrent$",
   "Gram$",
+  "^zen$",
+  "^helium$",
+  "^nwg-look$",
+  "qBittorrent$",
+  "^(s|S)potifast$",
 ]
 match.is_dialog = false
 default_floating_size = { width = 0.75, height = 0.75 }
@@ -190,7 +196,3 @@ outer_border_width = 3
 match.is_scratchpad = true
 match.is_focused = false
 opacity = 0.4
-
-################################
-######### LAYER RULES ##########
-################################
