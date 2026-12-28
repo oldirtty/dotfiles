@@ -7,14 +7,16 @@ sidebar_section = "none"
 show_session_button = true
 
 [notification]
-border_width = 2.0
+border_width = 1.0
+border_color = "outline_variant"
 offset_x = 4
 offset_y = 4
 
 [osd]
 orientation = "vertical"
 position_vertical = "center_right"
-border_width = 2.0
+border_width = 1.0
+border_color = "outline_variant"
 offset_x = 64
 offset_y = 4
 
@@ -28,7 +30,8 @@ popup_shadows = false
 show_close_buttons = false
 
 [shell.panel]
-border_width = 2.0
+border_width = 1.0
+border_color = "outline_variant"
 shadow = false
 floating_offset = 4
 transparency_mode = "solid"
@@ -44,7 +47,7 @@ shadow = false
 show_dots = true
 radius = 0
 icon_size = 42
-margin_edge = 4
+margin_edge = 12
 item_spacing = 0
 active_scale = 1
 inactive_scale = 1
@@ -52,41 +55,31 @@ inactive_opacity = 1
 main_axis_padding = 12
 cross_axis_padding = 2
 background_opacity = 1.0
+border_width = 1.0
+border = "outline_variant"
 
 # >>>> BAR <<<<#
 
 [bar.default]
+color = "on_surface"
 auto_hide = false
 reserve_space = true
 show_on_workspace_switch = false
 shadow = false
 margin_ends = 0
+margin_edge = 0
 panel_overlap = 0
-padding = 0
+padding = 6
 thickness = 24
 radius = 0
 widget_spacing = 16
 capsule_radius = 0
-capsule_thickness = 1.0
-start = [
-  "space",
-  "dynamic_workspaces",
-  "space",
-  "layout",
-]
+capsule_thickness = 0.8
+start = ["control-center", "space_md", "dynamic_workspaces"]
 center = []
-end = [
-  "media",
-  "tray",
-  "battery",
-  "brightness",
-  "privacy",
-  "volume",
-  "bt",
-  "network",
-  "clock",
-  "pad",
-]
+end = ["media", "battery", "brightness", "privacy", "volume", "bt", "network", "space_md", "tray", "space_md", "clock"]
+border = "primary"
+border_width = 0.0
 
 [bar.default.dead_zone.actions]
 # right = "none"
@@ -104,11 +97,19 @@ custom_label = "br:"
 [widget.brightness.actions]
 right = "brightness-set 0.02"
 
+[widget.control-center]
+colorize = true
+icon_color = "on_surface"
+
+[widget.control-center.actions]
+right = "settings-open"
+
 [widget.clock]
 format = "{:%a %-e %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
 
 [widget.media]
+custom_label = "󰎇"
 hide_when_no_media = true
 min_length = 0
 title_scroll = "while_playing"
@@ -126,17 +127,14 @@ custom_label = "net:"
 [widget.privacy]
 active_color = "on_primary"
 capsule = true
-capsule_fill = "primary"
+capsule_fill = "surface"
 hide_inactive = true
 
 [widget.tray]
-drawer = false
 detached_panel = true
+drawer = true
+glyph = "caret-down"
 match_adjacent_spacing = true
-glyph = "chevron-left"
-glyph_position = "after"
-peek = true
-colorize_icons = true
 
 [widget.volume]
 show_label = true
@@ -161,15 +159,19 @@ capsule_padding = 0
 font_scale = 0.1
 scale = 0.1
 
-[widget.space]
+[widget.space_md]
 length = 8
 type = "spacer"
 
-[widget.pad]
+[widget.space_sm]
+length = 3
+type = "spacer"
+
+[widget.space_lg]
 length = 12
 type = "spacer"
 
-[widget.empty]
+[widget.space_null]
 length = 0
 type = "spacer"
 
@@ -178,7 +180,7 @@ type = "spacer"
 type = "noctalia/lyrics:bar"
 show_glyph = false
 auto_size = true
-active_color = "on_surface"
+active_color = "surface"
 color = "outline_variant"
 scroll_repeat = "steps"
 
@@ -193,7 +195,6 @@ type = "icefish/phone-connect:bar"
 # Personal plugins
 [widget.layout]
 type = "oldirtty/minimal:layout"
-icon_color = "outline_variant"
 custom_label = "[]="
 
 [widget.bt]
@@ -207,14 +208,16 @@ custom_label = "net:"
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
 custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
-# custom_labels = [ "Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" ]
+# custom_labels = ["Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
 # custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
-font_mode = "Default"
+focused_background = "primary"
+focused_foreground = "surface"
+occupied_foreground = "on_surface"
 empty_foreground = "surface_container_highest"
-active_padding = 6
-inactive_padding = 6
-gap = 4
-block_height = 0.75
+active_padding = 8
+inactive_padding = 8
+gap = 0
+block_height = 0.8
 background_opacity = 1.0
 hide_first = true
 min_workspaces = 9

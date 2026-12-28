@@ -2,8 +2,8 @@
 config-file = ?"themes/Noctalia.conf"
 
 #### Font configuration ####
-font-family = Cibo 8x16
-font-size = 12
+font-family = Cibo 10x20
+font-size = 15
 font-thicken = false
 
 #### Window Configuration ####

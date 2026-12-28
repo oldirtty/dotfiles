@@ -47,3 +47,6 @@
 
 #### Window Switcher ####
 "Alt+Tab" = "spawn noctalia msg window-switcher"
+
+#### Plugins ####
+"Mod+Shift+W" = "spawn noctalia msg panel-toggle ashur-d/wallpaper-widget:hub"
