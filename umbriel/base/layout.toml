@@ -25,7 +25,7 @@ saturation = 1.1  # 0.0-2.0
 [appearance.title_bar]
 mode = "off"
 height = 30
-font = "EdloMono Nerd Bold 12"
+font = "Cibo 8x16 Bold 11"
 button_position = "right"
 button_size = -1
 # buttons = ["close"]
@@ -37,7 +37,7 @@ title_align = "left"
 
 [appearance.tab_bar]
 attach = "framed"
-font = "EdloMono Nerd Bold 12"
+font = "Cibo 8x16 Bold 11"
 position = "top"
 height = 24
 padding = 8
@@ -58,7 +58,7 @@ shadow = "#00000066"
 workspace_background = "#00000000"
 
 [layout]
-mode = "stacking"  # scrolling | dwindle | master | stacking
+mode = "master"  # scrolling | dwindle | master | stacking
 gap = 8
 extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 

@@ -13,13 +13,11 @@
 
 #### General ####
 "Mod+Tab" = "overview-toggle spread"
+"Mod+Shift+Tab" = "overview-toggle"
 "Mod+Slash" = "cheatsheet-toggle"
 "Mod+Alt+Q" = "session-quit"
 "Escape" = "submap reset"
 # TODO: "Mod+E" = expand to edges
-
-#### Scratchpad ####
-"Mod+Shift+Tab" = "scratchpad-focus-next"
 
 #### Zoom ####
 "Mod+Ctrl+WheelUp" = "zoom-in"
