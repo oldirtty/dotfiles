@@ -47,7 +47,7 @@ shadow = false
 show_dots = true
 radius = 0
 icon_size = 42
-margin_edge = 12
+margin_edge = 4
 item_spacing = 0
 active_scale = 1
 inactive_scale = 1
@@ -61,28 +61,40 @@ border = "outline_variant"
 # >>>> BAR <<<<#
 
 [bar.default]
-color = "on_surface"
+font_family = "Cibo 8x16"
+font_scale = 1.1
 auto_hide = false
 reserve_space = true
 show_on_workspace_switch = false
 shadow = false
-margin_ends = 0
-margin_edge = 0
+margin_ends = 10
+margin_edge = 8
 panel_overlap = 0
-padding = 6
-thickness = 24
+padding = 0
+thickness = 30
 radius = 0
 widget_spacing = 16
-capsule_radius = 0
-capsule_thickness = 0.8
-start = ["control-center", "space_md", "dynamic_workspaces", "layout"]
+start = ["space_md", "control-center", "space_md", "dynamic_workspaces", "space_null", "group:g1"]
 center = []
-end = ["media", "battery", "brightness", "privacy", "volume", "bt", "network", "space_md", "tray", "space_md", "clock"]
-border = "primary"
-border_width = 0.0
+end = ["media", "battery", "brightness", "privacy", "volume", "bt", "network", "space_md", "tray", "space_md", "clock", "space_md"]
+
+border_width = 1.0
+border = "outline_variant"
+
+capsule_radius = 0
+capsule_thickness = 1.0
+
+[[bar.default.capsule_group]]
+enabled = true
+id = "g1"
+fill = "primary"
+members = ["layout", "fill"]
 
 [bar.default.dead_zone.actions]
 # right = "none"
+
+[bar.default.monitor.DP-1]
+margin_ends = "25%"
 
 [widget.battery]
 show_label = true
@@ -105,7 +117,7 @@ icon_color = "on_surface"
 right = "settings-open"
 
 [widget.clock]
-format = "{:%a %-e %R}"
+format = "{:%R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
 
 [widget.media]
@@ -114,6 +126,10 @@ hide_when_no_media = true
 min_length = 0
 title_scroll = "while_playing"
 scroll_repeat = "steps"
+capsule = true
+capsule_fill = "primary"
+capsule_foreground = "surface"
+capsule_padding = 16
 
 [widget.media.actions]
 scroll_down = "media volume-down 5"
@@ -127,7 +143,7 @@ custom_label = "net:"
 [widget.privacy]
 active_color = "on_primary"
 capsule = true
-capsule_fill = "surface"
+capsule_fill = "primary"
 hide_inactive = true
 
 [widget.tray]
@@ -159,12 +175,12 @@ capsule_padding = 0
 font_scale = 0.1
 scale = 0.1
 
-[widget.space_md]
-length = 8
+[widget.space_sm]
+length = 4
 type = "spacer"
 
-[widget.space_sm]
-length = 3
+[widget.space_md]
+length = 8
 type = "spacer"
 
 [widget.space_lg]
@@ -175,14 +191,15 @@ type = "spacer"
 length = 0
 type = "spacer"
 
-# Official plugins
-[widget.lyrics]
-type = "noctalia/lyrics:bar"
-show_glyph = false
-auto_size = true
-active_color = "surface"
-color = "outline_variant"
-scroll_repeat = "steps"
+[widget.fill]
+capsule = true
+icon_color = "primary"
+capsule_padding = 48
+custom_label = "|"
+expand = true
+length = 400
+scale = 2.5
+type = "spacer"
 
 [widget.lyrics.actions]
 scroll_down = "media volume-down 5"
@@ -196,6 +213,7 @@ type = "icefish/phone-connect:bar"
 [widget.layout]
 type = "oldirtty/minimal:layout"
 custom_label = "[]="
+color = "surface"
 
 [widget.bt]
 type = "oldirtty/minimal:bluetooth"
@@ -217,7 +235,7 @@ empty_foreground = "surface_container_highest"
 active_padding = 8
 inactive_padding = 8
 gap = 0
-block_height = 0.8
+block_height = 0.75
 background_opacity = 1.0
 hide_first = true
 min_workspaces = 9

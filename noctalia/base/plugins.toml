@@ -9,21 +9,6 @@ enabled = [
   "oldirtty/core",
 ]
 
-[[plugins.source]]
-kind = "git"
-location = "https://github.com/noctalia-dev/official-plugins"
-name = "official"
-
-[[plugins.source]]
-kind = "git"
-location = "https://github.com/noctalia-dev/community-plugins"
-name = "community"
-
-[[plugins.source]]
-kind = "path"
-location = "~/Development/noctalia-plugins"
-name = "oldirtty"
-
 [plugin_settings."icefish/phone-connect"]
 battery_display = "percent"
 details_placement = "floating"
