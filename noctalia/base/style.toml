@@ -76,19 +76,30 @@ radius = 0
 widget_spacing = 16
 start = ["space_md", "control-center", "space_md", "dynamic_workspaces", "space_null", "group:g1"]
 center = []
-end = ["media", "battery", "brightness", "privacy", "volume", "bt", "network", "space_md", "tray", "space_md", "clock", "space_md"]
+end = ["group:g2", "battery", "brightness", "volume", "bt", "network", "space_md", "tray", "space_md", "clock", "space_md"]
 
 border_width = 1.0
 border = "outline_variant"
 
 capsule_radius = 0
 capsule_thickness = 1.0
+color = "on_surface"
 
 [[bar.default.capsule_group]]
 enabled = true
 id = "g1"
-fill = "primary"
+# fill = "primary"
+# foreground = "on_primary"
+opacity = 0
 members = ["layout", "fill"]
+
+[[bar.default.capsule_group]]
+enabled = true
+id = "g2"
+# fill = "primary"
+# foreground = "on_primary"
+opacity = 0
+members = ["media", "space_md"]
 
 [bar.default.dead_zone.actions]
 # right = "none"
@@ -121,15 +132,14 @@ format = "{:%R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
 
 [widget.media]
-custom_label = "󰎇"
+custom_label = "󰎇 "
 hide_when_no_media = true
 min_length = 0
 title_scroll = "while_playing"
 scroll_repeat = "steps"
-capsule = true
-capsule_fill = "primary"
-capsule_foreground = "surface"
-capsule_padding = 16
+# capsule = true
+# capsule_fill = "primary"
+# color = "surface"
 
 [widget.media.actions]
 scroll_down = "media volume-down 5"
@@ -193,17 +203,12 @@ type = "spacer"
 
 [widget.fill]
 capsule = true
-icon_color = "primary"
 capsule_padding = 48
-custom_label = "|"
+custom_label = "⠀"
 expand = true
 length = 400
 scale = 2.5
 type = "spacer"
-
-[widget.lyrics.actions]
-scroll_down = "media volume-down 5"
-scroll_up = "media volume-up 5"
 
 # Community Plugins
 [widget.phone_connect]
@@ -213,7 +218,7 @@ type = "icefish/phone-connect:bar"
 [widget.layout]
 type = "oldirtty/minimal:layout"
 custom_label = "[]="
-color = "surface"
+# color = "surface"
 
 [widget.bt]
 type = "oldirtty/minimal:bluetooth"
