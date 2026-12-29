@@ -14,8 +14,8 @@
     "surface_container":  "#3c3836",
     "on_surface_variant": "#a89984",
     "outline_variant":    "#76706c",
-    "hover":              "#83a598",
-    "on_hover":           "#282828",
+    "hover":              "#76706c",
+    "on_hover":           "#ebdbb2",
     "terminal": {
       "normal": {
         "black":   "#3c3836",
@@ -59,8 +59,8 @@
     "surface_container":  "#EBDBB2",
     "on_surface_variant": "#7C6F64",
     "outline_variant":    "#A89984",
-    "hover":              "#7daea3",
-    "on_hover":           "#282828",
+    "hover":              "#A89984",
+    "on_hover":           "#3C3836",
     "terminal": {
       "normal": {
         "black":   "#EBDBB2",
