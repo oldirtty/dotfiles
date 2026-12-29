@@ -28,5 +28,5 @@ export FZF_DEFAULT_OPTS="--color=hl:137,hl+:137,pointer:137"
 
 # Window title
 precmd() {
-  print -Pn "\e]2;%n@%m:%~\a"
+  print -Pn "\e]2;$TERM_PROGRAM:%~\a"
 }
