@@ -26,7 +26,7 @@ saturation = 1.1  # 0.0-2.0
 mode = "off"
 height = 28
 title_align = "left"
-font = "EdloMono Nerd Bold 10.5"
+font = "Go Sans Bold 10.5"
 
 # buttons = ["close"]
 buttons = ["minimize", "close"]
@@ -43,7 +43,7 @@ button_glyph_stroke = -1
 
 [appearance.tab_bar]
 attach = "framed"
-font = "EdloMono Nerd Bold 11"
+font = "Go Sans Bold 11"
 position = "top"
 height = 24
 padding = 8

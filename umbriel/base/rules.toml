@@ -21,7 +21,10 @@ blur_ignore_alpha = 0.5
 # dim_behind = 0.6
 
 [[layer_rule]]
-match.namespace = "submap-bar:bar$"
+match.namespace = [
+  "^noctalia-notification$",
+  "submap-bar:bar$"
+]
 block_capture = true
 
 #### All Windows ####
@@ -142,7 +145,7 @@ default_floating_size_px = { width = 1080, height = 720 }
 
 # Terminal emulators
 [[window_rule]]
-match.app_id = "(ghostty$|^kitty$|^foot$|^rio$|monstar$)"
+match.app_id = "(ghostty$|^kitty$|^foot$|^rio$|monstar$|zinc$)"
 default_floating_size_px = { width = 800, height = 480 }
 
 ################################
@@ -161,7 +164,7 @@ default_scrolling_extent = 0.75
 # Terminal emulators
 [[window_rule]]
 match.is_alone = false
-match.app_id = "(ghostty$|^kitty$|^foot$|^rio$|monstar$)"
+match.app_id = "(ghostty$|^kitty$|^foot$|^rio$|monstar$|zinc$)"
 default_scrolling_extent = 0.25
 
 ################################
