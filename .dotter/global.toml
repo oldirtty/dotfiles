@@ -5,11 +5,12 @@ default_target_type = "symbolic"
 
 #### Meta-package Base ####
 [base]
-depends = ["bin", "git", "zsh", "atuin", "fastfetch", "fonts", "ghostty", "helix", "luciole", "monstar", "mpv", "noctalia", "starship", "tmux", "umbriel", "zathura", "gram", "zen"]
+depends = ["bin", "git", "zsh", "atuin", "fastfetch", "ghostty", "helix", "luciole", "monstar", "mpv", "noctalia", "starship", "tmux", "umbriel", "zathura", "gram", "zen"]
 
 #### Common Packages ####
 [bin.files]
 "scripts/bak" = "~/.local/bin/bak"
+"scripts/apply-gruvbox-noctalia.sh" = "~/.bin/apply-gruvbox-noctalia.sh"
 "scripts/reload-noctalia.sh" = "~/.bin/reload-noctalia.sh"
 "scripts/reload-portals.sh" = "~/.bin/reload-portals.sh"
 
@@ -21,9 +22,6 @@ depends = ["bin", "git", "zsh", "atuin", "fastfetch", "fonts", "ghostty", "helix
 
 [fastfetch.files]
 "fastfetch.jsonc" = "~/.config/fastfetch/config.jsonc"
-
-[fonts.files]
-"fonts/config" = "~/.config/fontconfig/conf.d"
 
 [ghostty.files]
 "ghostty" = "~/.config/ghostty/config.ghostty"
