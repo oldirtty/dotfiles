@@ -3,6 +3,7 @@
 [general]
 autostart = [
   "noctalia",
+  "foot --server",
   "easyeffects --hide-window",
   "spotifast",
 ]

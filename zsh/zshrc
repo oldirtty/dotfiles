@@ -10,3 +10,5 @@ source "$ZDOTDIR/plugins.zsh"
 [[ -f "$ZDOTDIR/local.zsh" ]] && source "$ZDOTDIR/local.zsh"
 
 eval "$(zoxide init zsh)"
+
+[[ -f ~/.cache/terminal-sequences ]] && cat ~/.cache/terminal-sequences

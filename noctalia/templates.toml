@@ -1,18 +1,13 @@
 # templates.toml
 
-[theme.templates.user.ghostty]
-input_path = "templates/ghostty"
-output_path = "$XDG_CONFIG_HOME/ghostty/themes/Noctalia.conf"
-post_hook = "pkill -USR2 ghostty"
+[theme.templates.user.terminal-sequences]
+input_path  = "templates/terminal-sequences"
+output_path = "$XDG_CACHE_HOME/terminal-sequences"
+post_hook   = "tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences"
 
 [theme.templates.user.luciole]
 input_path = "templates/luciole.toml"
 output_path = "$XDG_CONFIG_HOME/luciole/colors.toml"
-
-[theme.templates.user.monstar]
-input_path = "templates/monstar"
-output_path = "$XDG_CONFIG_HOME/monstar/themes/Noctalia.conf"
-post_hook = "pkill -USR1 -x monstar"
 
 [theme.templates.user.mpv]
 input_path = "templates/mpv.conf"
