@@ -7,21 +7,27 @@ sidebar_section = "none"
 show_session_button = true
 
 [notification]
-border_width = 1.0
-border_color = "outline_variant"
+border_width = 2.0
+opacity = 1.0
+border_color = "surface_container"
 offset_x = 4
 offset_y = 4
 
 [osd]
 orientation = "vertical"
 position_vertical = "center_right"
-border_width = 1.0
-border_color = "outline_variant"
+opacity = 1.0
+border_width = 2.0
+border_color = "surface_container"
 offset_x = 64
 offset_y = 4
 
+# [accessibility]
+# font_scale = 1.0899312
+
 [shell]
-corner_radius_scale = 0.0
+app_icon_color = "on_surface"
+corner_radius_scale = 0.25
 button_borders = false
 card_borders = false
 input_borders = true
@@ -30,8 +36,8 @@ popup_shadows = false
 show_close_buttons = false
 
 [shell.panel]
-border_width = 1.0
-border_color = "outline_variant"
+border_width = 2.0
+border_color = "surface_container"
 shadow = false
 floating_offset = 4
 transparency_mode = "solid"
@@ -47,125 +53,83 @@ shadow = false
 show_dots = true
 radius = 0
 icon_size = 42
-margin_edge = 4
-item_spacing = 0
+margin_edge = 12
+item_spacing = 2
 active_scale = 1
 inactive_scale = 1
 inactive_opacity = 1
 main_axis_padding = 12
-cross_axis_padding = 2
+cross_axis_padding = 6
 background_opacity = 1.0
-border_width = 1.0
-border = "outline_variant"
+border_width = 2.0
+border = "surface_container"
 
 # >>>> BAR <<<<#
-
 [bar.default]
-font_family = "Cibo 8x16"
-font_scale = 1.1
-auto_hide = false
-reserve_space = true
-show_on_workspace_switch = false
+show_on_workws_switch = false
 shadow = false
-margin_ends = 10
-margin_edge = 8
+margin_ends = 0
 panel_overlap = 0
-padding = 0
-thickness = 30
+padding = 16
+thickness = 28
 radius = 0
-widget_spacing = 16
-start = ["space_md", "control-center", "space_md", "dynamic_workspaces", "space_null", "group:g1"]
-center = []
-end = ["group:g2", "battery", "brightness", "volume", "bt", "network", "space_md", "tray", "space_md", "clock", "space_md"]
-
-border_width = 1.0
-border = "outline_variant"
-
-capsule_radius = 0
-capsule_thickness = 1.0
-color = "on_surface"
-
-[[bar.default.capsule_group]]
-enabled = true
-id = "g1"
-# fill = "primary"
-# foreground = "on_primary"
-opacity = 0
-members = ["layout", "fill"]
-
-[[bar.default.capsule_group]]
-enabled = true
-id = "g2"
-# fill = "primary"
-# foreground = "on_primary"
-opacity = 0
-members = ["media", "space_md"]
+widget_spacing = 10
+capsule_radius = 2
+capsule_thickness = 0.75
+start = [
+  "dynamic_workspaces",
+]
+center = ["clock"]
+end = [
+  "media",
+  "tray",
+  "battery",
+  "privacy",
+  "volume",
+  "core",
+  "session",
+]
+border = "surface_container"
+border_width = 0.0
 
 [bar.default.dead_zone.actions]
 # right = "none"
 
-[bar.default.monitor.DP-1]
-margin_ends = "25%"
-
 [widget.battery]
-show_label = true
-show_glyph = false
-custom_label = "bat:"
-
-[widget.brightness]
-show_label = true
-show_glyph = false
-custom_label = "br:"
-
-[widget.brightness.actions]
-right = "brightness-set 0.02"
-
-[widget.control-center]
-colorize = true
-icon_color = "on_surface"
-
-[widget.control-center.actions]
-right = "settings-open"
+peek = true
 
 [widget.clock]
-format = "{:%R}"
+format = "{:%~A %-e %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
+font_weight = 600
 
 [widget.media]
-custom_label = "󰎇 "
+custom_label = "󰎇"
 hide_when_no_media = true
 min_length = 0
 title_scroll = "while_playing"
 scroll_repeat = "steps"
-# capsule = true
-# capsule_fill = "primary"
-# color = "surface"
 
 [widget.media.actions]
 scroll_down = "media volume-down 5"
 scroll_up = "media volume-up 5"
 
 [widget.network]
-show_label = true
-show_glyph = false
-custom_label = "net:"
+peek = true
 
 [widget.privacy]
 active_color = "on_primary"
 capsule = true
-capsule_fill = "primary"
+capsule_fill = "surface"
 hide_inactive = true
 
 [widget.tray]
 detached_panel = true
 drawer = true
-glyph = "caret-down"
 match_adjacent_spacing = true
 
 [widget.volume]
-show_label = true
-show_glyph = false
-custom_label = "vol:"
+peek = true
 
 # Separators
 [widget.sep]
@@ -185,63 +149,41 @@ capsule_padding = 0
 font_scale = 0.1
 scale = 0.1
 
-[widget.space_sm]
-length = 4
-type = "spacer"
-
-[widget.space_md]
-length = 8
-type = "spacer"
-
-[widget.space_lg]
-length = 12
-type = "spacer"
-
-[widget.space_null]
+[widget.ws_null]
 length = 0
 type = "spacer"
 
-[widget.fill]
-capsule = true
-capsule_padding = 48
-custom_label = "⠀"
-expand = true
-length = 400
-scale = 2.5
+[widget.ws_md]
+length = 8
+type = "spacer"
+
+[widget.ws_sm]
+length = 3
 type = "spacer"
 
 # Community Plugins
 [widget.phone_connect]
 type = "icefish/phone-connect:bar"
 
+[widget.core]
+type = "oldirtty/core:widget"
+colorize_custom_image = true
+
+[widget.core.actions]
+right = "settings-open"
+
 # Personal plugins
-[widget.layout]
-type = "oldirtty/minimal:layout"
-custom_label = "[]="
-# color = "surface"
-
-[widget.bt]
-type = "oldirtty/minimal:bluetooth"
-custom_label = "bt:"
-
-[widget.net]
-type = "oldirtty/minimal:net"
-custom_label = "net:"
-
 [widget.dynamic_workspaces]
 type = "oldirtty/dynamic-workspaces:workspaces"
 custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
 # custom_labels = ["Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
 # custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
-focused_background = "primary"
-focused_foreground = "surface"
-occupied_foreground = "on_surface"
 empty_foreground = "surface_container_highest"
-active_padding = 8
-inactive_padding = 8
-gap = 0
+active_padding = 7
+inactive_padding = 7
+gap = 4
 block_height = 0.75
-background_opacity = 1.0
+radius = 2
 hide_first = true
 min_workspaces = 9
 

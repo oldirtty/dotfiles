@@ -3,8 +3,8 @@
 [appearance]
 prefer_no_csd = true
 border_width = 2  # 0-100
-outer_border_width = 1  # 0-100
-corner_radius = 0
+outer_border_width = 2  # 0-100
+corner_radius = 4
 
 [appearance.shadow]
 enabled = false
@@ -24,20 +24,26 @@ saturation = 1.1  # 0.0-2.0
 
 [appearance.title_bar]
 mode = "off"
-height = 30
-font = "Cibo 8x16 Bold 11"
-button_position = "right"
-button_size = -1
+height = 28
+title_align = "left"
+font = "EdloMono Nerd Bold 10.5"
+
 # buttons = ["close"]
 buttons = ["minimize", "close"]
 button_background = false
-button_corner_radius = 1
-button_glyph = "hover"
-title_align = "left"
+button_position = "right" # left | right
+button_size = -1
+button_gap = 12
+button_padding = 8
+button_corner_radius = 80
+
+button_glyph = "always" # always | hover | never
+button_glyph_size = -1
+button_glyph_stroke = -1
 
 [appearance.tab_bar]
 attach = "framed"
-font = "Cibo 8x16 Bold 11"
+font = "EdloMono Nerd Bold 11"
 position = "top"
 height = 24
 padding = 8
@@ -59,14 +65,14 @@ workspace_background = "#00000000"
 
 [layout]
 mode = "master"  # scrolling | dwindle | master | stacking
-gap = 10
+gap = 8
 extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
 
 [layout.struts]
-left = 0
-right = 0
-top = 0
-bottom = 0
+left = 4
+right = 4
+top = 4
+bottom = 4
 
 [layout.master]
 position = "left"

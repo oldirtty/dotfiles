@@ -31,15 +31,6 @@ blur_popups = true
 blur_ignore_alpha = 0.5
 
 [[window_rule]]
-match.is_focused = true
-border_width = 3
-outer_border_width = 0
-
-[[window_rule]]
-match.is_floating = true
-outer_border_width = 1
-
-[[window_rule]]
 match.content_type = "game"
 vrr = "always"
 
@@ -83,6 +74,7 @@ match.app_id = [
   "xdg-desktop-portal$",
   "com.saivert.pwvucontrol$",
   "dev.noctalia.Noctalia",
+  "^nwg-look$",
 ]
 default_floating = true
 default_floating_size = { width = 0.25, height = 0.3 }
@@ -182,11 +174,6 @@ title_bar = "on"
 [[window_rule]]
 match.is_dialog = true
 title_bar_buttons = ["close"]
-
-# [[window_rule]]
-# match.layout = "stacking"
-# match.is_focused = false
-# border_width = 0
 
 ################################
 ########## SCRATCHPAD ##########
