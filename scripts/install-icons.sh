@@ -3,36 +3,40 @@
 set -euo pipefail
 
 ICON_DIR="$HOME/.local/share/icons"
-REPO_DIR="$ICON_DIR/Colloid-icon-theme"
-REPO_URL="https://github.com/vinceliuice/Colloid-icon-theme.git"
+REPO_DIR="$ICON_DIR/gruvbox-plus-icon-pack"
+REPO_URL="https://github.com/SylEleuth/gruvbox-plus-icon-pack.git"
+THEME_NAME="Gruvbox-Plus-Dark"
+SRC_DIR="$REPO_DIR/$THEME_NAME"
+DEST_DIR="$ICON_DIR/$THEME_NAME"
 
 mkdir -p "$ICON_DIR"
 
 if [ ! -d "$REPO_DIR/.git" ]; then
-  echo "Cloning Colloid-icon-theme into $REPO_DIR..."
+  echo "Cloning gruvbox-plus-icon-pack into $REPO_DIR..."
   git clone --depth 1 "$REPO_URL" "$REPO_DIR"
-else
-  echo "Updating existing Colloid-icon-theme repository..."
-  git -C "$REPO_DIR" pull --ff-only
 fi
 
-cd "$REPO_DIR"
-mkdir -p links/apps/scalable
+if [ ! -d "$SRC_DIR" ]; then
+  echo "Missing theme directory: $SRC_DIR" >&2
+  exit 1
+fi
 
-# App links: aliases live in links/apps/scalable/ and resolve to targets in src/apps/scalable/
+echo "Installing $THEME_NAME to $DEST_DIR..."
+rm -rf "$DEST_DIR"
+cp -a "$SRC_DIR" "$DEST_DIR"
+
+# App links: aliases live alongside targets in apps/scalable/
 applink() {
-  [ -e "src/apps/scalable/$2.svg" ] || { echo "missing target: src/apps/scalable/$2.svg" >&2; exit 1; }
-  ln -sfnv "$2.svg" "links/apps/scalable/$1.svg"
+  local apps_dir="$DEST_DIR/apps/scalable"
+  [ -e "$apps_dir/$2.svg" ] || { echo "Missing target: $apps_dir/$2.svg" >&2; exit 1; }
+  ln -sfnv "$2.svg" "$apps_dir/$1.svg"
 }
 
 applink rocks.spotifast.Spotifast spotify-client
 applink spotifast spotify-client
-applink Vesktop vesktop
-applink dev.rockorager.monstar terminal
-applink monstar terminal
-applink pcmanfm-qt file-manager
-applink luciole file-manager
-applink dev.noctalia.luciole file-manager
 
-echo "Installing Colloid icon theme to $ICON_DIR..."
-./install.sh -d "$ICON_DIR" "$@"
+if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+  gtk-update-icon-cache -f -t "$DEST_DIR"
+fi
+
+echo "Done: $DEST_DIR"
