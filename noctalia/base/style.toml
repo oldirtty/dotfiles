@@ -4,26 +4,22 @@
 width = 720
 sidebar = "full"
 sidebar_section = "none"
-show_session_button = true
 
 [notification]
-border_width = 2.0
 opacity = 1.0
+border_width = 2.0
 border_color = "surface_container"
 offset_x = 4
 offset_y = 4
 
 [osd]
-orientation = "vertical"
-position_vertical = "center_right"
 opacity = 1.0
 border_width = 2.0
 border_color = "surface_container"
 offset_x = 64
 offset_y = 4
-
-# [accessibility]
-# font_scale = 1.0899312
+orientation = "vertical"
+position_vertical = "center_right"
 
 [shell]
 app_icon_color = "on_surface"
@@ -49,17 +45,21 @@ enabled = true
 position = "bottom"
 auto_hide = true
 reserve_space = false
-shadow = false
+
 show_dots = true
-radius = 0
-icon_size = 42
-margin_edge = 12
-item_spacing = 2
+item_spacing = 4
 active_scale = 1
 inactive_scale = 1
 inactive_opacity = 1
-main_axis_padding = 12
-cross_axis_padding = 6
+main_axis_padding = 10
+cross_axis_padding = 4
+icon_size = 42
+
+margin_edge = 0
+shadow = false
+radius = 12
+radius_bottom_left = 8
+radius_bottom_right = 8
 background_opacity = 1.0
 border_width = 2.0
 border = "surface_container"
@@ -70,24 +70,25 @@ show_on_workws_switch = false
 shadow = false
 margin_ends = 0
 panel_overlap = 0
-padding = 16
+padding = 0
 thickness = 28
 radius = 0
 widget_spacing = 10
-capsule_radius = 2
+capsule_radius = 3
 capsule_thickness = 0.75
 start = [
   "dynamic_workspaces",
 ]
-center = ["clock"]
+center = []
 end = [
   "media",
-  "tray",
-  "battery",
   "privacy",
   "volume",
   "core",
-  "session",
+  "battery",
+  "tray",
+  "clock",
+  "pad",
 ]
 border = "surface_container"
 border_width = 0.0
@@ -101,14 +102,19 @@ peek = true
 [widget.clock]
 format = "{:%~A %-e %R}"
 tooltip_format = "{:%~A, %X%n%-e de %~B}"
-font_weight = 600
+
+[widget.clock.actions]
+right = "panel-toggle control-center"
 
 [widget.media]
-custom_label = "󰎇"
+# custom_label = "󰎇"
 hide_when_no_media = true
 min_length = 0
 title_scroll = "while_playing"
 scroll_repeat = "steps"
+circular_album_art = true
+hide_artist = true
+rotate_album_art = true
 
 [widget.media.actions]
 scroll_down = "media volume-down 5"
@@ -129,7 +135,7 @@ drawer = true
 match_adjacent_spacing = true
 
 [widget.volume]
-peek = true
+show_label = false
 
 # Separators
 [widget.sep]
@@ -146,19 +152,19 @@ color = "#00000000"
 capsule = true
 capsule_fill = "outline_variant"
 capsule_padding = 0
-font_scale = 0.1
-scale = 0.1
+font_scale = 0.7
+scale = 0.0
 
 [widget.ws_null]
 length = 0
 type = "spacer"
 
-[widget.ws_md]
-length = 8
-type = "spacer"
-
 [widget.ws_sm]
 length = 3
+type = "spacer"
+
+[widget.pad]
+length = 10
 type = "spacer"
 
 # Community Plugins
@@ -178,12 +184,12 @@ type = "oldirtty/dynamic-workspaces:workspaces"
 custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
 # custom_labels = ["Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
 # custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
+font_mode = "Default"
 empty_foreground = "surface_container_highest"
 active_padding = 7
 inactive_padding = 7
-gap = 4
-block_height = 0.75
-radius = 2
+gap = 2
+radius = 1
 hide_first = true
 min_workspaces = 9
 

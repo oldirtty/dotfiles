@@ -7,7 +7,7 @@ warning_threshold = 20
 
 [brightness]
 enable_ddcutil = true
-minimum_brightness = 0.02
+minimum_brightness = 0.01
 sync_all_monitors = true
 
 [control_center]
@@ -19,6 +19,9 @@ temperature_night = 2200
 
 [osd]
 follow_focused_output = true
+
+[osd.kinds]
+media = false
 
 [shell]
 date_format = "%A, %-e de %B"
@@ -33,7 +36,7 @@ show_session_button = true
 show_settings_button = false
 category_icons_only = true
 provider_prefix = " "
-width = 680
+width = 640
 
 [shell.launcher.providers.panels]
 prefix = "p"
