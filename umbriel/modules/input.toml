@@ -1,0 +1,32 @@
+# modules/input.toml
+
+[input]
+middle_click_paste = false
+# client_window_drag = false
+
+[input.keyboard]
+layout = "" # XKB layout, empty = system default
+variant = "" # XKB variant
+options = "" # XKB options, comma-separated
+# repeat_rate = 25 # 0-1000 Hz, 0 disables
+# repeat_delay = 600 # 0-10000 ms
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+
+[input.mouse]
+natural_scroll = false
+accel_profile = "flat" # "flat", "adaptive", or a custom curve
+sensitivity = 0.0 # -1.0 to 1.0
+
+[input.cursor]
+theme = "macOS-White" # empty = environment/default Xcursor theme
+size = 24 # 1-512
+hardware_cursor = false
+hide_when_typing = true
+hide_timeout_ms = 0 # 0-3600000, 0 disables hiding
+
+[input.focus]
+follows_mouse = "off"
+follows_mouse_max_scroll = 0.0 # optional, measured in viewport widths

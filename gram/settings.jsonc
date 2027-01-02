@@ -187,15 +187,15 @@
   // >>>> THEMES <<<<
   "theme": {
     "mode": "system",
-    "light": "Noctalia Light",
-    "dark": "Noctalia Dark",
+    "light": "Pollen Light Transparent",
+    "dark": "Pollen Dark Transparent",
   },
 
   // >>>> FONTS <<<<
   "ui_font_family": "Go Sans",
-  "ui_font_size": 13.5,
+  "ui_font_size": 14.5,
   "buffer_font_family": "BerklynMono",
-  "buffer_font_size": 15.0,
+  "buffer_font_size": 15.5,
   "buffer_font_features": {
     // "zero": true,
   },

@@ -1,24 +1,24 @@
-// noctalia-bridge.uc.js
-// Hot-reload for Noctalia colors in Zen Browser, no restart required.
+// theme-bridge.uc.js
+// Hot-reload for pollen colors in Zen Browser, no restart required.
 //
-// Polls the mtime of Noctalia.css directly. When it changes, re-reads the
+// Polls the mtime of pollen.css directly. When it changes, re-reads the
 // file, extracts the variables from the single :root block (the template
 // uses the "default" placeholders, so the file already follows the active
-// Noctalia mode) and applies them two ways:
+// pollen mode) and applies them two ways:
 //
 //   1. userChrome coverage: setProperty on the root of every open chrome
 //      window — reactive because userChrome.css consumes these same
-//      variable names via var(--noctalia-surface) etc.
+//      variable names via var(--pollen-surface) etc.
 //
 //   2. userContent coverage: registers a global agent stylesheet
 //      (nsIStyleSheetService) that redefines the same variables with
 //      !important. userContent.css gets them from a static @import of
-//      Noctalia.css, which only changes on restart; the agent sheet's
+//      pollen.css, which only changes on restart; the agent sheet's
 //      important declarations win over it and can be swapped live.
 //
 // Requires fx-autoconfig installed (injects this file with chrome privileges).
 
-console.log("[noctalia-bridge] script loaded");
+console.log("[theme-bridge] script loaded");
 
 (function () {
   function resolveProfileChromeDir() {
@@ -27,20 +27,20 @@ console.log("[noctalia-bridge] script loaded");
   }
 
   const CHROME_DIR = resolveProfileChromeDir();
-  const CSS_PATH = PathUtils.join(CHROME_DIR, "Noctalia.css");
+  const CSS_PATH = PathUtils.join(CHROME_DIR, "pollen.css");
 
   const POLL_INTERVAL_MS = 200;
   const POST_CHANGE_DELAY_MS = 60;
 
   // Must match the variables defined in template.zen.css.
   const VAR_NAMES = [
-    "noctalia-primary", "noctalia-primary-hover", "noctalia-primary-active",
-    "noctalia-surface", "noctalia-container-low", "noctalia-container",
-    "noctalia-container-high", "noctalia-container-highest",
-    "noctalia-outline", "noctalia-outline-variant",
-    "noctalia-on-surface", "noctalia-on-surface-variant",
-    "noctalia-term-red", "noctalia-term-green", "noctalia-term-yellow",
-    "noctalia-term-blue", "noctalia-term-purple", "noctalia-term-cyan",
+    "pollen-primary", "pollen-primary-hover", "pollen-primary-active",
+    "pollen-surface", "pollen-container-low", "pollen-container",
+    "pollen-container-high", "pollen-container-highest",
+    "pollen-outline", "pollen-outline-variant",
+    "pollen-on-surface", "pollen-on-surface-variant",
+    "pollen-term-red", "pollen-term-green", "pollen-term-yellow",
+    "pollen-term-blue", "pollen-term-purple", "pollen-term-cyan",
   ];
 
   let lastMtime = 0;
@@ -98,7 +98,7 @@ console.log("[noctalia-bridge] script loaded");
           sss.unregisterSheet(contentSheetURI, sss.AGENT_SHEET);
         }
       } catch (e) {
-        console.warn("[noctalia-bridge]", ts(), "failed to unregister previous content sheet:", e);
+        console.warn("[theme-bridge]", ts(), "failed to unregister previous content sheet:", e);
       }
     }
 
@@ -113,14 +113,14 @@ console.log("[noctalia-bridge] script loaded");
       const cssText = await IOUtils.readUTF8(CSS_PATH);
       const vars = parseBlock(cssText);
       if (!vars || vars.size === 0) {
-        console.warn("[noctalia-bridge]", ts(), "no :root block found");
+        console.warn("[theme-bridge]", ts(), "no :root block found");
         return;
       }
       applyToAllChromeWindows(vars);
       applyContentVars(vars);
-      console.log("[noctalia-bridge]", ts(), "palette applied:", vars.get("noctalia-surface"));
+      console.log("[theme-bridge]", ts(), "palette applied:", vars.get("pollen-surface"));
     } catch (e) {
-      console.error("[noctalia-bridge]", ts(), "failed to read/apply Noctalia.css:", e);
+      console.error("[theme-bridge]", ts(), "failed to read/apply pollen.css:", e);
     }
   }
 
@@ -132,13 +132,13 @@ console.log("[noctalia-bridge] script loaded");
         const isFirstRun = lastMtime === 0;
         lastMtime = mtime;
         if (!isFirstRun) {
-          console.log("[noctalia-bridge]", ts(), "change detected, mtime:", mtime);
+          console.log("[theme-bridge]", ts(), "change detected, mtime:", mtime);
           await new Promise((r) => setTimeout(r, POST_CHANGE_DELAY_MS));
         }
         await reload();
       }
     } catch (e) {
-      console.error("[noctalia-bridge]", ts(), "failed to stat Noctalia.css:", e);
+      console.error("[theme-bridge]", ts(), "failed to stat pollen.css:", e);
     }
     pollTimer = setTimeout(poll, POLL_INTERVAL_MS);
   }

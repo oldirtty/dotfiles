@@ -1,0 +1,42 @@
+# layout.toml
+
+[layout]
+mode = "master"  # scrolling | dwindle | master | stacking
+gap = 8
+extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
+
+[layout.struts]
+left = 4
+right = 4
+top = 4
+bottom = 4
+
+[layout.tabs]
+middle_click_closes = true
+new_tab_position = 'after_active'
+
+[layout.master]
+position = "left"
+default_width_fraction = 0.75
+new_on_top = false
+
+[layout.scrolling]
+center_underfull_strip = true
+default_extent_fraction = 0.5
+
+[layout.stacking]
+drop_zones = true
+
+[overview]
+zoom = 0.5
+background_blur = true
+workspace_wallpaper = true
+shortcuts = true
+shortcut_keys = "1234567890"
+
+[overview.switcher]
+current_workspace_only = true
+mru = true
+
+[workspaces]
+empty_above = true

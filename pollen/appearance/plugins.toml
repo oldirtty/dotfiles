@@ -1,0 +1,13 @@
+[plugins]
+enabled = [ "ashur-d/wallpaper-widget", "oldirtty/dynamic-workspaces" ]
+
+[[plugins.source]]
+enabled = true
+kind = "git"
+location = "https://github.com/Ashur-D/wallpaper-widget"
+name = "wallpaper-widget"
+
+[plugin_settings."ashur-d/wallpaper-widget"]
+notify_on_change = false
+show_buttons = false
+show_shortcuts = false

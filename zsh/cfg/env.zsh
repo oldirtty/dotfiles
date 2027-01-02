@@ -14,9 +14,9 @@ export PATH="$HOME/.cargo:$PATH"
 export PATH="/usr/lib64/ccache:$PATH"
 export PATH="/usr/lib/ccache/bin:$PATH"
 
-# Sync terminal palette index 137 with Noctalia accent color
-if [[ -o interactive && -r ~/.cache/noctalia/accent.hex ]]; then
-  _accent=$(<~/.cache/noctalia/accent.hex)
+# Sync terminal palette index 137 with pollen accent color
+if [[ -o interactive && -r ~/.cache/pollen/accent.hex ]]; then
+  _accent=$(<~/.cache/pollen/accent.hex)
   if [[ -n "$TMUX" ]]; then
     printf '\ePtmux;\e\e]4;137;%s\a\e\\' "$_accent"
   else
@@ -28,5 +28,5 @@ export FZF_DEFAULT_OPTS="--color=hl:137,hl+:137,pointer:137"
 
 # Window title
 precmd() {
-  print -Pn "\e]2;$TERM_PROGRAM:%~\a"
+  print -Pn "\e]2;%~\a"
 }

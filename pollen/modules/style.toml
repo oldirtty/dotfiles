@@ -1,36 +1,5 @@
 # >>>> GENERAL <<<<#
 
-[control_center]
-width = 720
-sidebar = "full"
-sidebar_section = "none"
-
-[notification]
-opacity = 1.0
-border_width = 2.0
-border_color = "surface_container"
-offset_x = 4
-offset_y = 4
-
-[osd]
-opacity = 1.0
-border_width = 2.0
-border_color = "surface_container"
-offset_x = 64
-offset_y = 4
-orientation = "vertical"
-position_vertical = "center_right"
-
-[shell]
-app_icon_color = "on_surface"
-corner_radius_scale = 0.25
-button_borders = false
-card_borders = false
-input_borders = true
-popup_borders = true
-popup_shadows = false
-show_close_buttons = false
-
 [shell.panel]
 border_width = 2.0
 border_color = "surface_container"
@@ -123,12 +92,6 @@ scroll_up = "media volume-up 5"
 [widget.network]
 peek = true
 
-[widget.privacy]
-active_color = "on_primary"
-capsule = true
-capsule_fill = "surface"
-hide_inactive = true
-
 [widget.tray]
 detached_panel = true
 drawer = true
@@ -162,21 +125,6 @@ type = "spacer"
 [widget.ws_sm]
 length = 3
 type = "spacer"
-
-[widget.pad]
-length = 10
-type = "spacer"
-
-# Community Plugins
-[widget.phone_connect]
-type = "icefish/phone-connect:bar"
-
-[widget.core]
-type = "oldirtty/core:widget"
-colorize_custom_image = true
-
-[widget.core.actions]
-right = "settings-open"
 
 # Personal plugins
 [widget.dynamic_workspaces]

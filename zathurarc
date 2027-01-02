@@ -1,5 +1,5 @@
 # zathurarc
-include noctaliarc
+include pollenrc
 
 # Font
 set font "EdloMono Nerd 12"

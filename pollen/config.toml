@@ -1,0 +1,11 @@
+[include]
+files = [
+  "templates.toml",
+  "modules/general.toml",
+  "appearance/plugins.toml",
+  "appearance/cc.toml",
+  "appearance/shell.toml",
+  "appearance/bar.toml",
+  "appearance/dock.toml",
+  "modules/local.toml",
+]

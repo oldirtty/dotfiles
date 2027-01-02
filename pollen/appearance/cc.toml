@@ -1,0 +1,21 @@
+[control_center]
+home_right = [
+    "profile",
+    "volume",
+    # "microphone",
+    "brightness",
+    "spacer",
+    "tile:wifi",
+    "tile:bluetooth",
+    "tile:dark_mode",
+    "tile:nightlight",
+    "tile:notification",
+    "tile:caffeine",
+    "tile:recorder",
+    "tile:clipboard",
+    "spacer",
+    "system"
+]
+
+  [control_center.calendar]
+  show_events_card = false

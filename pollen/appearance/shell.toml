@@ -1,0 +1,62 @@
+# appearance/shell.toml
+
+[notification]
+opacity = 0.80
+# border_width = 0.0
+# border_color = "surface_container"
+offset_x = 4
+offset_y = 4
+
+[osd]
+opacity = 0.80
+# border_width = 0.0
+# border_color = "surface_container"
+offset_x = 64
+offset_y = 4
+orientation = "vertical"
+position_vertical = "center_right"
+
+[shell]
+icon_theme = "Cibo"
+app_icon_color = "on_surface"
+button_borders = false
+card_borders = false
+corner_radius_scale = 0.25
+popup_borders = false
+popup_shadows = false
+
+[shell.font]
+family = "Go Sans"
+monospace = "BerklynMono"
+size = 10.5
+
+[shell.launcher]
+layout = "startmenu"
+
+[shell.material]
+background_opacity = 0.8
+# outline = "surface_container"
+# outline_width = 0.0
+
+[shell.panel]
+background_opacity = 0.8
+borders = false
+control_center_placement = "floating"
+control_center_position = "center"
+open_near_click_control_center = true
+open_near_click_session = true
+open_near_click_workspace_layout = true
+session_placement = "floating"
+session_position = "center"
+wallpaper_placement = "floating"
+wallpaper_position = "center"
+workspace_layout_placement = "floating"
+workspace_layout_position = "top_center"
+
+[shell.screen_corners]
+enabled = true
+size = 12
+
+[shell.screen_frame]
+radius = 4
+thickness = 6

@@ -1,5 +1,10 @@
 # templates.toml
 
+[theme.templates.user.cibo]
+input_path = "templates/cibo.palette"
+output_path = "$XDG_CACHE_HOME/pollen/cibo.palette"
+post_hook = "~/.bin/cibo-icon-theme"
+
 [theme.templates.user.terminal-sequences]
 input_path  = "templates/terminal-sequences"
 output_path = "$XDG_CACHE_HOME/terminal-sequences"
@@ -15,26 +20,26 @@ output_path = "$XDG_CONFIG_HOME/mpv/script-opts/modernz.conf"
 
 [theme.templates.user.spotifast]
 input_path = "templates/spotifast.json"
-output_path = "$XDG_CONFIG_HOME/spotifast/themes/Noctalia.json"
+output_path = "$XDG_CONFIG_HOME/spotifast/themes/pollen.json"
 post_hook = "spotifast reload-themes"
 
 [theme.templates.user.tmux]
 input_path = "templates/tmux.conf"
-output_path = "$XDG_CONFIG_HOME/tmux/themes/noctalia.conf"
+output_path = "$XDG_CONFIG_HOME/tmux/themes/pollen.conf"
 post_hook = "tmux source-file ~/.config/tmux/tmux.conf 2>/dev/null || true"
 
 [theme.templates.user.umbriel]
 input_path = "templates/umbriel.toml"
-output_path = "$XDG_CONFIG_HOME/umbriel/noctalia/colors.toml"
+output_path = "$XDG_CONFIG_HOME/umbriel/colors.toml"
 
 [theme.templates.user.zathura]
 input_path = "templates/zathura"
-output_path = "$XDG_CONFIG_HOME/zathura/noctaliarc"
+output_path = "$XDG_CONFIG_HOME/zathura/pollenrc"
 
 [theme.templates.user.gram]
 input_path = "templates/gram.json"
-output_path = "$XDG_CONFIG_HOME/gram/themes/noctalia.json"
+output_path = "$XDG_CONFIG_HOME/gram/themes/pollen.json"
 
 [theme.templates.user.zen]
 input_path = "templates/zen.css"
-output_path = "$XDG_CONFIG_HOME/zen/profile.default/chrome/Noctalia.css"
+output_path = "$XDG_CONFIG_HOME/zen/profile.default/chrome/pollen.css"

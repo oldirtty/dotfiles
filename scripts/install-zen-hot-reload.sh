@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Installs fx-autoconfig + noctalia-bridge.uc.js into Zen Browser.
+# Installs fx-autoconfig + theme-bridge.uc.js into Zen Browser.
 # Auto-detects the profile and the Zen installation — no editing required.
 #
 # Usage:
-#   ./install-zen-noctalia.sh                 # auto-detect everything
-#   ./install-zen-noctalia.sh /path/to/zen    # force the Zen installation directory
+#   ./install-zen-hot-reload.sh                 # auto-detect everything
+#   ./install-zen-hot-reload.sh /path/to/zen    # force the Zen installation directory
 set -euo pipefail
 
 # SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -50,7 +50,7 @@ find_zen_program_dir() {
 ZEN_PROGRAM_DIR="$(find_zen_program_dir "${1:-}")"
 if [[ -z "$ZEN_PROGRAM_DIR" ]]; then
   echo "Could not auto-detect the Zen installation." >&2
-  echo "Run: ./install-zen-noctalia.sh /path/to/zen/folder (the folder containing omni.ja)" >&2
+  echo "Run: ./install-zen-hot-reload.sh /path/to/zen/folder (the folder containing omni.ja)" >&2
   exit 1
 fi
 echo "Zen found at: $ZEN_PROGRAM_DIR"
@@ -132,7 +132,7 @@ else
 fi
 
 # ── 5. Our bridge ────────────────────────────────────────────────────────
-BRIDGE_FILE="noctalia-bridge.uc.js"
+BRIDGE_FILE="theme-bridge.uc.js"
 BRIDGE_SRC="$PROFILE_DIR/chrome/JS/"
 
 # if [[ ! -f "$BRIDGE_SRC" ]]; then

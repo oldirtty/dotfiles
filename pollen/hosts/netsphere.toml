@@ -1,0 +1,5 @@
+[brightness]
+enable_scheduled_brightness = true
+scheduled_day_brightness = 0.5
+scheduled_night_brightness = 0.01
+sync_all_monitors = true

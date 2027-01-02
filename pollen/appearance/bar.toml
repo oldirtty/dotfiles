@@ -1,0 +1,84 @@
+# appearance/bar.toml
+#
+[bar.default.empty_space.actions]
+right = "none"
+[bar.default]
+center = [ "" ]
+end = [
+  "media",
+  "privacy",
+  "volume",
+  # "bluetooth",
+  # "network",
+  "control-center",
+  "battery",
+  "tray",
+  "clock",
+  # "pad",
+]
+layer = "auto"
+margin_ends = "0%"
+padding = 12
+radius = 6
+start = [ "oldirtty/dynamic-workspaces:widget" ]
+thickness = 28
+widget_spacing = 10
+[bar.default.widget_background]
+thickness = 0.8
+
+[widget.control-center.actions]
+right = "settings-open"
+
+[widget.battery]
+show_label = false
+
+[widget.clock]
+format = "%~A %-e  %H:%M"
+
+[widget.media]
+art_size = 17
+hide_artist = true
+min_length = 0
+type = "media"
+
+[widget.privacy]
+active_color = "on_primary"
+capsule = true
+capsule_fill = "surface"
+hide_inactive = true
+
+[widget.tray]
+drawer = true
+
+#################################
+############ Plugins ############
+#################################
+
+#--- Personal Plugins ---
+[widget."oldirtty/dynamic-workspaces:widget"]
+type = "oldirtty/dynamic-workspaces:widget"
+# custom_labels = ["Ø", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+# custom_labels = ["Ø", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
+custom_labels = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"]
+font_mode = "Fixed"
+focused_foreground = "primary"
+focused_background = "#00000000"
+empty_foreground = "surface_container_highest"
+active_padding = 8
+inactive_padding = 8
+font_size = 15
+gap = 2
+radius = 1
+hide_first = true
+min_workspaces = 9
+block_height = 0.8
+
+[widget.dynamic_workspaces.actions]
+right = "exec umbriel msg overview-toggle spread"
+
+#################################
+########## Separators ###########
+#################################
+[widget.pad]
+length = 6
+type = "spacer"

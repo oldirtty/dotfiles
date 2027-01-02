@@ -6,7 +6,7 @@ font-synthetic-style = false
 
 #### Window & Cursor configuration ####
 window-decoration = server
-background-opacity = 1.0
+background-opacity = 0.80
 window-padding-x = 4
 window-padding-y = 4
 mouse-hide-while-typing = false
@@ -24,3 +24,4 @@ keybind = ctrl+shift+equal=increase_font_size:1.5
 
 keybind = f11=toggle_fullscreen
 keybind = ctrl+shift+q=unbind
+background-blur = 15

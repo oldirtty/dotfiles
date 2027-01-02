@@ -4,7 +4,7 @@ add_newline = false
 format = """\
 $username$hostname\
 $directory\
-$git_branch$git_state$git_status\
+$git_branch$git_state$git_status
 $character\
 """
 right_format = "$status$jobs$cmd_duration"
@@ -38,8 +38,8 @@ style = "cyan"
 format = '([\[$all_status$ahead_behind\]]($style))'
 
 [character]
-success_symbol = " [\\$](bold brightWhite)"
-error_symbol = " [\\$](bold red)"
+success_symbol = "[\\$](bold brightWhite)"
+error_symbol = "[\\$](bold red)"
 
 # Exit code of the last command, only when non-zero (segfault 139, timeout 124)
 [status]

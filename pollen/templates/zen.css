@@ -1,0 +1,25 @@
+:root {
+  --pollen-primary: {{ colors.primary.default.hex }};
+
+  --pollen-surface:           {{ colors.surface.default.hex }};
+  --pollen-container-low:     {{ colors.surface_container_low.default.hex }};
+  --pollen-container:         {{ colors.surface_container.default.hex }};
+  --pollen-container-high:    {{ colors.surface_container_high.default.hex }};
+  --pollen-container-highest: {{ colors.surface_container_highest.default.hex }};
+
+  --pollen-outline:         {{ colors.outline.default.hex }};
+  --pollen-outline-variant: {{ colors.outline_variant.default.hex }};
+
+  --pollen-on-surface:         {{ colors.on_surface.default.hex }};
+  --pollen-on-surface-variant: {{ colors.on_surface.default.hex }};
+
+  --pollen-primary-hover:  {{ colors.primary.default.hex | lighten 10 }};
+  --pollen-primary-active: {{ colors.primary.default.hex | darken 10 }};
+
+  --pollen-term-red:    {{ colors.terminal_normal_red.default.hex }};
+  --pollen-term-green:  {{ colors.terminal_normal_green.default.hex }};
+  --pollen-term-yellow: {{ colors.terminal_normal_yellow.default.hex }};
+  --pollen-term-blue:   {{ colors.terminal_normal_blue.default.hex }};
+  --pollen-term-purple: {{ colors.terminal_normal_magenta.default.hex }};
+  --pollen-term-cyan:   {{ colors.terminal_normal_cyan.default.hex }};
+}

@@ -1,0 +1,27 @@
+[bar.dock.empty_space.actions]
+right = "none"
+[bar.dock]
+auto_hide = "on"
+center = [ "dock", "launcher" ]
+end = []
+fit_content = true
+margin_ends = 12
+padding = 16
+position = "bottom"
+reserve_space = false
+show_on_workspace_switch = false
+start = []
+thickness = 52
+widget_spacing = 16
+
+[bar.dock.widget_background]
+thickness = 0.75
+
+[widget.dock]
+icon_shadow = false
+preview_size = "large"
+show_all_outputs = true
+
+[widget.launcher]
+glyph = "grid-dots"
+scale = 2.0

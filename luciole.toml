@@ -1,7 +1,7 @@
 schema_version = 1
 
 [browser]
-background_opacity = 1.0
+background_opacity = 0.80
 corner_radius_scale = 0.25
 
 date_format = "relative"
@@ -28,3 +28,6 @@ chooser_view_mode = "grid"
 copy_target_path = [ "Ctrl+Shift+c" ]
 select_pattern = [ "Alt+s" ]
 split_view = [ "Ctrl+s" ]
+search = [ "Ctrl+f" ]
+toggle_preview = [ "Ctrl+p" ]
+toggle_sidebar = [ "Ctrl+b" ]

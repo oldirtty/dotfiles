@@ -1,0 +1,92 @@
+[audio]
+enable_overdrive = true
+
+[battery]
+warning_threshold = 20
+
+[bluetooth]
+connect_when_enabled = true
+connection_notifications = true
+
+[location]
+auto_locate = true
+
+[nightlight]
+enabled = true
+temperature_night = 3200
+
+[osd.kinds]
+media = false
+submap = true
+
+[shell]
+settings_always_expanded = true
+
+[shell.recording]
+encoder = "cpu"
+
+[shell.screenshot]
+quality = 100
+
+[shell.launcher]
+provider_prefix = " "
+
+[shell.launcher.providers.panels]
+prefix = "p"
+
+[shell.launcher.providers.session]
+global = true
+prefix = "s"
+
+[shell.launcher.providers.windows]
+prefix = "w"
+
+[shell.session]
+grid = true
+grid_columns = 3
+
+[[shell.session.actions]]
+action = "lock"
+countdown_seconds = 10.0
+enabled = true
+shortcut = "l"
+variant = "default"
+
+[[shell.session.actions]]
+action = "logout"
+countdown_seconds = 10.0
+enabled = true
+shortcut = "x"
+variant = "default"
+
+[[shell.session.actions]]
+action = "lock_and_suspend"
+countdown_seconds = 10.0
+enabled = true
+shortcut = "s"
+variant = "default"
+
+[[shell.session.actions]]
+action = "reboot"
+countdown_seconds = 10.0
+enabled = true
+shortcut = "r"
+variant = "default"
+
+[[shell.session.actions]]
+action = "shutdown"
+countdown_seconds = 10.0
+enabled = true
+shortcut = "p"
+variant = "destructive"
+
+[theme]
+gtk_theme = "adw-gtk3-dark"
+qt_color_scheme = "pollen-theme"
+
+[theme.templates]
+builtin_ids = [ "calculator", "gtk", "qt" ]
+
+[wallpaper]
+directory = "/home/ian/Cloud/Pictures/wallpaper"
+transition = [ "pixel", "crt" ]

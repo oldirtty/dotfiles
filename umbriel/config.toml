@@ -2,17 +2,17 @@
 
 [include]
 files = [
-  "base/general.toml",
-  "base/layout.toml",
-  "base/input.toml",
-  "base/keybinds.toml",
-  "base/rules.toml",
-  "base/animations.toml",
-  "noctalia/keybinds.toml",
+  "modules/general.toml",
+  "modules/layout.toml",
+  "modules/input.toml",
+  "modules/keybinds.toml",
+  "modules/rules.toml",
+  "modules/animations.toml",
+  "modules/appearance.toml",
   "local.toml",
 ]
 
 [include.optional]
 files = [
-  "noctalia/colors.toml",
+  "colors.toml",
 ]

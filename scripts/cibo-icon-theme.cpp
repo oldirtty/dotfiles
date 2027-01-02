@@ -1,7 +1,7 @@
-// noctalia-plus: build and activate a Noctalia-colored variant of Gruvbox-Plus-Dark.
+// cibo-icon-theme: build and activate a Pollen-colored variant of Gruvbox-Plus-Dark.
 //
-// Build: g++ -std=c++20 -O2 -pthread noctalia-plus.cpp -o noctalia-plus
-// Usage: noctalia-plus [--palette FILE] [--clear-cache] [--no-apply]
+// Build: g++ -std=c++20 -O2 -pthread cibo.cpp -o cibo-icon-theme
+// Usage: cibo-icon-theme [--palette FILE] [--clear-cache] [--no-apply]
 
 #include <algorithm>
 #include <atomic>
@@ -30,12 +30,12 @@ namespace fs = std::filesystem;
 namespace {
 
 const std::string BASE_THEME = "Gruvbox-Plus-Dark";
-const std::string LINK_PREFIX = "Noctalia-Plus";
-const std::string DISPLAY_NAME = "Noctalia Plus";
+const std::string LINK_PREFIX = "Cibo";
+const std::string DISPLAY_NAME = "Cibo";
 constexpr size_t CACHE_KEEP = 3;
 
 [[noreturn]] void die(const std::string& message) {
-  std::fprintf(stderr, "noctalia-plus: error: %s\n", message.c_str());
+  std::fprintf(stderr, "cibo: error: %s\n", message.c_str());
   std::exit(1);
 }
 
@@ -328,7 +328,7 @@ void build_theme(const fs::path& source, const fs::path& out, const Recolorer& r
   std::string index, line;
   while (std::getline(in, line)) {
     if (line.starts_with("Name=")) line = "Name=" + DISPLAY_NAME;
-    else if (line.starts_with("Comment=")) line = "Comment=Gruvbox Plus recolored by Noctalia";
+    else if (line.starts_with("Comment=")) line = "Comment=Gruvbox Plus recolored by Pollen Desktop.";
     else if (line.starts_with("Inherits=")) line.insert(9, BASE_THEME + ",");
     index += line + "\n";
   }
@@ -353,7 +353,7 @@ void run(std::vector<const char*> args) {
   }
   int status = 0;
   if (pid < 0 || waitpid(pid, &status, 0) < 0 || status != 0) {
-    std::fprintf(stderr, "noctalia-plus: warning: %s failed\n", args[0]);
+    std::fprintf(stderr, "cibo: warning: %s failed\n", args[0]);
   }
 }
 
@@ -380,7 +380,7 @@ void set_line(const fs::path& path, const std::string& key, const std::string& r
   fs::rename(real.string() + ".tmp", real);
 }
 
-// Order matters: GSettings first, then the settings.ini write that wakes Noctalia and Luciole.
+// Order matters: GSettings first, then the settings.ini write that wakes Pollen and Luciole.
 void activate(const std::string& name, const fs::path& config) {
   run({"gsettings", "set", "org.gnome.desktop.interface", "icon-theme", name.c_str()});
   if (fs::exists(config / "xsettingsd/xsettingsd.conf")) {
@@ -431,8 +431,8 @@ int main(int argc, char** argv) {
   const fs::path cache_home = env_or("XDG_CACHE_HOME", home + "/.cache");
   const fs::path config = env_or("XDG_CONFIG_HOME", home + "/.config");
   const fs::path icons = fs::path(env_or("XDG_DATA_HOME", home + "/.local/share")) / "icons";
-  const fs::path cache = cache_home / "noctalia-plus";
-  fs::path palette = cache_home / "noctalia/noctalia-plus.palette";
+  const fs::path cache = cache_home / "cibo";
+  fs::path palette = cache_home / "pollen/cibo.palette";
   bool clear = false, apply = true;
 
   for (int i = 1; i < argc; ++i) {
@@ -440,7 +440,7 @@ int main(int argc, char** argv) {
     if (arg == "--palette" && i + 1 < argc) palette = argv[++i];
     else if (arg == "--clear-cache") clear = true;
     else if (arg == "--no-apply") apply = false;
-    else die("usage: noctalia-plus [--palette FILE] [--clear-cache] [--no-apply]");
+    else die("usage: cibo-icon-theme [--palette FILE] [--clear-cache] [--no-apply]");
   }
 
   try {
@@ -452,7 +452,7 @@ int main(int argc, char** argv) {
       for (const auto& entry : fs::directory_iterator(cache)) {
         if (entry.is_directory()) fs::remove_all(entry.path());
       }
-      // Nothing to rebuild from until Noctalia has rendered the template once.
+      // Nothing to rebuild from until Pollen has rendered the template once.
       if (!fs::exists(palette)) return 0;
     }
 
@@ -469,9 +469,9 @@ int main(int argc, char** argv) {
       fs::remove_all(temporary);
       build_theme(source, temporary, Recolorer(palette_text));
       fs::rename(temporary, build);
-      std::printf("noctalia-plus: built %s\n", key.c_str());
+      std::printf("cibo: built %s\n", key.c_str());
     } else {
-      std::printf("noctalia-plus: cache hit %s\n", key.c_str());
+      std::printf("cibo: cache hit %s\n", key.c_str());
     }
     fs::last_write_time(build, fs::file_time_type::clock::now());
 

@@ -2,24 +2,83 @@
 
 [keybinds]
 #################################
-############ System #############
+############ Panels #############
 #################################
+"Mod+Escape" = "spawn pollen-msg panel-toggle control-center"
+"Mod+N"      = "spawn pollen-msg panel-toggle control-center notifications"
+"Mod+V"      = "spawn pollen-msg panel-toggle clipboard"
+"Mod+X"      = "spawn pollen-msg panel-toggle session"
+"Mod+Space"  = "spawn pollen-msg panel-toggle launcher"
 
-##### Launch App s####
+#--- Plugins ---
+"Mod+Shift+W" = "spawn pollen-msg panel-toggle ashur-d/wallpaper-widget:hub"
+
+#################################
+######## Screencaptures #########
+#################################
+"Mod+Shift+S" = "spawn pollen-msg screenshot-region  --annotate"
+"Mod+Shift+A" = "spawn pollen-msg screenshot-annotate"
+
+"Print" = "submap screencapture"
+"XF86Launch1" = "submap screencapture"
+"submap[screencapture],1" = { action = "spawn pollen-msg screenshot-region --annotate", submap = "reset" }
+"submap[screencapture],2" = { action = "spawn pollen-msg screenshot-window --annotate", submap = "reset" }
+"submap[screencapture],3" = { action = "spawn pollen-msg screenshot-fullscreen --annotate pick", submap = "reset" }
+"submap[screencapture],4" = { action = "spawn pollen-msg screenshot-fullscreen --annotate all", submap = "reset" }
+"submap[screencapture],Escape" = "submap reset"
+
+#--- Color Picker ---
+"Mod+Shift+C" = "spawn pollen-msg color-pick"
+
+#################################
+############ Audio ##############
+#################################
+"XF86AudioRaiseVolume" = { action = "spawn pollen-msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn pollen-msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn pollen-msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn pollen-msg mic-mute", allow_when_locked = true }
+"Ctrl+XF86AudioRaiseVolume" = { action = "spawn pollen-msg volume-up 5", allow_when_locked = true }
+"Ctrl+XF86AudioLowerVolume" = { action = "spawn pollen-msg volume-down 5", allow_when_locked = true }
+
+#--- Media ---
+"XF86AudioNext" = { action = "spawn pollen-msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn pollen-msg media previous", allow_when_locked = true }
+"XF86AudioPlay" = { action = "spawn pollen-msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPause" = { action = "spawn pollen-msg media toggle", allow_when_locked = true, repeat = false }
+
+#################################
+########### Monitor #############
+#################################
+"XF86MonBrightnessUp" = { action = "spawn pollen-msg brightness-up current 5", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn pollen-msg brightness-down current 5", allow_when_locked = true }
+
+#--- Night Light ---
+"Super+Shift+N" = { action = "spawn pollen-msg nightlight-toggle", repeat = false }
+
+#################################
+############# Apps ##############
+#################################
 "Mod+T" = "spawn exec $TERMINAL"
 "Mod+Shift+T" = "spawn-floating exec $TERMINAL"
 "Mod+F" = "spawn exec $FILE_MANAGER"
 "Mod+B" = "spawn exec $BROWSER"
 
-#### General ####
-"Mod+A" = "overview-toggle spread"
-"Mod+Tab" = "overview-toggle"
+#################################
+########## General ##############
+#################################
 "Mod+Slash" = "cheatsheet-toggle"
 "Mod+Alt+Q" = "session-quit"
 "Escape" = "submap reset"
-# TODO: "Mod+E" = expand to edges
 
-#### Zoom ####
+#--- Overview ---
+"Mod+A" = "overview-toggle spread"
+"Mod+Tab" = "overview-toggle"
+
+#--- Window Switcher ---
+"Alt+Tab" = { action = "window-switcher-hold", repeat = false }
+"Alt+Shift+Tab" = { action = "window-switcher-hold reverse", repeat = false }
+
+#--- Zoom ---
 "Mod+Ctrl+WheelUp" = "zoom-in"
 "Mod+Ctrl+WheelDown" = "zoom-out"
 "Mod+0" = "zoom-reset"
@@ -27,8 +86,6 @@
 #################################
 ########## Workspaces ###########
 #################################
-
-#### Focus ####
 "Mod+1" = "workspace-switch --index 2"
 "Mod+2" = "workspace-switch --index 3"
 "Mod+3" = "workspace-switch --index 4"
@@ -41,7 +98,6 @@
 "Mod+Home" = "workspace-switch --index 1"
 "Mod+End" = "workspace-switch --index 64"
 
-#### Move ####
 "Mod+Shift+1" = "window-move-to-workspace --index 2"
 "Mod+Shift+2" = "window-move-to-workspace --index 3"
 "Mod+Shift+3" = "window-move-to-workspace --index 4"
@@ -54,7 +110,6 @@
 "Mod+Shift+Home" = "window-move-to-workspace --index 1"
 "Mod+Shift+End" = "window-move-to-workspace --index 64"
 
-#### Change Layout ####
 "Mod+Alt+D" = "workspace-set-layout dwindle"
 "Mod+Alt+M" = "workspace-set-layout master"
 "Mod+Alt+S" = "workspace-set-layout scrolling"
@@ -63,7 +118,6 @@
 #################################
 ####### Window Management #######
 #################################
-
 "Mod+Q" = "window-close"
 "Mod+C" = "window-center"
 "Mod+Alt+C" = "column-center"
@@ -72,7 +126,7 @@
 "Mod+Shift+G" = "window-focus-switch-floating"
 "Mod+P" = "window-toggle-pinned"
 
-#### Resize ####
+# TODO: "Mod+E" = expand to edges
 "Mod+M" = "window-toggle-maximize"
 "Mod+Shift+M" = "window-toggle-maximize-to-edges"
 "Mod+Ctrl+M" = "window-toggle-windowed-fullscreen"
@@ -82,7 +136,6 @@
 "Mod+Shift+Equal" = "window-cycle-secondary-extent"
 "Mod+Shift+Minus" = "window-cycle-secondary-extent-back"
 
-#### Focus ####
 "Mod+H" = "window-focus-or-output-left"
 "Mod+L" = "window-focus-or-output-right"
 "Mod+J" = "window-focus-or-workspace-down"
@@ -106,7 +159,6 @@
 "Mod+Shift+WheelUp" = "window-focus-left"
 "Mod+Shift+WheelDown" = "window-focus-right"
 
-#### Move ####
 "Mod+Shift+H" = "window-move-or-output-left"
 "Mod+Shift+L" = "window-move-or-output-right"
 "Mod+Shift+J" = "window-move-or-workspace-down"

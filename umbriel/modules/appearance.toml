@@ -1,22 +1,23 @@
-# layout.toml
+# modules/appearance.toml
 
 [appearance]
 prefer_no_csd = true
-border_width = 2  # 0-100
-outer_border_width = 2  # 0-100
+border_width = 3  # 0-100
+outer_border_width = 0  # 0-100
 corner_radius = 4
 
 [appearance.shadow]
-enabled = false
+enabled = true
 softness = 30
 offset_x = 0
 offset_y = 0
 
 [appearance.blur]
-enabled = false
+enabled = true
 optimized = true  # false to no xray
-passes = 1  # 0-8
-radius = 2  # 0-100
+# client_requests = false # ignore client blur requests
+passes = 3  # 0-8
+radius = 4  # 0-100
 noise = 0.02  # 0.0-1.0
 brightness = 1.0  # 0.0-2.0
 contrast = 1.0  # 0.0-2.0
@@ -63,35 +64,16 @@ shadow = "#00000066"
 [colors.overview]
 workspace_background = "#00000000"
 
-[layout]
-mode = "master"  # scrolling | dwindle | master | stacking
-gap = 8
-extent_presets = [0.25, 0.375, 0.5, 0.625, 0.75, 1.0]
+################################
+############ RULES #############
+################################
 
-[layout.struts]
-left = 4
-right = 4
-top = 4
-bottom = 4
+#--- Scratchpad ----
+[[window_rule]]
+match.is_scratchpad = true
+outer_border_width = 3
 
-[layout.master]
-position = "left"
-default_width_fraction = 0.75
-new_on_top = false
-
-[layout.scrolling]
-center_underfull_strip = true
-default_extent_fraction = 0.5
-
-[layout.stacking]
-drop_zones = true
-
-[overview]
-zoom = 0.5
-background_blur = true
-workspace_wallpaper = true
-shortcuts = true
-shortcut_keys = "1234567890"
-
-[workspaces]
-empty_above = true
+[[window_rule]]
+match.is_scratchpad = true
+match.is_focused = false
+opacity = 0.4
